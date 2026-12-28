@@ -1,0 +1,78 @@
+==
+0||Porto Azul. Orgulhoso dos seus muitos canhões.
+1||Cadê o Roxo?
+2||A Torre da Cidade das Cores. É o prédio onde estamos.
+3||No Distrito Verde, eles moem cristais até virar pó colorido.
+4||... Não sei o que dizer.
+5||Distrito do Mercado. O centro cultural da Cidade das Cores.
+6||Um estudo de criaturas selvagens. Belas cores...
+7||General Barba Azul. O filho dele é o chefe do Distrito Azul.
+8||Mandamos cores para todo canto de Tinkerworld!
+9||Um autorretrato de Rob Boss, o maior pintor de Tinkerworld.
+10||Faz muito tempo desde a última vez que nos reunimos aqui.
+11||Ei, as cortinas estão um pouco abertas!
+12||Bom, é esta sala! E as cortinas estão abertas...
+13||Cúpula Vermelha. A maior fábrica de cores da Cidade das Cores.
+14||No Distrito Vermelho, eles transformam o pó em cores diferentes.
+15||Pelo menos o sol está sempre se divertindo.
+16||Lá está o Azul! Vá em frente, toque no quadro!
+17||Até o sol precisa dormir, sabia?
+18||Talvez ele esteja escondido atrás delas!
+19||As cavernas. Antigamente tocavam músicas ótimas lá.
+20||Distrito Azul. Aqui eles refinam e despacham as nossas cores.
+21||Os cidadãos Azuis adoram um bolo.
+22||Então, é... ESTA é a Galeria da Cidade das Cores?!
+23||Uma loja de pó. Tem um monte delas no Distrito Verde.
+24||Aquele é o Vermelho! Vamos, toque no quadro!
+25||Cúpula Verde. O Verde se esconde de todo mundo lá dentro.
+26||É o Verde! Por favor, toque no quadro!
+27||Aposto que ele está na galeria!
+28||O laboratório de testes do Doc Brown. Não sei se ainda existe.
+29||Cúpula Azul. Linda para uns, deprimente para outros.
+==
+30|Normal|GUARDA: Quem está fazendo esse barulho?
+31|Quest|Examine o quadro enorme.
+32|Quest|Encontre um jeito de abrir as cortinas.
+33|Normal|GUARDA: Estou te vendo!
+34|Quest|Encontre o Espírito Roxo.
+35|Quest|Chegue ao outro lado do salão.
+36|Quest|Recolora o quadro da Cidade das Cores
+37|Normal|Quadro errado! Tente de novo.
+38|Normal|Ordem errada! Comece de novo.
+==
+39|Spirit_Purple|Conseguimos! / Esta é a grande galeria da Cidade das Cores!
+40|Spirit_Purple|Os quadros mais importantes da cidade / são guardados e expostos aqui. / O que precisamos está atrás daquelas cortinas enormes!
+41|Spirit_Purple|Tem um truque para abrir as cortinas. / Precisamos encontrar os quadros / dos meus três irmãos espíritos:
+42|Spirit_Purple|O Espírito Vermelho...
+43|Spirit_Purple|... o Espírito Verde...
+44|Spirit_Purple|... e o Espírito Azul.
+45|Spirit_Purple|Temos que tocar nos três numa ordem certa. Deve ter alguma pista por aqui que indica a ordem correta. Fique de olhos bem abertos!
+==
+46|Spirit_Blue|O que aconteceu com este lugar, que já foi tão belo e magnífico?
+47|Spirit_Green|Que emocionante! A gente devia explorar / cada cantinho!
+48|Spirit_Red|Nem pensar, não temos tempo pra isso! PRECISAMOS ACHAR O ROXO! VAI!
+==
+49|Spirit_Bleak|Você voltou. E trouxe uns velhos amigos. Que bom.
+50|Spirit_Bleak|Vou destruir todos vocês.
+51|Main_Sheep|Roxo! Você tem que parar!
+52|Spirit_Blue|Isto é loucura!
+53|Spirit_Green|Vamos voltar a ser amigos, tá?
+54|Spirit_Red|Prontos ou não, nós vamos entrar!
+55|Spirit_Bleak|Sim, entrem. As últimas lembranças da Cidade das Cores vão desaparecer para sempre, junto com vocês.
+==
+56|Spirit_Purple|Estamos dentro da Torre! / Agora temos que chegar à galeria.
+57|Spirit_Purple|É aquela sala bem iluminada lá em cima, na sacada. Vamos ter que cortar caminho pelo salão pra chegar lá.
+58|Spirit_Purple|Os quadros daqui são extremamente valiosos, então os guardas vão torrar qualquer intruso que encontrarem.
+59|Spirit_Purple|Não deixe que eles te vejam!
+==
+60|Spirit_Purple|Obrigado, Koru. O resto eu faço sozinho.
+61|Spirit_Purple|Admito que não foi justo usar você assim. / Se é que vale alguma coisa, sinto muito. Adeus, Koru.
+62|Spirit_Bleak|Muito bem, hora de trabalhar. Vou apagar a Cidade das Cores inteira da existência. Quanto a você...
+63|Spirit_Bleak|Adeus, pequeno Tinker. Agora, para a Torre.
+==
+64|Spirit_Purple|Lá está! O quadro da Cidade das Cores!
+65|Spirit_Purple|Foi a primeiríssima ideia / de uma cidade das cores! / Ele está ligado à própria essência deste lugar.
+66|Spirit_Purple|Como você pode ver, a minha cor não está lá. / O céu acima da cidade era roxo.
+67|Spirit_Purple|Mas eu fui esquecido, e agora o quadro foi separado, igualzinho aos habitantes da Cidade das Cores.
+68|Spirit_Purple|Vá em frente e toque no quadro com o meu poder. Assim, podemos devolver a minha cor junto das outras.
+69|Spirit_Purple|E deixar esta cidade inteira de novo!

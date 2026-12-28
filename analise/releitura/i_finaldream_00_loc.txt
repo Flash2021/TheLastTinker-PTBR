@@ -1,0 +1,158 @@
+==
+0||Vocês vão me escutar?
+1||Não é de admirar. Aquele lugar é uma armadilha mortal.
+2||Senhor, os navios aguardam as suas ordens.
+3||Sim, mas ninguém escuta a gente.
+4||Deve haver algum tipo de remédio.
+5||Eu não entendo!
+6||Tenho medo dos outros!
+7||Ei, qual é a melhor cor?
+8||Mas você não precisa ter!
+9||Tem que ter um número um, né?
+10||Por que eles não trabalham mais juntos?
+11||SIM, SENHOR!
+12||A nossa arte não tem comparação, senhores.
+13||Verde e Azul são burros!
+14||O-o que está acontecendo?
+15||O que será que vem agora!
+16||Sim, filho. Nunca saia de casa, tá bom?
+17||Hum, uma boa pergunta, com certeza.
+18||Vamos, pessoal! Vamos nessa!
+19||Lá está o Roxo!
+20||É só isso que eu posso fazer, assistir?
+21||Nenhuma cura conserta um povo quebrado.
+22||Olá, fracotes. Agora este distrito é meu.
+23||Isso foi realmente deprimente...
+24||Por que você diz isso?
+25||Como isso pôde acontecer...
+26||Imagine um caminho até a Torre e depois aperte <use/>.
+27||Hã, o Koru não é tão perigoso quanto parece!
+28||Sabedoria e firmeza!
+29||Protejam a cidade! O nosso povo precisa de nós!
+30||Medo!
+31||Os Verdes não deixam mais ninguém entrar no distrito deles.
+32||Hã...
+33||Vamos fazer a melhor cor do mundo.
+34||Vermelho e Verde deixam a gente triste.
+35||Eu odeio os outros!
+36||É, abram o portão pra ele!
+37||Alguém quer fazer umas cores?
+38||A gente está seguro aqui, pai?
+39||O comércio só pode acontecer no Distrito do Mercado e no Distrito Externo.
+40||Ninguém usa mais o moinho.
+41||Misturar cores agora é considerado comportamento antissocial.
+42||A Cidade das Cores está, a partir de agora, fechada a todos os forasteiros.
+43||Homens, o tempo de ficar emburrado acabou!
+44||... Olá?
+45||Trabalhar juntos é demais!
+46||Será que eles... se esqueceram de mim?
+47||Tristeza...
+48||Agora, passe por aquele portal que nós criamos.
+49||SIM, SENHOR!
+50||Rapidez e curiosidade!
+51||Pra quê? Não tem cor nenhuma pra entregar.
+52||Os outros me deixam triste...
+53||Ah, é?! Então a gente vai fazer o mesmo!
+54||SIM, SENHOR!
+55||...?
+56||A gente precisa desses barcos antes que a Palidez chegue.
+57||Força e coragem!
+58||Agora deixem-me mostrar o nosso verdadeiro poder.
+59||A produção de cor quase parou.
+60||União!
+61||Só pra te deixar bravo, pai!
+62||Por que ninguém me escuta?
+63||Não me lembro de nada disso!
+64||Nunca vou estar à altura do seu nome. Nunca...
+65||Raiva!
+66||Não há nada que a gente possa fazer?
+67||Por que você está jogando a sua vida fora!
+68||...
+69||Vermelho e Azul são assustadores!
+70||SIM, SENHOR!
+==
+71|Quest|Mostre a verdade ao Roxo.
+72|Quest|Explore as lembranças do Roxo.
+73|Quest|Explore.
+74|Quest|Use o verdadeiro poder do Roxo.
+75|Normal|Marcador atualizado
+==
+76|Spirit_Purple|Agora vocês entendem? / A cidade está quebrada / desde a própria base da sua ideia.
+77|Spirit_Green|F-foi assim mesmo?
+78|Spirit_Red|POR QUE A GENTE NÃO CONSEGUE LEMBRAR?!
+79|Spirit_Blue|... talvez porque não queremos...
+80|Main_Sheep|Então você quer destruir a cidade / porque as pessoas não se dão bem?
+81|Spirit_Purple|Fiz tudo o que podia para consertar a cidade. / Mas, se ninguém escuta, / tudo o que resta é a miséria.
+82|Spirit_Purple|Sem cor. Sem uma vida que valha a pena. / O único jeito é destruir a cidade. / Depois que a última lembrança da Cidade das Cores sumir,
+83|Spirit_Purple|talvez algum dia / alguém tenha uma ideia melhor / para uma cidade das cores.
+84|Main_Sheep|Você não entendeu mesmo, né?
+85|Spirit_Purple|Hã?
+86|Main_Sheep|Eu disse: você não entendeu! / Não precisa destruir nada. / Você já consertou a cidade.
+87|Spirit_Purple|Eu... não entendo...
+88|Main_Sheep|Tá, você mostrou as suas lembranças pra gente. / Agora deixa eu te mostrar uma coisa.
+89|Main_Sheep|É só pular na mochila do Koru / e limpar essa bagunça pálida, pode ser?
+==
+90|Spirit_Purple|O-o que foi aquilo?
+91|Main_Sheep|Foi o que aconteceu em toda a Cidade das Cores / depois que a Palidez atacou a cidade.
+92|Spirit_Purple|...
+93|Spirit_Purple|... como?
+94|Main_Sheep|Você fez a Cidade das Cores passar por tempos sombrios. / Acho que era disso que as pessoas precisavam pra finalmente acordar.
+95|Main_Sheep|Claro, / alguns precisaram de um empurrãozinho extra ou dois,
+96|Main_Sheep|mas no fim todos esqueceram os seus problemas
+97|Main_Sheep|e lembraram o que era realmente importante.
+98|Main_Sheep|Entendeu agora, Roxo?
+99|Spirit_Purple|Eles estão juntos de novo? / Eu... Eu salvei eles?
+100|Spirit_Purple|Eu salvei eles! / EU SALVEI ELES!
+101|Spirit_Red|MUITO BEM, IRMÃO!
+102|Spirit_Blue|Agora só falta você encerrar a sua atual campanha de destruição.
+103|Spirit_Green|É, só cancela a Palidez, mano!
+104|Spirit_Purple|...
+105|Spirit_Green|Que foi?
+106|Spirit_Purple|Não consigo cancelar a Palidez assim, sem mais nem menos.
+107|Main_Sheep|Por que não? Você é o Espírito Pálido!
+108|Spirit_Purple|O Espírito Pálido é só a parte de mim / que eu entreguei à Palidez quando a chamei.
+109|Spirit_Purple|Ele me colocou neste sonho pálido. / Eu sabia, mas não me importei muito.
+110|Main_Sheep|Tá, mas como a gente detém ele?
+111|Spirit_Purple|Ele está esperando no olho da tempestade pálida, / no topo da Torre da Cidade das Cores.
+112|Spirit_Purple|Se nós, espíritos, juntarmos os nossos poderes, / posso nos levar até lá para enfrentá-lo.
+113|Main_Sheep|Acho que é o melhor plano que a gente vai ter.
+114|Spirit_Blue|Muito bem, irmãos. Vamos todos juntar os nossos poderes.
+115|Spirit_Green|Uhuuu, juntar...
+116|Spirit_Green|... como é que a gente faz isso?
+117|Spirit_Red|É só seguir o Roxo. Afinal, é o que ele faz.
+==
+118|Spirit_Purple|Não se preocupe! / Vai ficar tudo bem.
+119|Spirit_Purple|Vamos, Koru. / Me ajude a resolver este problema.
+120|Spirit_Bleak|Só existe uma solução.
+121|Spirit_Bleak|Vou destruir a Cidade das Cores!
+==
+122|Main_Sheep|... o que aconteceu?
+123|Spirit_Green|Acho que o Roxo comeu a gente!
+124|Spirit_Red|O QUÊ?!
+125|Spirit_Red|Mas então...
+126|Spirit_Blue|Isso nos deixa uma pergunta: / onde estamos agora?
+127|Main_Sheep|Bom, isso não pode ser bom...
+128|Spirit_Blue|Parece que o Roxo nos prendeu / em algum lugar do mundo dos sonhos.
+129|Spirit_Green|O que quer dizer...
+130|Spirit_Red|Ele ganha, a gente perde.
+131|Main_Sheep|Ah, não, a gente não vai desistir tão fácil! / Tenho a impressão de que este lugar / é mais do que só uma prisão. / Vamos explorar.
+132|Spirit_Blue|Isso parece... bem razoável.
+133|Spirit_Green|UHUUU! EXPLORAR!
+==
+134|Main_Sheep|Hã... olá? Roxo?
+135|Spirit_Purple|A Cidade das Cores. / A nossa bela Cidade das Cores. /  Quem diria / que ela acabaria assim.
+136|Main_Sheep|O que ele tem?
+137|Spirit_Blue|Será que isto é... arrependimento?
+138|Spirit_Red|EI, ROXO!
+139|Spirit_Purple|Hã?
+140|Spirit_Purple|Ah, olá! / Eu conheço vocês? / Acho que conheço vocês de algum lugar.
+141|Spirit_Green|Somos nós, Roxo! Os seus irmãos!
+142|Spirit_Purple|Sério? / Têm certeza? / Vocês não se parecem nada com eles.
+143|Main_Sheep|Isso não faz sentido nenhum... Roxo, você lembra o que está acontecendo com a Cidade das Cores?
+144|Spirit_Purple|Sim, eu sei. / A Palidez.
+145|Spirit_Purple|Eu a chamei até aqui. / Ela está fazendo o que deve fazer.
+146|Main_Sheep|Por que você fez isso, Roxo? / A Cidade das Cores não é o seu lar?
+147|Spirit_Purple|A Cidade das Cores parou de funcionar / há muito tempo. / Ela está quebrada, e não tem como consertar.
+148|Main_Sheep|Por que você diz isso? / Pode contar pra gente?
+149|Spirit_Purple|Não preciso contar.
+150|Spirit_Purple|Posso MOSTRAR!

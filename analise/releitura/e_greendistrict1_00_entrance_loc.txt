@@ -1,0 +1,18 @@
+==
+0||S-sai daqui! Tô avisando, e-eu sei Kung Fu Verde!
+1||Lembre que você pode jogar cores segurando <throwmode/>.
+2||Este era o distrito mais seguro da Cidade das Cores!
+3||E agora estamos trancados do lado de fora e um macaco selvagem veio nos devorar.
+4||Use <red/> no Biggs para ele pisar neste botão.
+5||Então, vamos procurar o Doc Brown.
+6||Não, não, não, sai daqui! Intruso! Socorro!
+7||Olha essas rachaduras na parede! Parece instável.
+8||V-você destruiu o meu esconderijo! Agora os Palidinhos vão me pegar!
+9||Como você entrou aqui? N-não chegue mais perto!
+10||O sistema de segurança trancou a gente do lado de fora das nossas próprias casas!
+==
+11|Quest|Encontre um jeito de entrar no Distrito Verde.
+12|Quest|Encontre o Doc Brown
+==
+13|Main_Sheep|Olha esses caras...
+14|Main_Sheep|Eles criaram um escudo... / Você devia testar aquele soco forte que o Brik te deu.

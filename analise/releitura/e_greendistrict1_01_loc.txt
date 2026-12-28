@@ -1,0 +1,25 @@
+==
+0||AH, NÃÃÃO! O que é aquilo!?
+1||Vamos, vamos! Qual era o código mesmo?
+==
+2|Quest|Exploda o Quarto do Pânico!
+3|Quest|Encontre o Espírito Verde.
+4|Quest|Persiga o Espírito Verde!
+5|Quest|Encontre o Espírito Verde nos arbustos.
+6|Quest|Fale com o Espírito Verde.
+==
+7|Spirit_Green|Ha ha, vocês não conseguem entrar aqui e não conseguem me machucar.
+8|Spirit_Red|Irmão, eles não me sequestraram! Precisamos da sua ajuda!
+9|Spirit_Green|Ah, tá bom! Eles te obrigaram a dizer isso!
+10|Spirit_Red|Temos que tirar ele dali...
+==
+11|Spirit_Green|AAAAHHHH SOCORRO! SOCORRO! ESTÃO ME SEQUESTRANDO!
+12|Spirit_Green|Seus selvagens! Me soltem que eu...
+13|Spirit_Green|O-o-o que é AQUILO?
+14|Spirit_Red|ESSE TRUQUE BARATO DE NOVO? VOCÊ REALMENTE...
+==
+15|Main_Sheep|O Verde deve estar escondido em algum lugar nos arbustos!
+==
+16|Spirit_Green|Quem são vocês?! / Como é que vocês entraram aqui?
+17|Spirit_Red|IRMÃO!! A gente queria...
+18|Spirit_Green|Ahhhh! Seus selvagens sequestraram o meu irmão! / Socorro! Sequestradores de Espíritos!

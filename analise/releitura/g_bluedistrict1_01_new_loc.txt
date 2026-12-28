@@ -1,0 +1,64 @@
+==
+0||Não quero voltar para aquela flor cantora que está tão mal!
+1||O código é: <red/>, <blue/>, <green/>, <blue/>, <red/>.
+==
+2|Quest|Deixe a tulipa azul de novo.
+3|Quest|Abra o portão.
+4|Quest|Derrote todos os inimigos.
+5|Quest|Encontre um caminho até a tulipa azul.
+6|Quest|Volte para a tulipa.
+7|Quest|Derrote todos os inimigos azuis para abrir o portão. (<counter=10>)
+8|Quest|Encontre o Biggs para colorir a tulipa.
+9|Quest|Saia da cúpula e ajude o Almirante!
+10|Quest|Encontre o Espírito Azul!
+==
+11|Spirit_Blue|Ai de mim. / A Palidez deve ter arruinado a voz dela! / Que horror!
+12|Spirit_Blue|O seu belo canto se apagou. / O que foi que eu fiz de errado? / Por que não consegui cuidar dela?
+13|Main_Sheep|Mas a culpa não é sua. / Você não pode levar a culpa pelo que os outros fazem. / Se você tivesse outra flor para cuidar... / tenho certeza de que faria isso de forma admirável.
+14|Spirit_Blue|Ela tem uma irmã que mora na caverna aqui perto. / Espero que ela cante tão bem quanto a Eva cantava.
+15|Main_Sheep|Perfeito. É só vir junto que a gente te leva até ela.
+16|Spirit_Blue|Acho que sim.
+==
+17|NPC_Big_1|Tem criaturas lá fora atacando a gente! / O Almirante mandou chamar vocês! / Por favor, rápido!
+18|Bubble After Dialogue|Está horrível lá fora! Por favor, vá ajudar o Almirante!!
+==
+19|Main_Sheep|Tá, vamos achar o Azul, pegar o poder dele e voltar para o Distrito do Mercado. / Aí a gente deve conseguir / passar pelo portal. Finalmente!
+==
+20|Spirit_Blue|Eva... rápido, dê cor a ela, / preciso ouvir a sua bela voz!
+21|Bubble After Dialogue|Dê cor a ela para que ela cante para mim!
+==
+22|Spirit_Blue|Interruptores pálidos não funcionam. Talvez haja um jeito de colori-los?
+==
+23|Spirit_Blue|Olhe!
+24|Spirit_Blue|Essas criaturas malvadas pisotearam os meus amados canteiros de flores!
+25|Spirit_Blue|Isso me deixou tão triste, e a minha tristeza transbordou para elas e as paralisou. Você pode usar <blue/> para atordoar as que ainda se mexem. / Um inimigo atordoado fica especialmente vulnerável pelas costas. Agora salve os meus amados canteiros.
+26|Spirit_Blue|Quando eu souber que o meu jardim está fora de perigo, vou abrir o portão que leva até a Eva.
+27|Spirit_Blue|Ah... e cuidado com as flores enquanto faz isso.
+==
+28|Spirit_Blue|Use <blue/> no Biggs para ele chorar uma semente.
+29|Spirit_Blue|A aura radiante dela vai colorir as áreas pálidas, remover a Palidez e devolver a cor aos objetos pálidos.
+30|Spirit_Blue|Se você plantar uma nova, a antiga vai desaparecer. O triste, triste ciclo da vida.
+==
+31|Spirit_Blue|Eva / ... / O que aconteceu com você?
+32|Spirit_Blue|Precisamos encontrar alguém do povo dos cogumelos. / Vi um no jardim chinês! / Fica logo ali, vamos nos apressar!
+==
+33|Spirit_Blue|Use <blue/> no Biggs para ele chorar uma semente.
+34|Spirit_Blue|A aura radiante dela vai colorir as áreas pálidas, remover a Palidez e devolver a cor aos objetos pálidos.
+35|Spirit_Blue|Se você plantar uma nova, a antiga vai desaparecer. O triste, triste ciclo da vida.
+==
+36|Spirit_Blue|Obrigado por se livrar / desses arruaceiros.
+37|Spirit_Blue|Mas não pense que eu não vi você pisar / nos meus canteiros...
+38|Spirit_Blue|Enfim, agora vou te contar o código.
+==
+39|Spirit_Blue|Está vendo aquela tulipa azul ali?
+40|Spirit_Blue|Não? / Nem eu. /  Só aquela planta branca e feia, onde um dia esteve a minha bela Eva, a flor mais azul deste planeta...
+41|Spirit_Blue|Toda vez que algo me deixava triste, / eu olhava para ela... / ouvia a sua voz... / e ficava bem de novo.
+42|Spirit_Blue|Ela era a portadora da felicidade, a deusa das flores... e agora ela não é nada.
+43|Main_Sheep|Puxa vida... <br>E se a gente conseguir fazer ela cantar de novo?
+44|Spirit_Blue|Então eu fico do seu lado / e faço o possível para ajudar vocês.
+==
+45|Spirit_Blue|Olhe!
+46|Spirit_Blue|Pelo menos alguns dos meus preciosos canteiros sobreviveram ao ataque desses pisoteadores pálidos!
+47|Spirit_Blue|Mesmo assim o Bomber está triste, chorando as suas mais profundas mágoas...
+48|Spirit_Blue|Ah, não! Mais pisoteadores! Não pode ser verdade! De novo não!
+49|Spirit_Blue|Maravilhoso! Viva o Bomber! Viva a tristeza! Sabia que, se usar <blue/> nele, você faz ele fazer isso, e nem te machuca?

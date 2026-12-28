@@ -1,0 +1,20 @@
+==
+0||Movendo-se ao som da música, como um casal dançante, triste e solitário.
+1||É bem agradável aqui, devo admitir. A harmonia faz cócegas na minha alma apática.
+2||E aí, cara. Faz anos que eu escuto a melodia dessa água.
+3||Subimos e subimos, rumo ao auge do som - ou à pura decepção.
+==
+4|Quest|Encontre a última partitura.
+5|Normal|Partituras: <count/>/3
+6|Quest|Encontre a partitura.
+7|Quest|Encontre a última partitura.
+8|Quest|Você já tem esta partitura.
+9|Quest|Encontre a última partitura.
+10|Quest|Encontre a partitura.
+11|Normal|Partituras: <count/>/3
+==
+12|NPC_Scarlett|Partitura? Ah, cara! / Um dos caras da orquestra perdeu ela aqui, / e eu engoli. / Eu simplesmente não aguentava mais a música horrível deles. / Pode ficar com ela, mas promete que vai enfiar algum talento na cabeça daquele pessoal. Toma!
+==
+13|NPC_Scarlett|E aí, cara! Eu já te dei a partitura. Mas, se quiser, a gente pode conversar sobre o ciclo da vida de uma baleia numa poçinha d'água numa caverna. É muito triste, sabe, quer dizer, o que é que eu vou fazer? Primeiro, é difícil achar plâncton suficiente nesta poçinha... mas, mesmo quando eu tenho o bastante pra comer, é sempre o mesmo tipo de plâncton. Muuuuito chato! Esse é o verdadeiro motivo de eu ter comido a partitura, sabe? Variedade! Quem sobrevive sem variedade?! Agora, a segunda coisa: uma vez eu tentei chegar ao lago lá embaixo e conversar com as tartarugas. Mas, cara, essas tartarugas são metidas! Nem quiseram me ajudar a descer. Eu quase tive que renascer pra chegar lá embaixo, porque é difícil pra mim me mexer em terra firme, sabe? Aí tive que dar meia-volta e voltar pra cá. É triste, sério... Eu sou uma baleinha triste, mas tenho uma cara engraçada, então tá de boa!
+==
+14|NPC_Scarlett|Partitura? Ah, cara. / Um dos caras da orquestra perdeu ela aqui, / e eu engoli. / Eu simplesmente não aguentava mais a música horrível deles. / Pode ficar com ela, mas promete que vai enfiar algum talento na cabeça daquele pessoal. Toma!

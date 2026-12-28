@@ -1,0 +1,2195 @@
+######## a_slums_farm_00_loc.txt
+==
+0||Eles são tão legais, mas o que impede que eles tombem?
+1||O sol está de bom humor hoje.
+2||Às vezes, tudo o que você precisa fazer é relaxar.
+3||Suma daqui, camponês reles... ha ha, brincadeira.
+4||V-Você conseguiu! Você é demais!
+5||O último soco de um combo causa dano extra.
+6||Aperte <use/> para ativar interruptores.
+7||Vá se juntar aos outros pra eu poder começar a oficina.
+8||Ai, ai... isso pode demorar um pouco, Koru.
+9||Lá está ele! Agora aperte <whistle/> para assobiar e chamar ele.
+10||Coloque o Biggs embaixo da flor grande e acione o interruptor.
+11||Você ganha vida dos caixotes e barris.
+12||Vá ativar o próximo grupo de canteiros que eu cuido desses espinhos.
+13||Já esquivou bastante, Koru. Bom trabalho.
+14||Lembre: <run/> e <move/> para pular no trilho de carga!
+15||Segure <run/> e <move/> para pular no trilho de carga!
+16||Agora vamos visitar a oficina de luta do Brik!
+17||Não esqueça o Biggs. A gente vai precisar dele.
+18||Vá para o centro do ringue quando estiver pronto.
+19||É você, garoto? Estou aqui atrás!
+20||Aperte <whistle/> uma vez para marcar um ponto.
+21||Esquive na direção do alvo e aperte <red/>.
+22||Use <whistle/> para fazer o Biggs pisar em todos os canteiros de cogumelos.
+23||Você também pode segurar <whistle/> para o Biggs te seguir.
+24||Você conhece as regras, Koru: nada de luta sem se preparar antes.
+25||Tem muita gente usando o trilho de carga hoje.
+26||<run/> ou <dodge/> fazem você atravessar.
+27||Só faltam uns canteiros e mais um maldito arbusto.
+28||Use <move/> e <dodge/> juntos para esquivar em qualquer direção.
+29||Não dá pra ficar deprimido em outro lugar, não?!
+30||Aperte <red/> várias vezes para fazer combos.
+31||Acerte cada um pelo menos uma vez, mas nunca o mesmo duas vezes seguidas!
+32||O QUÊ?! 15 GOLPES! TÁ DE BRINCADEIRA COMIGO?!
+==
+33|Quest|Exercite-se e pratique (0/3)
+34|Normal|Rodada 2
+35|Quest|Aprenda com o Muddy.
+36|Quest|Golpes de esquiva acertados (<counter=3>)
+37|Quest|Mostre a eles do que você é capaz!
+38|Quest|Exercícios concluídos (<counter=3>)
+39|Quest|Vá à oficina de luta (aperte <tutorial/> para ver o marcador).
+40|Normal|Treino de combo concluído.
+41|Quest|Aperte o interruptor de um canteiro de cogumelos ativado.
+42|Normal|Treino no saco de pancada concluído!
+43|Normal|Rodada 1
+44|Quest|Encontre o Muddy
+45|Quest|Esquivas feitas (<counter=3>)
+46|Quest|Vá para o centro do ringue.
+47|Quest|Canteiros de cogumelos ativados (<counter=4>)
+48|Quest|Golpes de combo em grupo (<counter=5>)
+49|Quest|Vá à Fazenda de Cogumelos (aperte <tutorial/> para ver o marcador).
+50|Quest|Ganhe 500 <colorcrystal/> (aperte <tutorial/> para ver o marcador).
+51|Quest|Golpes (<counter=15>)
+52|Normal|Exercício do pneu concluído!
+53|Quest|Encontre o Muddy
+54|Normal|Treino de esquiva concluído!
+55|Quest|Entre na corrida!
+56|Normal|Round Final
+57|Quest|Aperte o interruptor de um canteiro de cogumelos ativado.
+58|Normal|Exercício no saco de pancada concluído!
+59|Quest|Fale com o Brik.
+60|Quest|Visite a oficina de luta.
+61|Quest|Encontre o Muddy
+62|Normal|Exercício com os bonecos de treino concluído!
+63|Quest|Encontre o Muddy
+64|Quest|Fale com o Muddy.
+65|Normal|Rodada 3
+==
+66|NPC_Farmer|Aqui está, garoto: 250 <colorcrystal/>. / Você mereceu cada cristal.
+67|NPC_Farmer|Pode ficar com a minha mochila velha também. Deve te ajudar a carregar todo esse dinheiro, he he!
+68|NPC_Farmer|Graças a você, posso colher esses / cogumelos com calma. / Enfim, imagino que vocês já vão indo, né?
+69|Bubble After Dialogue|A gente se vê na corrida!
+==
+70|NPC_Farmer|Diga oi para o Bomber!
+71|NPC_Farmer|Não se preocupe, ele continua sendo o Biggs, / só que um pouco mais compacto.
+72|NPC_Farmer|Quem trabalha com o povo dos cogumelos tem que se acostumar com maluquices assim.
+==
+73|NPC_Farmer|Ei, garoto! / O que traz vocês dois aqui?
+74|Main_Sheep|A gente quer ganhar uns cristais, velhote! / Ah, e por falar nisso, / as plantas de espinho cresceram de novo.
+75|NPC_Farmer|Malditas plantas! / ... mas isso me deu uma ideia! / Até agora, você só me ajudou a colher cogumelos. Está na hora de eu te ensinar uma coisa nova. / Vamos ver se a gente acha o Biggs por aqui.
+==
+76|NPC_CombatTeacher|Tente contra-atacar os golpes que vêm. / Acerte os oponentes antes que eles ataquem.
+==
+77|NPC_Normal_1|Koru! Veio treinar esquiva? / Tá bom, então me mostre o que você sabe. / Primeiro, quero ver 3 esquivas de treino. / Use <move/> e <dodge/> juntos para esquivar em qualquer direção.
+==
+78|NPC_Farmer|Bom, parece que o Biggs era um pouco pesado demais pra ponte velha. Assobiar não vai adiantar nada aqui, mas não se preocupe.
+79|NPC_Farmer|O Biggs tem uma ligação especial / com todos os canteiros que ativou. / Vá apertar o interruptor / de um dos canteiros que a gente fez antes.
+80|Bubble After Dialogue| Vá apertar o interruptor de um dos canteiros que a gente fez antes.
+==
+81|NPC_Farmer|Muito bem, garoto, agora a coisa complica um pouco.
+82|NPC_Farmer|O problema é que o Biggs é grande demais pra esses arcos baixos. / As porcarias vivem afundando na água.
+83|NPC_Farmer|Enfim, a gente precisa encolher ele um pouco.
+==
+84|NPC_Farmer|Bom trabalho, garoto! Você leva jeito! / Mais um lote e a gente termina.
+==
+85|Main_Sheep|Ei, Biggs! /  Pode mostrar pra gente onde está o Muddy?
+==
+86|NPC_Farmer|Você conseguiu, garoto! E, rapaz, foi rápido!
+87|NPC_Farmer|Acho que você mereceu um bônus hoje.
+88|NPC_Farmer|Me encontre perto do pátio que eu te pago.
+==
+89|NPC_CombatTeacher|Você é uma figura, garoto. Acho que não tenho mais nada pra te ensinar.
+90|NPC_CombatTeacher|Aqui estão 250 <colorcrystal/> por mostrar aos outros o que é lutar de verdade. E leve isto também!
+91|NPC_CombatTeacher|Estas luvas provam que você aprendeu suas habilidades comigo.
+92|NPC_CombatTeacher|Agora você está pronto para usar suas habilidades na rua. Proteja a si mesmo e aos outros. Nunca perca a cabeça. Agora vá e dê uma lição naqueles valentões!
+==
+93|NPC_CombatTeacher|Você está pronto para enfrentar mais oponentes. Continue esquivando: <dodge/>! Use o soco de esquiva: <dodge/> e depois <red/>!
+==
+94|NPC_CombatTeacher|Koru! Eu estava torcendo pra você vir. / Os outros estão esperando lá dentro.
+==
+95|NPC_CombatTeacher|Muito bem, pessoal, prestem atenção! / Todos sabemos que o Koru é o melhor lutador daqui. / Vamos dar um pequeno desafio pra ele hoje! / Vocês vão lutar contra ele em grupos. / Koru, mostre a eles do que você é capaz!
+==
+96|NPC_Farmer|Bom trabalho, garoto.
+97|NPC_Farmer|Agora, está vendo todos esses canteiros de cogumelos por aqui?
+98|NPC_Farmer|Eles começam a brilhar quando o velho Biggs aqui / pisa neles.
+99|NPC_Farmer|Então vamos fazer o seguinte. / Eu vou cortar essas ervas daninhas imprestáveis enquanto você treina com o Biggs e ativa todos esses canteiros de cogumelos.
+==
+100|NPC_Farmer|Nada mal pra primeira tentativa. / Vamos deixar os canteiros assim. Eu colho os cogumelos depois. / Agora, pro próximo grupo.
+==
+101|NPC_CombatTeacher|Fique de olho na sua vida. / Pegue cristais de vida <healthpickup/> se precisar. / Round final, Koru, então dê tudo de si!
+==
+102|NPC_CombatTeacher|Parece que você está pronto pra luta, Koru! Preparei uma coisa especial pra você desta vez. Vá para o centro do ringue quando estiver pronto.
+==
+103|NPC_Normal_1|Como você consegue, Koru? / Eu não chego nem na metade disso!
+104|NPC_Normal_1|Tá, é... agora é hora de treinar o soco de esquiva.
+105|NPC_Normal_1|Você já sabe como é, claro. / Escolha um alvo e me mostre 3 socos de esquiva. / Esquive na direção do alvo e aperte <red/>.
+==
+106|NPC_CombatTeacher|Ei, Koru! / Imagino que você esteja indo pra fazenda. / Vou dar outra oficina de luta hoje.
+107|NPC_CombatTeacher|Se quiser participar, é no mesmo lugar de sempre. / É só pegar o trilho de carga lá em cima, na estação.
+==
+108|NPC_CombatTeacher|Vocês são mais a cada dia! É bom saber que o pessoal está disposto a enfrentar os valentões do Distrito Vermelho.
+109|NPC_CombatTeacher|Muito bem, pessoal, vamos alongar. Façam todos os exercícios. Nada de pular!
+110|NPC_CombatTeacher|Vamos lá, pessoal!
+==
+111|NPC_Normal_1|Ah... o-o-o-oi. / E-eu sou novo aqui. / Você é o K-Koru, né? / Pode me a-ajudar a entender este t-teste?
+112|NPC_Normal_1|A-acho que o Brik disse: / Faça um combo de cinco golpes, acerte cada boneco pelo menos uma vez, mas nunca acerte o mesmo duas vezes seguidas. / Estou tão confuso... / T-talvez você consiga?
+==
+113|NPC_Normal_1|Koru? É você?! / Adivinha só, bati um recorde novo! / 14 golpes seguidos! / Impressionado? Ótimo! / Duvido você superar isso.
+114|NPC_Normal_1|Agora vá pro seu saco. / Aperte <red/> várias vezes para fazer combos.
+######## a_slums_hideout_00_loc.txt
+==
+0||Adorei esse bigode de macho que você fez pra mim, Koru!
+1||Pouca gente no Lagarto hoje.
+2||Ei, Koru, a gente finalmente consertou... a-aconteceu alguma coisa?
+3||Um navio? Eu pegaria um avião de papel e iria explorar as Colmeias de Cola!
+4||Ei, Koru! Valeu de novo por consertar meus óculos!
+5||Espero que você ganhe do Bolzo na corrida.
+6||Segure <run/> para correr!
+7||O Tap vai te mostrar o caminho.
+8||É só apertar <tutorial/> se estiver perdido.
+9||Esta cabine é... bem apertadinha.
+10||Até onde dá pra ir de rápido?!
+11||Fiquei sabendo da corrida. Esses Vermelhos vão levar uma surra!
+12||Bom dia, Koru! Pronto pra corrida de hoje?
+13||Segure <run/> e corra contra as raízes.
+14||A Gangue Vermelha está aterrorizando o nosso distrito de novo.
+15||O que houve, querido? Você parece meio pra baixo.
+16||Vejamos: uns aviões de papel, cascas de banana, um sapato velho...
+17||Será que alguém já se deu ao trabalho de montar uns peixes?
+18||Parem de brigar uns com os outros!
+19||Entre no seu bloco de largada para começar a corrida.
+20||E aí, aberração? Catando lixo de novo?
+21||Use <move/> para se mover!
+22||Aperte <red/> para socar.
+23||ZZZzzzZZZ
+24||Produtos! Peguem seus produtos!
+25||Faça um lanchinho antes de a corrida começar!
+26||É, e valeu pelo chapéu de palha também.
+27||Se eu tivesse um navio, zarparia para visitar as Montanhas de Papel.
+28||A inscrição é à direita, Koru.
+29||Muito obrigado, Koru! Agora vou ter que fazer caixotes novos! De novo!
+30||Você precisa de 500 <colorcrystal/> para entrar na corrida.
+31||B-boa ideia, filho! Este lugar tem cores diferentes demais!
+32||E-eu tô com medo, pai! A gente pode voltar pro Distrito Verde?
+33||Use <move_camera/> para olhar em volta!
+34||Maçãpeis... morangos desenhados... hum, beterraba...
+35||Ei! Por que isso?!
+36||Ah... vamos pra casa.
+37||Ei, pessoal! Contemplem o poderoso mago!
+38||Últimos pedidos, pessoal, já vamos fechar!
+39||Quem é o melhor pintor? Mostre o que sabe!
+40||Acho a falta de azul por aqui realmente deprimente.
+41||Aperte <red/> para abrir caminho.
+42||Pão de papelão! Pretzels de papel! Legumes desenhados na hora!
+43||Vou ver se arranjo um pouco de tinta. Estou seco.
+44||Qual é? De boa, cara!
+45||Foi mal pelo que o Bolzo fez. Nem todo Vermelho é igual a ele.
+46||Ei, o que é aquilo lá atrás?
+47||Koru, meu bem! Valeu de novo por consertar minha barraca.
+48||Ei, Koru, já juntou cristais suficientes?
+49||Uhuu! Isto é divertido!
+50||Um amigo meu pintou aquela árvore. Não é demais?
+51||Ei, Koru! Vai participar também? Então é melhor se inscrever.
+52||Eu disse nada de bananas! E não vem fazer essa carinha triste pra mim!
+53||EU DISSE SÓ FRUTAS VERMELHAS! VOCÊ É SURDO?!
+54||Qual é o seu plano pra hoje?
+55||Ei, olha, é o cara de macaco!
+56||Abrace o espírito da união!
+57||Ha ha, você é demais, Koru. Boa sorte na corrida.
+58||Segure <run/> para pular buracos automaticamente.
+59||Quer ir pescar?
+60||Passei o ano inteiro me preparando pra isso. Que desperdício.
+61||Todas as cores são iguais!
+62||Aperte <dodge/> e <move/> para pular para baixo.
+63||Por aqui! Pelas pedras!
+64||Aqui embaixo.
+65||O Bolzo passou por aqui mais cedo. Parecia mais irritado que o normal.
+66||O que a gente pescou até agora?
+67||Olha que cabelo incrível o meu!
+68||Devem estar todos na festa pós-corrida.
+69||Por que eles não deixam a gente em paz?
+70||Veio roubar minhas bananas de novo? Duas palavras: Fique! Longe!
+71||A corrida já acabou. Vocês dois deviam ir pra casa.
+==
+72|Normal|Cristais insuficientes!
+73|Quest|Volte para o esconderijo.
+74|Quest|Enfrente a Gangue Vermelha!
+75|Quest|Entre na corrida!
+76|Quest|Siga o Tap! (aperte <tutorial/> para ver o marcador)
+==
+77|NPC_Normal_1|Escute, amigo! Separar o nosso povo é errado! Dividir a cidade em distritos é errado!
+78|NPC_Normal_1|Somos um só! Precisamos voltar a trabalhar juntos!
+79|NPC_Normal_1|Todas as cores são iguais! / Abrace o espírito da união!
+==
+80|NPC_Normal_1|Koru! Tap! O que posso fazer por vocês?
+81|Main_Sheep|Viemos fazer a inscrição pra corrida.
+82|NPC_Normal_1|Certo, vai custar 500 <colorcrystal/>.
+83|Main_Sheep|O quê?! / Desde quando vocês cobram dos corredores de canal?
+84|NPC_Normal_1|Foi mal, pessoal, mas o distrito está mal das pernas. / As tensões entre os outros distritos / estão afetando a gente também. / Se eles não produzem cor, / a gente não tem com o que pintar. / Então temos que ganhar cristais / do jeito que der.
+85|Main_Sheep|Parece que a gente vai ter que arranjar uns cristais, e rápido. O pessoal da taverna talvez tenha algum trabalho pra nós. Aperte <tutorial/> que eu te mostro o caminho!
+==
+86|NPC_Bolzo|Opa! Nunca vi essa cara antes. / Segurem ele longe de mim, rapazes. Tô caindo fora.
+==
+87|NPC_Bolzo|Olha só quem voltou rastejando / pro seu monte de lixo.
+88|Main_Sheep|Bolzo! Você sabe mesmo como estragar um dia bonito.
+89|NPC_Bolzo|E aí está o rato voador! Essa sua boca grande vai fazer muito mal pra sua saúde hoje! Tá na hora de você aprender a ter respeito.
+90|Main_Sheep|E por que eu deveria te respeitar?
+91|NPC_Bolzo|Porque eu sou melhor.
+92|Main_Sheep|Em quê?
+93|NPC_Bolzo|Em tudo.
+94|Main_Sheep|Bom, em feder esquisito você é melhor mesmo, isso é certe...
+==
+95|NPC_Normal_1|Olha, pessoal! É o cara de macaco! / É dele que o Bolzo falou. / Foi mal, macaco de sarjeta, / mas você não vai entrar na corrida hoje.
+96|Main_Sheep|Ah, é? Parece que o Bolzo tá com medo de perder pra gente!
+97|NPC_Normal_1|O que foi que você disse?
+98|Main_Sheep|Eu disse que o seu líder destemido é um covarde e um trapaceiro!
+99|NPC_Normal_1|E eu digo que você acabou de ganhar umas cores novas! Vou passar elas com os meus punhos!
+==
+100|NPC_Normal_1|Foi mal, Koru, o portão emperrou de novo. / Deve levar umas horas pra consertar.
+101|Main_Sheep|Puxa, o de sempre. Parece que a gente vai pegar o caminho mais longo de novo!
+102|Main_Sheep|Vai ser um bom aquecimento pra corrida.
+==
+103|Main_Sheep|Isto é um pincel flutuante. Me disseram que alguém no Distrito do Mercado adora colecionar essas coisas.
+==
+104|NPC_Bolzo|Olha só quem apareceu, afinal! O cara de macaco e o seu saco de lã voador! Tem certeza de que não tá com medo de me enfrentar?
+105|Main_Sheep|Bolzo, se você tem tanta certeza de si, não manda seus capangas pra cima da gente.
+106|Main_Sheep|Mas chutar a bunda deles foi um bom aquecimento. Agora vai deixar a gente pagar a inscrição pra você comer a nossa poeira?
+107|NPC_Bolzo|Cuidado, ovelhinha, ou um dia eu faço umas luvas de você.
+==
+108|NPC_Normal_1|Alto lá, macaco demoníaco! Eu sou um grande mago! Prepare-se para a minha magia das cores! / VOCÊ NÃO PASSARÁ!
+109|NPC_Normal_1|Ha ha ha ha ha!
+110|NPC_Normal_1|Ha ha... desculpa, Koru! Não consegui resistir. Essa roupa de mago que você fez pra mim é incrível!
+111|NPC_Normal_1|Muito obrigado! / Você é incrível montando coisas!
+112|NPC_Normal_1|Aqui estão 30 <colorcrystal/> pelo trabalho. Vou mostrar isto pros meus amigos. Boa sorte na corrida!
+==
+113|NPC_Normal_1|Ele é forte demais! Recuar! Recuar!
+==
+114|NPC_Normal_1|Ei, Koru
+115|NPC_Normal_1|Sua vida <healthpickup/> aparece no canto superior esquerdo da tela. Se você cair na água, vai perder vida e reaparecer na beirada.
+116|NPC_Normal_1|Se você perder toda a vida, vai voltar para a última Semente Tinker.
+117|Bubble After Dialogue|Tem cristais de vida <healthpickup/> guardados nos caixotes por aqui.
+==
+118|Main_Sheep|Koru! De novo?! / Por que você sempre assusta assim o seu velho amigo Tap, hein? / Vamos lá, é hora da corrida! Primeiro, vamos fazer a inscrição lá na cabine. / Nem precisa se aquecer. / Eu te treino no caminho.
+==
+119|NPC_Normal_1|Aí está você. O Bolzo tava me dizendo que você provavelmente nem ia aparecer. Espero que ele não tenha te dado problema.
+120|Main_Sheep|Nada além do normal. A gente se acostuma.
+121|NPC_Normal_1|É mesmo? Enfim, você pagou a inscrição. / A corrida já vai começar! / Vá até o seu bloco de largada / e assuma a sua posição. / Boa sorte!
+==
+122|NPC_Normal_1|E aí, Koru! O portão quebrou, né? Imaginei quando ouvi você arrebentando os nossos caixotes. De novo. / Mas você pode me pagar / depois de ganhar a corrida hoje. Fechado?
+123|NPC_Normal_1|Agora, pra plataforma de salto!
+124|Bubble After Dialogue|Suba na plataforma e aperte <use/>. Boa viagem!
+==
+125|NPC_Normal_1|Nossa! Essa foi rápida. Só por curiosidade: você farmou? Ou carregou esta fase de um save mais adiantado?
+126|Main_Sheep|Todo mundo tem seus segredos, não é?
+127|NPC_Normal_1|Hunf! Bom, se quiser, já pode entrar na corrida. Mas vai perder uns tutoriais importantes. Fica o aviso de amigo!
+==
+128|NPC_Normal_1|Koru! Tap! Como vão as coisas?
+129|Main_Sheep|Ei, pessoal! Sabem quem pode ter algum trabalho pra gente? Precisamos de 500 <colorcrystal/> pra entrar na corrida!
+130|NPC_Normal_1|Isso é novidade!
+131|NPC_Normal_2|Não me surpreende, nos tempos de hoje. Enfim, eu ando ajudando o Muddy lá na Fazenda de Cogumelos. Hoje é minha folga, / então talvez você possa ajudar ele no meu lugar.
+132|NPC_Normal_1|O Brik vai fazer uma nova oficina de luta hoje. Ele pediu por você pessoalmente, Koru! / Talvez você possa fazer alguma coisa por ele.
+133|Main_Sheep|Valeu, pessoal! Vamos, Koru! / Lembre: aperte <tutorial/> que eu te mostro o caminho.
+######## a_slums_race_00_loc.txt
+==
+0||Vai, Bolzo! Ninguém ganha dos Vermelhos!
+1||Koru! Por aqui!
+2||Aperte <dodge/> para pular!
+3||Rápido! Vamos pegar esse trilho de carga!
+==
+4|Quest|Vença a corrida!
+==
+5|NPC_Normal_1|E o vencedor do 295º Campeonato de Corredores de Canal da Cidade das Cores é... / Bolzo!
+6|NPC_Bolzo|É isso aí! Ninguém ganha dos Vermelhos! / Agora passa pra cá o dinheiro do prêmio!
+7|Main_Sheep|Aham!
+8|Main_Sheep|Você não vai querer dar nada pra esse trapaceiro!
+9|NPC_Bolzo|Qual é o problema, saco de lã? Não aguenta saber que eu sou melhor que você?
+10|Main_Sheep|Seu nojento! / Você sabotou a corrida! / Só porque tava com medo / de a gente chutar essa sua bunda escamosa!
+11|Main_Sheep|O que costuma ser bem fácil!
+12|NPC_Bolzo|Seu pestinha... !
+13|NPC_Normal_1|Bolzo, do que ele está falando?
+14|Main_Sheep|Eu tô dizendo que esse cara devia ser desclassificado!
+15|NPC_Bolzo|Chega! / Fiquem com esse prêmio idiota, tô nem aí!
+16|NPC_Bolzo|Mas eu não vou esquecer disso. / Podem contar com isso, vocês dois.
+17|NPC_Normal_1|Não entendo. / Por que essas coisas sempre saem / do controle tão fácil nesta cidade?
+18|NPC_Normal_1|Sinto muito, vocês dois, mas acho que / é melhor cancelar a festa pós-corrida.
+19|Main_Sheep|Bom, adeus bebida de graça e comida gostosa. / Vamos sair daqui, Koru. / Preciso espairecer.
+######## a_slums_bleak_00_loc.txt
+==
+0||Socorro!
+1||E-eu vou ficar escondido aqui até ficar seguro. Por favor, vá embora.
+2||Desça até o canal! Siga as cordas!
+3||Aqui em cima!
+4||O que está acontecendo com a torre?
+5||SOCORRO!
+6||Puxa vida, lá se vai o nosso esconderijo...
+7||O que É essa coisa branca?
+8||O portão fica do outro lado!
+9||Você vai ter que pular lá embaixo!
+10||Use o trilho de carga! Você está quase lá!
+11||Olha este lugar! Simplesmente... sumiu!
+12||Por aqui! Pelas casas em ruínas!
+13||Ei, este é o portão antigo do Distrito Vermelho!
+==
+14|Quest|Fuja do Distrito Externo.
+15|Quest|Vamos sair daqui!
+==
+16|NPC_Normal_1|O-o que está acontecendo? / Pra onde foi toda a cor? / Por que tudo ficou tão... pálido?
+17|Bubble After Dialogue|Eu... eu não sei o que fazer!
+==
+18|Main_Sheep|O que está acontecendo? Koru, vamos sair daqui! AGORA!
+==
+19|NPC_Normal_1|Cuidado nesta área.
+20|NPC_Normal_1|Aqueles monstrinhos brancos ali atacam assim que te veem, e você não consegue machucar eles.
+21|Bubble After Dialogue|Tem mais deles lá pra trás, então cuidado!
+==
+22|NPC_Normal_1|Koru, você conseguiu! Eu vi o seu esconderijo ser atingido por aquela gosma e pensei...
+23|Main_Sheep|Que bom ver você também. Tem alguma ideia do que está acontecendo?
+24|NPC_Normal_1|A única coisa que eu sei é que aqui não é seguro. Todo mundo está indo para o Distrito do Mercado. A cidade inteira vai se reunir lá.
+25|NPC_Normal_1|Vou ficar para trás com alguns voluntários e mostrar o caminho pra todo mundo. Fique de olho neles e nas pessoas que precisam de ajuda.
+26|Main_Sheep|Entendido!
+27|NPC_Normal_1|Boa sorte!
+28|Bubble After Dialogue|Agora siga para o Distrito do Mercado.
+==
+29|NPC_Normal_1|O-obrigado. / A gente ficou preso por esses caixotes que caíram / e agora o meu amigo está... / Eu tenho que sair daqui.
+==
+30|NPC_Normal_1|Obrigado! Me siga, eu sei o caminho!
+######## b_bleakdream_00_loc.txt
+==
+0||POR AQUI!
+==
+1|Quest|Encontre uma saída!
+==
+2|Spirit_Red|O QUE UM TINKER ESTÁ FAZENDO AQUI?! / 
+3|Spirit_Red|APOSTO QUE VOCÊ TEM ALGUMA COISA A VER COM TUDO ISSO! / MAS PELA SUA CARA / VOCÊ NÃO FAZ IDEIA DO QUE ESTÁ ROLANDO! / 
+4|Spirit_Red|TÁ BOM, DEPOIS EU ARRANCO AS RESPOSTAS DE VOCÊ NO SOCO! / SIGA OS MEUS SINAIS QUE EU TE LEVO PRA UM LUGAR SEGURO!
+==
+5|Spirit_Red|RÁPIDO, A PALIDEZ ESTÁ VINDO!!
+6|Spirit_Red|LEMBRE-SE, SEGURE <run/> PARA CORRER!!
+######## b_gooddream_00_loc.txt
+==
+0||A Cidade das Cores está despedaçada, e o seu povo, dividido.
+1||A solução para esse problema está escondida dentro da torre.
+2||Este é o mundo dos sonhos, de onde vêm as ideias e os pensamentos.
+3||Acho que aquilo foi uma lembrança. A Cidade das Cores era assim antigamente.
+4||Acho que você já viu o que estamos enfrentando.
+5||E acho que estamos quase chegando!
+6||O seu amigo Tap está ali! Vamos ver como ele está.
+7||Vamos em frente.
+8||Olha, ali. Aquele deve ser o sonho do Muddy.
+9||Talvez a gente até veja sonhos dos seus amigos.
+10||Vamos. Eu explico tudo no caminho.
+11||Hum, o que tem nesta próxima plataforma?
+12||Vamos usar isso como atalho até a torre.
+==
+13|Quest|Encontre o caminho até a torre.
+==
+14|Spirit_Purple|Aqui está: o portão da torre. / Ufa, que viagem. / Mas eu gosto de estar aqui. / Os outros Espíritos das Cores também gostavam...
+15|Spirit_Purple|Deixa pra lá. / Vamos entrar na torre. / Cuidado! Pode ter guardas do outro lado.
+==
+16|NPC_Farmer|Oi, Koru. Hoje não tem trabalho.
+17|NPC_Farmer|Por que não visita os outros distritos? / Aposto que os cidadãos Vermelhos iam adorar ver seus golpes de luta.
+18|NPC_Farmer|Ou que tal escalar o grande moinho verde? / Você também podia mostrar seu talento de montar coisas para os habitantes do Distrito Azul!
+19|NPC_Farmer|Não seja tímido. / Aqui na Cidade das Cores somos todos amigos.
+==
+20|Main_Sheep|E é por isso que você nunca, jamais, deve mostrar fotos de insetos pro Koru.
+21|NPC_Normal_1|Você é tão inteligente, Tap. Ninguém na Cidade das Cores sabe mais que você!
+22|NPC_Small_1|Você é a pessoa mais legal do mundo! / Queria ser igual a você!
+23|NPC_Big_1|Ora, eu proponho que todos sejam iguais a você!
+24|NPC_Bolzo|Tap, me desculpe por ter te machucado. Só eu mesmo pra ser tão incrivelmente burro! Por favor, vamos ser amigos.
+25|Spirit_Purple|Uau, o seu amiguinho tem um ego e tanto. / Mas ele parece bem melhor agora.
+26|Spirit_Purple|Aquele sonho era exatamente o que ele precisava. / Tenho certeza de que ele logo vai ficar bem de novo.
+==
+27|Spirit_Purple|Bom, isto parece mais com os dias de hoje. Vamos ver como esta cidade ficou colorida.
+28|NPC_Normal_1|Vocês dois são burros! O vermelho é a melhor cor de todas! Verde e azul fedem!
+29|NPC_Big_1|Por que você diz essas coisas?!
+30|NPC_Small_1|Não tô ouvindo! NÃO TÔ OUVINDO!
+31|NPC_Normal_1|Ah, quem precisa de vocês! Vou voltar pro Distrito Vermelho, onde só cidadãos Vermelhos podem entrar.
+32|NPC_Small_1|E-e daí?! O Distrito Verde é o único lugar onde eu fico a salvo de gente como você!
+33|NPC_Big_1|Preciso ficar longe de você. De volta pro Distrito Azul!
+######## b_hideout_00_loc.txt
+==
+0||*BARULHO*
+1||Não se preocupe. Vai ficar tudo bem.
+2||Pise no portal quando estiver pronto.
+3||Agora, para a Torre! Por favor, pise no portal.
+4||ZZZzzzZZZ
+5||Fique perto do Tap e aperte <use/> para curar ele.
+==
+6|Quest|Volte para o esconderijo
+7|Quest|Volte para o esconderijo
+8|Quest|Investigue o barulho.
+==
+9|Spirit_Purple|Você é amigo dele, não é? / Ele está muito mal.
+10|Spirit_Purple|Não adianta tentar consertar ele assim. / Papel e cola não ajudam / quando a ferida é por dentro.
+11|Spirit_Purple|Eu sou o Espírito Roxo, / um dos Espíritos das Cores deste mundo.
+12|Spirit_Purple|Desculpe ter invadido a sua casa desse jeito.
+13|Spirit_Purple|Mas eu preciso da sua ajuda, / e parece que você precisa da minha.
+14|Spirit_Purple|Tem alguma coisa muito errada com / o povo da Cidade das Cores. / Vocês dois aprenderam isso do jeito difícil hoje. / Mas isso vem piorando há anos.
+15|Spirit_Purple|Existe um jeito de consertar isso...
+16|Spirit_Purple|mas eu não consigo sozinho.
+17|Spirit_Purple|Preciso de alguém com talentos especiais.
+18|Spirit_Purple|Preciso de um Tinker.
+19|Spirit_Purple|Talvez você nem saiba disso, Koru, / mas você é um deles.
+20|Spirit_Purple|Se você vier comigo / até a Torre da Cidade das Cores...
+21|Spirit_Purple|eu te dou o poder / de curar o seu amigo!
+22|Spirit_Purple|Olha, / eu sei que você não tem motivo pra confiar em mim...
+23|Spirit_Purple|mas preciso da sua resposta agora.
+24|Spirit_Purple|Que ótimo! Muito bem, primeiro vamos curar o seu amigo. Vou te emprestar o meu poder. Depois é só ficar perto do Tap e apertar <use/>.
+==
+25|Spirit_Purple|Muito bem! Ele já parece melhor. Agora...
+26|Spirit_Purple|Pronto, está estável. / Fique em cima do portal quando estiver pronto.
+==
+27|NPC_Normal_1|Ei, Koru! Ainda acordado a esta hora?
+28|NPC_Normal_1|E-ei, o que foi aquilo? / A-alguma coisa voou pra dentro da sua árvore!
+######## b_palace_00_loc.txt
+==
+0||Porto Azul. Orgulhoso dos seus muitos canhões.
+1||Cadê o Roxo?
+2||A Torre da Cidade das Cores. É o prédio onde estamos.
+3||No Distrito Verde, eles moem cristais até virar pó colorido.
+4||... Não sei o que dizer.
+5||Distrito do Mercado. O centro cultural da Cidade das Cores.
+6||Um estudo de criaturas selvagens. Belas cores...
+7||General Barba Azul. O filho dele é o chefe do Distrito Azul.
+8||Mandamos cores para todo canto de Tinkerworld!
+9||Um autorretrato de Rob Boss, o maior pintor de Tinkerworld.
+10||Faz muito tempo desde a última vez que nos reunimos aqui.
+11||Ei, as cortinas estão um pouco abertas!
+12||Bom, é esta sala! E as cortinas estão abertas...
+13||Cúpula Vermelha. A maior fábrica de cores da Cidade das Cores.
+14||No Distrito Vermelho, eles transformam o pó em cores diferentes.
+15||Pelo menos o sol está sempre se divertindo.
+16||Lá está o Azul! Vá em frente, toque no quadro!
+17||Até o sol precisa dormir, sabia?
+18||Talvez ele esteja escondido atrás delas!
+19||As cavernas. Antigamente tocavam músicas ótimas lá.
+20||Distrito Azul. Aqui eles refinam e despacham as nossas cores.
+21||Os cidadãos Azuis adoram um bolo.
+22||Então, é... ESTA é a Galeria da Cidade das Cores?!
+23||Uma loja de pó. Tem um monte delas no Distrito Verde.
+24||Aquele é o Vermelho! Vamos, toque no quadro!
+25||Cúpula Verde. O Verde se esconde de todo mundo lá dentro.
+26||É o Verde! Por favor, toque no quadro!
+27||Aposto que ele está na galeria!
+28||O laboratório de testes do Doc Brown. Não sei se ainda existe.
+29||Cúpula Azul. Linda para uns, deprimente para outros.
+==
+30|Normal|GUARDA: Quem está fazendo esse barulho?
+31|Quest|Examine o quadro enorme.
+32|Quest|Encontre um jeito de abrir as cortinas.
+33|Normal|GUARDA: Estou te vendo!
+34|Quest|Encontre o Espírito Roxo.
+35|Quest|Chegue ao outro lado do salão.
+36|Quest|Recolora o quadro da Cidade das Cores
+37|Normal|Quadro errado! Tente de novo.
+38|Normal|Ordem errada! Comece de novo.
+==
+39|Spirit_Purple|Conseguimos! / Esta é a grande galeria da Cidade das Cores!
+40|Spirit_Purple|Os quadros mais importantes da cidade / são guardados e expostos aqui. / O que precisamos está atrás daquelas cortinas enormes!
+41|Spirit_Purple|Tem um truque para abrir as cortinas. / Precisamos encontrar os quadros / dos meus três irmãos espíritos:
+42|Spirit_Purple|O Espírito Vermelho...
+43|Spirit_Purple|... o Espírito Verde...
+44|Spirit_Purple|... e o Espírito Azul.
+45|Spirit_Purple|Temos que tocar nos três numa ordem certa. Deve ter alguma pista por aqui que indica a ordem correta. Fique de olhos bem abertos!
+==
+46|Spirit_Blue|O que aconteceu com este lugar, que já foi tão belo e magnífico?
+47|Spirit_Green|Que emocionante! A gente devia explorar / cada cantinho!
+48|Spirit_Red|Nem pensar, não temos tempo pra isso! PRECISAMOS ACHAR O ROXO! VAI!
+==
+49|Spirit_Bleak|Você voltou. E trouxe uns velhos amigos. Que bom.
+50|Spirit_Bleak|Vou destruir todos vocês.
+51|Main_Sheep|Roxo! Você tem que parar!
+52|Spirit_Blue|Isto é loucura!
+53|Spirit_Green|Vamos voltar a ser amigos, tá?
+54|Spirit_Red|Prontos ou não, nós vamos entrar!
+55|Spirit_Bleak|Sim, entrem. As últimas lembranças da Cidade das Cores vão desaparecer para sempre, junto com vocês.
+==
+56|Spirit_Purple|Estamos dentro da Torre! / Agora temos que chegar à galeria.
+57|Spirit_Purple|É aquela sala bem iluminada lá em cima, na sacada. Vamos ter que cortar caminho pelo salão pra chegar lá.
+58|Spirit_Purple|Os quadros daqui são extremamente valiosos, então os guardas vão torrar qualquer intruso que encontrarem.
+59|Spirit_Purple|Não deixe que eles te vejam!
+==
+60|Spirit_Purple|Obrigado, Koru. O resto eu faço sozinho.
+61|Spirit_Purple|Admito que não foi justo usar você assim. / Se é que vale alguma coisa, sinto muito. Adeus, Koru.
+62|Spirit_Bleak|Muito bem, hora de trabalhar. Vou apagar a Cidade das Cores inteira da existência. Quanto a você...
+63|Spirit_Bleak|Adeus, pequeno Tinker. Agora, para a Torre.
+==
+64|Spirit_Purple|Lá está! O quadro da Cidade das Cores!
+65|Spirit_Purple|Foi a primeiríssima ideia / de uma cidade das cores! / Ele está ligado à própria essência deste lugar.
+66|Spirit_Purple|Como você pode ver, a minha cor não está lá. / O céu acima da cidade era roxo.
+67|Spirit_Purple|Mas eu fui esquecido, e agora o quadro foi separado, igualzinho aos habitantes da Cidade das Cores.
+68|Spirit_Purple|Vá em frente e toque no quadro com o meu poder. Assim, podemos devolver a minha cor junto das outras.
+69|Spirit_Purple|E deixar esta cidade inteira de novo!
+######## c_reddistrict_00_dome_loc.txt
+==
+0||Onde eu estou?
+1||Por aqui!
+2||Opa! Esses caras atiram!
+3||Pule aqui embaixo!
+4||Vamos seguir o Bolzo e a turma dele!
+5||Mostre a eles o poder da força apertando <red/>.
+6||Por que a minha calça está molhada?
+7||Alguém me deu um soco na cara?
+8||Aqui embaixo!
+9||Vá socar esses atiradores!
+==
+10|Quest|Fale com o Bolzo.
+11|Quest|Recolora os amigos do Bolzo.
+12|Quest|Alcance o Bolzo e a gangue dele.
+13|Quest|Derrote o gerador pálido.
+14|Quest|Encontre um caminho até o Espírito Vermelho.
+15|Quest|Derrote os atiradores (<counter=6>).
+16|Quest|Siga os símbolos.
+17|Quest|Saia da cúpula.
+==
+18|Main_Sheep|A Cúpula Vermelha. / Quem pintou esses símbolos queria que a gente viesse pra cá. / Ei, o que é aquilo ali?
+19|Main_Sheep|O Bolzo e a gangue dele... / Parece que eles estão mal. / Acha que a gente devia ir falar com eles? / Eles podem ser uns nojentos, mas mesmo assim...
+20|Main_Sheep|Por que será que eles vieram pra cá, afinal? / Vamos descobrir, tá?
+==
+21|NPC_Bolzo|Nada mal, cara de macaco. / Uma surrinha também não fez mal pra eles. / Agora, antes de a gente sair daqui, / você tem que dar um jeito / num bando desses atiradores irritantes. / Foi por causa deles que a gente ficou preso, pra começo de conversa. / Eu digo pra você fazer uma visitinha a eles. / E aproveita pra distribuir uns socos!
+==
+22|NPC_Bolzo|Seja lá o que você fez, aquela gosma não gostou nem um pouco. Só que você esqueceu uma coisa...
+23|NPC_Bolzo|Os meus parceiros ainda estão congelados! / Faz alguma coisa!
+24|Bubble After Dialogue|Você não passa daqui enquanto os meus parceiros não forem curados!
+==
+25|NPC_Bolzo|Cara de macaco? / O que você está fazendo aqui? / Não, pera, eu nem ligo. / Você viu o que aconteceu com os meus amigos?
+26|NPC_Bolzo|A gente veio aqui pedir ajuda pro Espírito Vermelho. Ele não fala mais com a gente, o povo Vermelho, mas eu achei que tinha que tentar, sabe?
+27|NPC_Bolzo|Agora não importa, não posso deixar os meus caras assim. Suba até o santuário, se conseguir! Mas se o Espírito Vermelho te ajudar... Só não se esqueça da gente, tá?
+==
+28|Spirit_Red|AÍ ESTÁ VOCÊ!!!
+29|Spirit_Red|Desculpe... / Quer dizer... aí está você. /  Fico feliz que você seguiu os meus símbolos como eu disse.
+30|Spirit_Red|MUITO FELIZ!!
+31|Spirit_Red|Desculpe, sempre explode de dentro de mim. /  Apesar de eu morar neste templo relaxante...
+32|Spirit_Red|EU ESTOU, NO MOMENTO, O CONTRÁRIO DE EQUILIBRADO!!!
+33|Main_Sheep|Taaa bom... / Bem, pode contar pra gente o que está acontecendo? / Ou por que trouxe a gente aqui?
+34|Spirit_Red|POSSO!!!
+35|Spirit_Red|Desculpe... Bem, antes de tudo: a Palidez está destruindo a cidade.
+36|Main_Sheep|A Palidez? / Você diz aquela coisa branca?
+37|Spirit_Red|NOSSA, COMO VOCÊ É ESPERTO!!!
+38|Spirit_Red|Desculpe, mas sim. É a força mais destrutiva de Tinkerworld. Se não a detivermos, / a Cidade das Cores vai ser destruída.
+39|Main_Sheep|E como a gente vai deter isso? / Com um esfregão bem grande?
+40|Spirit_Red|Você não sabe mesmo? O seu amigo aí do cabelo chique...
+41|Spirit_Red|Ele é um Tinker!
+42|Main_Sheep|Hã... essa é nova. Aposto que você nem sabe o que isso quer dizer, né, Koru?
+43|Spirit_Red|Explico depois. Agora tem coisas mais importantes pra resolver!
+44|Spirit_Red|Olhe o estado da minha cúpula...
+45|Spirit_Red|E olhe a minha varanda! Um desses geradores pálidos se instalou bem à vontade lá.
+46|Spirit_Red|Você é um Tinker. / Isso te torna capaz de usar o meu poder. / Você pode usar ele para lutar contra a Palidez.
+47|Spirit_Red|FOI POR ISSO QUE EU TE CHAMEI AQUI!!!
+48|Spirit_Red|Desculpe...
+49|Spirit_Red|AH, QUE SE DANE! /  VAMOS SOCAR UM POUCO DE COR NA CARA DELES!!
+==
+50|Spirit_Red|Agora SIM, é assim que uma cúpula deve ser.
+51|Main_Sheep|Incrível! Toda essa cor saiu daquela... coisa?!
+52|Spirit_Red|CLARO QUE SAIU!
+53|Spirit_Red|Desculpe... mas sim. / Toda essa cor drenada tem que ir pra algum lugar.
+54|Spirit_Red|Quando o Koru derrotou aquela criatura, a cor que ela guardava foi libertada.
+55|Main_Sheep|A gente viu uma coisa parecida quando o caminho pro Distrito do Mercado foi bloqueado.
+56|Spirit_Red|O QUÊ?! POR QUE NÃO DISSERAM ANTES?!
+57|Main_Sheep|Mas eu só estava...
+58|Spirit_Red|Não temos tempo a perder! Pegue aquela plataforma de salto, ela deve levar a gente perto da saída.
+59|Spirit_Red|ANDA!
+==
+60|Main_Sheep|A Cúpula Vermelha. / Quem pintou esses símbolos queria que a gente viesse pra cá. / E olha quem está ali!
+61|Main_Sheep|O Bolzo e a gangue dele... / Parece que eles estão mal. / Acha que a gente devia ir ver o que eles têm? / Eles podem ser uns nojentos, mas mesmo assim...
+62|Main_Sheep|Vamos ver se a gente consegue chegar até eles, tá?
+==
+63|NPC_Bolzo|Você conseguiu mesmo, cara de macaco! Acho que agora tem uma coisa que eu preciso fazer. Escuta bem, eu só vou dizer uma vez: / ...
+64|NPC_Bolzo|Valeu... fico te devendo uma.
+65|NPC_Bolzo|Beleza, pessoal, / vamos dar o fora daqui e ir pro Distrito do Mercado!
+66|Main_Sheep|...
+67|Main_Sheep|Isso... aconteceu mesmo?
+######## c_reddistrict_00_dome_loc.txt
+==
+0||Onde eu estou?
+1||Por aqui!
+2||Opa! Esses caras atiram!
+3||Pule aqui embaixo!
+4||Vamos seguir o Bolzo e a turma dele!
+5||Mostre a eles o poder da força apertando <red/>.
+6||Por que a minha calça está molhada?
+7||Alguém me deu um soco na cara?
+8||Aqui embaixo!
+9||Vá socar esses atiradores!
+==
+10|Quest|Fale com o Bolzo.
+11|Quest|Recolora os amigos do Bolzo.
+12|Quest|Alcance o Bolzo e a gangue dele.
+13|Quest|Derrote o gerador pálido.
+14|Quest|Encontre um caminho até o Espírito Vermelho.
+15|Quest|Derrote os atiradores (<counter=6>).
+16|Quest|Siga os símbolos.
+17|Quest|Saia da cúpula.
+==
+18|Main_Sheep|A Cúpula Vermelha. / Quem pintou esses símbolos queria que a gente viesse pra cá. / Ei, o que é aquilo ali?
+19|Main_Sheep|O Bolzo e a gangue dele... / Parece que eles estão mal. / Acha que a gente devia ir falar com eles? / Eles podem ser uns nojentos, mas mesmo assim...
+20|Main_Sheep|Por que será que eles vieram pra cá, afinal? / Vamos descobrir, tá?
+==
+21|NPC_Bolzo|Nada mal, cara de macaco. / Uma surrinha também não fez mal pra eles. / Agora, antes de a gente sair daqui, / você tem que dar um jeito / num bando desses atiradores irritantes. / Foi por causa deles que a gente ficou preso, pra começo de conversa. / Eu digo pra você fazer uma visitinha a eles. / E aproveita pra distribuir uns socos!
+==
+22|NPC_Bolzo|Seja lá o que você fez, aquela gosma não gostou nem um pouco. Só que você esqueceu uma coisa...
+23|NPC_Bolzo|Os meus parceiros ainda estão congelados! / Faz alguma coisa!
+24|Bubble After Dialogue|Você não passa daqui enquanto os meus parceiros não forem curados!
+==
+25|NPC_Bolzo|Cara de macaco? / O que você está fazendo aqui? / Não, pera, eu nem ligo. / Você viu o que aconteceu com os meus amigos?
+26|NPC_Bolzo|A gente veio aqui pedir ajuda pro Espírito Vermelho. Ele não fala mais com a gente, o povo Vermelho, mas eu achei que tinha que tentar, sabe?
+27|NPC_Bolzo|Agora não importa, não posso deixar os meus caras assim. Suba até o santuário, se conseguir! Mas se o Espírito Vermelho te ajudar... Só não se esqueça da gente, tá?
+==
+28|Spirit_Red|AÍ ESTÁ VOCÊ!!!
+29|Spirit_Red|Desculpe... / Quer dizer... aí está você. /  Fico feliz que você seguiu os meus símbolos como eu disse.
+30|Spirit_Red|MUITO FELIZ!!
+31|Spirit_Red|Desculpe, sempre explode de dentro de mim. /  Apesar de eu morar neste templo relaxante...
+32|Spirit_Red|EU ESTOU, NO MOMENTO, O CONTRÁRIO DE EQUILIBRADO!!!
+33|Main_Sheep|Taaa bom... / Bem, pode contar pra gente o que está acontecendo? / Ou por que trouxe a gente aqui?
+34|Spirit_Red|POSSO!!!
+35|Spirit_Red|Desculpe... Bem, antes de tudo: a Palidez está destruindo a cidade.
+36|Main_Sheep|A Palidez? / Você diz aquela coisa branca?
+37|Spirit_Red|NOSSA, COMO VOCÊ É ESPERTO!!!
+38|Spirit_Red|Desculpe, mas sim. É a força mais destrutiva de Tinkerworld. Se não a detivermos, / a Cidade das Cores vai ser destruída.
+39|Main_Sheep|E como a gente vai deter isso? / Com um esfregão bem grande?
+40|Spirit_Red|Você não sabe mesmo? O seu amigo aí do cabelo chique...
+41|Spirit_Red|Ele é um Tinker!
+42|Main_Sheep|Hã... essa é nova. Aposto que você nem sabe o que isso quer dizer, né, Koru?
+43|Spirit_Red|Explico depois. Agora tem coisas mais importantes pra resolver!
+44|Spirit_Red|Olhe o estado da minha cúpula...
+45|Spirit_Red|E olhe a minha varanda! Um desses geradores pálidos se instalou bem à vontade lá.
+46|Spirit_Red|Você é um Tinker. / Isso te torna capaz de usar o meu poder. / Você pode usar ele para lutar contra a Palidez.
+47|Spirit_Red|FOI POR ISSO QUE EU TE CHAMEI AQUI!!!
+48|Spirit_Red|Desculpe...
+49|Spirit_Red|AH, QUE SE DANE! /  VAMOS SOCAR UM POUCO DE COR NA CARA DELES!!
+==
+50|Spirit_Red|Agora SIM, é assim que uma cúpula deve ser.
+51|Main_Sheep|Incrível! Toda essa cor saiu daquela... coisa?!
+52|Spirit_Red|CLARO QUE SAIU!
+53|Spirit_Red|Desculpe... mas sim. / Toda essa cor drenada tem que ir pra algum lugar.
+54|Spirit_Red|Quando o Koru derrotou aquela criatura, a cor que ela guardava foi libertada.
+55|Main_Sheep|A gente viu uma coisa parecida quando o caminho pro Distrito do Mercado foi bloqueado.
+56|Spirit_Red|O QUÊ?! POR QUE NÃO DISSERAM ANTES?!
+57|Main_Sheep|Mas eu só estava...
+58|Spirit_Red|Não temos tempo a perder! Pegue aquela plataforma de salto, ela deve levar a gente perto da saída.
+59|Spirit_Red|ANDA!
+==
+60|Main_Sheep|A Cúpula Vermelha. / Quem pintou esses símbolos queria que a gente viesse pra cá. / E olha quem está ali!
+61|Main_Sheep|O Bolzo e a gangue dele... / Parece que eles estão mal. / Acha que a gente devia ir ver o que eles têm? / Eles podem ser uns nojentos, mas mesmo assim...
+62|Main_Sheep|Vamos ver se a gente consegue chegar até eles, tá?
+==
+63|NPC_Bolzo|Você conseguiu mesmo, cara de macaco! Acho que agora tem uma coisa que eu preciso fazer. Escuta bem, eu só vou dizer uma vez: / ...
+64|NPC_Bolzo|Valeu... fico te devendo uma.
+65|NPC_Bolzo|Beleza, pessoal, / vamos dar o fora daqui e ir pro Distrito do Mercado!
+66|Main_Sheep|...
+67|Main_Sheep|Isso... aconteceu mesmo?
+######## d_marketdistrict_00_loc.txt
+==
+0||A sua família do Distrito Verde conseguiu chegar aqui?
+1||Aham. Você não acredita como eles mudaram!
+2||Por que isso está acontecendo com a Cidade das Cores?
+3||Nenhum Azul?! POR QUE NÃO TEM NINGUÉM AQUI?!
+4||Que emocionante! Aperte <greenbuff/>!!!
+5||Visite o Canto Vermelho para treinar luta!
+6||Visite o Canto Vermelho para treinar luta!
+7||Que bom que você conseguiu chegar aqui.
+8||Estou ansioso pra ver como você vai enfrentar a Palidez, Koru.
+9||Nós acreditamos em você, Koru!
+10||Isso não é hora de tirar soneca, grandalhão!
+11||Visite o Canto Vermelho para treinar luta!
+12||Segure <red/> para dar um soco forte.
+13||Acho que estou começando a gostar de vocês, Externos.
+14||Vazio. Será que estão escondidos em algum lugar?
+15||Então o Koru te ajudou também?
+16||Olá.
+17||Só um punhado de Azuis conseguiu chegar aqui...
+18||Deixem-me contemplar meu reflexo miserável neste lago.
+19||Vai, cara de maca... Koru!
+20||Segure <red/> para dar um soco forte. Ele quebra escudos e objetos duros.
+21||É agora, amigo! Aperte <bluebuff/> e atravesse!
+22||Esses Vermelhos comem que é uma beleza.
+23||Visite o Canto Vermelho para treinar luta!
+24||É? Vai entender.
+25||Não fique aí sentado de bunda pro ar! Tem trabalho pra fazer!
+26||Visite o Canto Vermelho para treinar luta!
+27||Faz muito tempo que a gente não vem aqui.
+28||Hum, acha que os Azuis não conseguiram chegar?
+29||Eu consigo! Eu consigo! Eu consigo!
+30||Olá, amiguinho. Encontrou todos os Pincéis Flutuantes?
+31||Vocês, Vermelhos, não são tão malvados e assustadores, afinal.
+32||Eles desenham comida boa, então acho que são gente boa.
+33||Será que os Externos não vão desperdiçar a nossa cor?
+34||Então você é um Tinker, é?
+35||Não faço ideia.
+36||Uau! Quanto espaço! ESPAAAAÇO!
+37||Agora! Aperte <redbuff/>!
+38||Esses Verdes não te dão nos nervos?
+39||Valeu! Você também não é nada mau.
+40||Acho que isso compensa o quanto eles são irritantes.
+41||Aguardarei ansiosamente o seu retorno, jovem Tinker.
+42||Koru, foi você que trouxe os Verdes pra cá?
+43||Os Verdes trouxeram montes de pó.
+44||Espero que os Vermelhos continuem na paz.
+45||Eu não ligo pra eles. Eles são bem fofos.
+46||Todos a bordo!
+47||Eu não teria conseguido, se não fosse o Koru.
+48||Visite o Canto Vermelho para treinar luta!
+49||A gente não vai pescar nada com esse buraco sinistro na água.
+50||Pronto, baixinho? Vamos segurar a Palidez!
+51||Por que não tem ninguém do Distrito Verde aqui?
+52||Pega esses Palidinhos!
+53||Visite o Canto Vermelho para treinar luta!
+54||Então nenhum dos Azuis se deu ao trabalho de aparecer?
+55||Vai saber? Talvez não tenha nenhum motivo em especial.
+56||Como será que os Azuis estão...
+57||É bom estar no Distrito do Mercado de novo.
+58||Z-Z-Z-Z-Z
+59||Ouvi dizer que um Tinker salvou o último grupo de pessoas.
+60||EI!! POR QUE ISSO NÃO FUNCIONA?!!
+61||Dê orgulho pra gente, garoto.
+62||Trouxe mais pincéis flutuantes pra mim, amiguinho?
+63||O Brik foi para o Distrito Azul.
+64||Por que você está de moleza aqui?
+65||Quase nenhum cidadão Azul... a coisa deve estar feia no Distrito Azul.
+66||Não se preocupe, eles vão ficar seguros com a gente.
+67||Te digo, foi assustador demais!
+68||Ei, cuidado com o rabo!
+69||Volte são e salvo, ouviu bem?!
+70||Espero que os caldeirões velhos ainda funcionem.
+71||Visite o Canto Vermelho para treinar luta!
+72||Ei, você aí em cima! Hora de pôr o pó!
+73||Aposto que estão todos escondidos debaixo da cama.
+74||Espero que o resto deles esteja bem.
+75||Ei, Verdes!? Não se preocupem, EU NÃO SOU ASSUSTADOR!!!
+76||O que ele está dizendo lá embaixo?
+77||Vocês vieram mesmo de barco?
+78||Hã, isso era pra acontecer?
+79||Bom, preparar cor dá muito trabalho.
+80||Os nossos santuários recarregam o seu medidor de poder.
+81||Ufa, que bom que finalmente estamos seguros.
+82||Aposto que os Vermelhos sabem esmagar esses cristais grandes.
+83||Vai saber o que se passa naquelas cabeças-duras.
+84||Eu ficaria vendo isso o dia todo.
+85||Abaixa!
+86||Sim... vazio como o abismo que é o meu coração.
+87||Cara, olha os Azuis! EI, VOCÊ! ACORDA!
+88||Seja o que for que está dentro da Torre, adora se exibir.
+89||E aí, Koru. Mandou bem, cara!
+90||Ele segurou os Palidinhos pra gente poder construir os barcos.
+==
+91|Quest|Siga o Muddy.
+92|Quest|Encontre um jeito de entrar no Distrito Verde
+93|Quest|Explore o Distrito do Mercado e depois fale com o Mr. Mi.
+94|Quest|Lance o poder do Verde no portal!
+95|Quest|Use o Dojo do Brik para liberar o soco forte.
+96|Quest|Siga o Muddy.
+97|Quest|Siga o Doc Brown.
+98|Quest|Explore o Distrito do Mercado e depois fale com o amigo do Muddy.
+99|Quest|Use o poder do Vermelho para ativar o portal.
+100|Quest|Embarque no Aeropapel.
+101|Quest|Fale com os outros.
+102|Quest|Encontre o Doc Brown e o Mr. Mi no portal.
+103|Quest|Use o escudo do Azul para entrar no portal!
+104|Quest|Vá até o portal!
+==
+105|NPC_Admiral|Aqui estamos. / E bem na hora. Meus homens estão evacuando todos para os navios. / Não há tempo a perder! / Vá até aquele portal, rapaz!
+==
+106|NPC_Scarlett|Ah, Muddy. / É bom ver você.
+107|NPC_Farmer|Você também, velho toco. Escutem todos, tenho o prazer de apresentar o chefe do Distrito do Mercado. O honorável...
+108|NPC_Farmer|Mr. Mi!
+109|Main_Sheep|...
+110|Main_Sheep|... sério? Mr. MI?!
+111|NPC_Scarlett|É uma honra conhecer todos vocês. Koru, Tap. Os seus nomes são muito elogiados / pelos cidadãos Externos e Vermelhos.
+112|Main_Sheep|Hã... obrigado, eu acho.
+113|NPC_Scarlett|Bem, pelo que entendi, vocês sabem a causa da nossa situação atual. / Eu gostaria de uma explicação.
+114|Main_Sheep|Sim, o Koru contou tudo pra gente no caminho até aqui.
+115|Spirit_Red|VERSÃO CURTA...
+116|Spirit_Red|Hã... desculpe. Resumindo a história, o meu irmão Roxo usou as habilidades de Tinker do Koru para entrar na Torre e invocar a Palidez.
+117|NPC_Scarlett|O Espírito Roxo? ... preocupante! Quais são os motivos dele?
+118|Main_Sheep|A gente não sabe. O Koru disse que o Espírito Roxo queria consertar a Cidade das Cores.
+119|Spirit_Red|Ele só disse isso pra enganar o Koru. Temos que entrar na Torre...
+120|Spirit_Red|E COLOCAR JUÍZO NELE NA BASE DO SOCO!!!
+121|NPC_Scarlett|Hummm... e como vocês vão chegar à Torre?
+122|NPC_Scarlett|Os navios não alcançam a ilha flutuante. O buraco no mar engole tudo.
+123|Spirit_Red|QUEM PRECISA DE NAVIOS?!
+124|Spirit_Red|Mil desculpas. Mas, sério, / por que a gente não usa logo o portal?
+125|Spirit_Red|Ele foi construído para tempos como estes! E o Koru pode usar os meus poderes para despertar ele!
+126|NPC_Scarlett|Seus pensamentos são rápidos. Apressados. Mas não vou impedi-los. Vão em frente.
+127|Spirit_Red|ISSO! VAMOS, KORU! PARA O PORTAL!
+==
+128|NPC_Son|Olha, pai, é o Koru!
+129|NPC_Father|Olá, rapazinho! / Que bom ver que você está bem.
+130|NPC_Son|Conta pra ele o segredo, pai!
+131|NPC_Father|S-sim, deixa eu só ver / se eu decorei direito.
+132|NPC_Father|Bom, um tempo atrás, nós, os Verdes, deixamos um lote de cristais e outras mercadorias no Distrito do Mercado.
+133|NPC_Son|A gente deixou os Vermelhos vigiando / porque eles são malvados e bravos.
+134|NPC_Father|Pelo menos eram, naquela época. / Ainda tenho pesadelos com isso.
+135|NPC_Father|Enfim, a questão é que / as mercadorias estão trancadas no Canto Vermelho. / É preciso digitar um código para chegar até elas. / 
+136|NPC_Father|Não sei dizer exatamente qual é o código. / A frase para lembrar dele era...
+137|NPC_Son|Para o portão destravar, / Verde e Vermelho vão se assar.
+138|NPC_Father|... vão alternar, filho. / E obrigado por estragar o final dramático.
+139|NPC_Father|Então, se você estiver procurando cristais ou outras mercadorias, / procure um interruptor com código no Canto Vermelho.
+140|Bubble After Dialogue|Para o portão destravar, Verde e Vermelho vão alternar.
+==
+141|NPC_Bolzo|E aí, cara de macaco, saco de lã! E qual é o plano? Agora vocês fazem favor pro velho toco?
+142|Main_Sheep|Ah, claro! Na verdade, estamos indo pro Distrito Verde. Tentar salvar a cidade e tal.
+143|NPC_Bolzo|É, saquei. Sabe, eu andei pensando...
+144|Main_Sheep|Sério? Doeu?
+145|NPC_Bolzo|Grrrrrrr... !
+146|Main_Sheep|Tá, tá, é brincadeira.
+147|NPC_Bolzo|Ah, que seja. Assim que os meus rapazes descansarem, a gente vai pro Distrito Verde também.
+148|Main_Sheep|Pra fazer o quê?
+149|NPC_Bolzo|Pensei em ajudar o pessoal a fugir. / Reunir todo mundo aqui.
+150|NPC_Bolzo|A gente não serve pra muita coisa aqui mesmo, e conhece a cidade como a palma do rabo. A gente pode ser os únicos capazes de fazer isso.
+151|Main_Sheep|Isso... na verdade não é uma má ideia!
+152|NPC_Bolzo|Surpreso?
+153|Main_Sheep|Imensamente!
+154|NPC_Bolzo|Tá bom, então a gente se vê por aí, eu acho. Boa sorte... Koru. Você também, saco de lã!
+==
+155|NPC_Scarlett|Vocês voltaram. / Minha fé nas suas habilidades foi mais do que justificada.
+156|Main_Sheep|Como estão as coisas? / Todo mundo embarcou nos navios?
+157|NPC_Scarlett|Sim, bem a tempo. / Parece que o Roxo está decidido a levar o plano dele adiante.
+158|NPC_Admiral|Então não temos tempo a perder. / Vou reassumir o comando da frota e nos levar a uma distância segura. / Peço encarecidamente que me acompanhe, Mestre Mi.
+159|NPC_Scarlett|Em um momento, Almirante. / Koru, Tap, Espíritos. / Estão preparados para enfrentar a Palidez?
+160|Spirit_Red|Como nunca! QUE VENHA A AÇÃO!!!
+161|Spirit_Green|UHUUUU! VAI, EQUIPE TINKER!
+162|NPC_Scarlett|E você, Azul?
+163|Spirit_Blue|O Koru me arrancou das garras da depressão sombria. / Devo a ele mais do que jamais poderia pagar. / Ele é o herói de todos nós, e...
+164|Spirit_Red|A GENTE JÁ ENTENDEU, AZUL!!
+165|NPC_Scarlett|Mas ele está dizendo a verdade, Vermelho. Quando tudo parecia sombrio, o Koru salvou o nosso povo do pior. E, como suspeito, até de si mesmo.
+166|Spirit_Blue|Eu não poderia ter dito melhor. Aproxime-se do portal, Koru. Use o meu poder para enfrentarmos o Roxo e pôr um fim nisso.
+167|NPC_Admiral|De fato. É hora de irmos também, Mestre Mi.
+168|NPC_Scarlett|De acordo. Desejo-lhe toda a sorte, Koru. Estaremos com você em espírito.
+==
+169|NPC_Scarlett|Brik, Bolzo. Ver vocês dois juntos... / é muito incomum, sim.
+170|NPC_CombatTeacher|É um jeito de dizer.
+171|NPC_Bolzo|Não vai agourar, velho.
+172|NPC_Scarlett|Hummm, de fato. / Os tempos são difíceis. / Vocês devem cultivar esta aliança frágil. / Não quero saber de brigas neste distrito.
+173|NPC_CombatTeacher|Não se preocupe. O que aconteceu no Distrito Vermelho colocou juízo suficiente na cabeça dos Vermelhos e dos Externos para manter a paz.
+174|NPC_Scarlett|E se alguém começar a fazer besteira de novo?
+175|NPC_Bolzo|A gente coloca juízo neles de novo na pancada.
+176|NPC_Scarlett|Sejam pacientes. / Deixem a boca falar. / Guardem os punhos para o inimigo. / Dominem as suas emoções. / Só assim vocês vão ouvir um ao outro.
+177|NPC_CombatTeacher|Sim, Mr. Mi! 
+178|NPC_Bolzo|É! ... seja lá o que isso quer dizer.
+179|NPC_Scarlett|Ah, recém-chegados. / Venham, vamos conversar. / Acho que temos muito o que discutir.
+==
+180|NPC_Farmer|Aqui estamos, o Distrito do Mercado. / Achei que teria mais cidadãos aqui. / Espero que não seja porque todo mundo ficou pálido.
+181|NPC_Farmer|Enfim, / por que você não vai explorar um pouco? / Vou visitar um velho amigo que comanda as coisas por aqui. / Passe lá quando estiver pronto.
+==
+182|NPC_DocBrown|Foi uma bela aventura. / Se tiver assuntos a resolver, / fique à vontade para fazer isso agora.
+183|NPC_DocBrown|Vou ver como está o nosso honorável Mr. Mi. / Quando estiver pronto, por favor, encontre-nos no portal.
+==
+184|Spirit_Red|POR QUE ISSO NÃO FUNCIONA!
+185|NPC_Scarlett|Força não basta. / É preciso saber onde pôr a faca antes de fazer o corte.
+186|Spirit_Red|DO QUE ELE ESTÁ FALANDO?!!!!!
+187|Main_Sheep|Ele está dizendo que, na verdade, a gente não faz ideia de como esse portal funciona.
+188|NPC_Scarlett|Precisamente.
+189|NPC_Farmer|Então precisamos de um especialista! / Onde está o Doc Brown agora?
+190|NPC_Scarlett|No Distrito Verde, / cuidando de questões de segurança. / Koru, Tap, Vermelho. / Vocês devem ir até lá. / Encontrem o Doc Brown. / Precisamos do conhecimento dele.
+191|NPC_Scarlett|Um aviso. / Os Verdes têm medo de forasteiros. / Eles lacraram o distrito deles há pouco tempo / com cristais.
+192|NPC_Scarlett|Sugiro perguntarem aos Vermelhos como passar. / Boa viagem.
+==
+193|NPC_Scarlett|Pelo que entendi, o Koru não sabia que era um Tinker.
+194|Main_Sheep|Tenho quase certeza de que ele nem faz ideia do que isso significa.
+195|NPC_Scarlett|Então precisamos remediar isso!
+196|NPC_Scarlett|Koru, você sabe em que se baseia o alicerce do nosso mundo?
+197|Main_Sheep|Cor, papel e cola, né? / Tudo é feito disso.
+198|NPC_Scarlett|Precisamente. Mas, sendo um Tinker, / você não apenas usa essas coisas, / você as compreende até a sua essência. / É um dom maravilhoso.
+199|Main_Sheep|Os Tinkers são bem importantes, né? Ouvi dizer que todos eles saem em viagem em algum momento.
+200|NPC_Scarlett|Sim, eles viajam pelo mundo / para aprender diferentes artes e ofícios, / para descobrir a cultura artística de Tinkerworld.
+201|NPC_Scarlett|Essa viagem, e essa experiência, geram milhares de ideias em suas mentes.
+202|Main_Sheep|E no fim, eles procuram o centro do mundo e gravam as suas ideias na Árvore Tinker, né?
+203|NPC_Scarlett|A Árvore se lembra. A Árvore constrói. Tinkerworld cresce.
+204|Main_Sheep|Ei, Koru, quando tudo isso acabar, que tal a gente sair por aí e conhecer o mundo, hein? O que me diz?
+205|Main_Sheep|... Demais!
+==
+206|NPC_CombatTeacher|Ei, Koru, como vai? / Aqui, deixa eu te mostrar uma coisa.
+207|NPC_CombatTeacher|Aquela coisa atrás de mim se chama Dojo do Brik. Pense nela como uma máquina de vender golpes de luta novos. Espalhei elas por praticamente toda a Cidade das Cores.
+208|NPC_CombatTeacher|Tenho um presentinho pra você, um pequeno agradecimento por tudo o que você fez.
+209|NPC_CombatTeacher|O Bolzo me contou que você ajudou eles também. Deve ter dado trabalho. Pode acreditar, eu sei. Ele era muito diferente. Acho que, lá no fundo, ele ainda é um bom garoto.
+210|NPC_CombatTeacher|Enfim, comprei um golpe pra você. Ele se chama soco forte. Serve para quebrar escudos e objetos resistentes. Vá em frente, use a máquina para liberar o soco forte.
+211|Bubble After Dialogue|Vá em frente, use a máquina para liberar o soco forte.
+==
+212|NPC_Normal_1|E aí, Koru. / Já viu um desses antes? / Você tem que digitar um código ou as grades não se mexem. / Acho que algum cara Verde sabe o código...
+213|Bubble After Dialogue|Acho que algum cara Verde sabe o código...
+==
+214|NPC_Scarlett|Fico feliz de ver que estão todos bem.
+215|Spirit_Green|E aí, vovô! Quanto tempo!
+216|NPC_Scarlett|Ah, Espírito Verde. A sua falta de modos é bem-vinda. Ela me mostra que você voltou a ser curioso como antes.
+217|Spirit_Green|Valeu! Não faço ideia do que você acabou de dizer!
+218|NPC_DocBrown|Saudações, Mi. / Soube que você está com um problema com o dispositivo / local de transporte com tecnologia Tinker?
+219|Main_Sheep|Acho que ele quer dizer o portal, Mr. Mi.
+220|NPC_Scarlett|Eu o entendo, Tap. Embora às vezes isso exija um esforço considerável.
+221|Spirit_Red|Olha só quem fala.
+222|Spirit_Green|E o portal?! / Posso fazer a coisa da câmera lenta agora?!
+223|NPC_DocBrown|É exatamente isso que você deve fazer! / Koru, vá em frente e use o poder do Verde para focar o portal!
+==
+224|NPC_Farmer|Vocês estão indo para o Distrito Verde? / Mandem um oi pro Doc Brown por mim, pode ser?
+225|NPC_Farmer|Tenho certeza de que ele está bem, apesar da Palidez. / Conheço ele de longa data, e nunca houve problema que aquele cérebro sofisticado / não resolvesse.
+226|NPC_Farmer|Só que tem um crânio bem grosso em volta desse cérebro. Aposto que vocês vão ter que bater mais de uma vez pra entrar.
+227|NPC_Farmer|Muito bem, rapazes, é melhor irem andando. / Vou descansar estes ossos amassados um pouco. / Boa sorte pra vocês.
+==
+228|Spirit_Green|Ei, pessoal! Hã, tem Palidez do outro lado daquele portal!
+229|NPC_DocBrown|Não é de surpreender. Pelo estado atual da Torre, eu diria que os salões internos / estão inundados de matéria pálida.
+230|Main_Sheep|Mas isso quer dizer que não temos / nenhuma chance de chegar até o Roxo!
+231|NPC_Scarlett|Sejam pacientes. / Um verdadeiro Tinker usa todas as ferramentas disponíveis antes de abandonar uma ideia.
+232|Spirit_Green|Isso parece meio chato...
+233|Main_Sheep|Então... / você está dizendo que temos que pensar nas nossas opções.
+234|NPC_Scarlett|Foi o que eu disse.
+235|Main_Sheep|Tá. Onde a gente encontra alguma coisa que permita atravessar a Palidez?
+236|NPC_DocBrown|Parece que vamos fazer / uma viagem ao Distrito Azul.
+237|Spirit_Red|O quê? Não!
+238|Spirit_Red|NÃO, NÃO, NÃO!
+239|Spirit_Red|Desculpe... / mas a gente tem mesmo que ir pra lá? Por favor, não diga que precisamos...
+240|NPC_DocBrown|Do poder do Espírito Azul, sim. Talvez seja a única coisa capaz de proteger vocês dos efeitos corrosivos da Palidez.
+241|Main_Sheep|Tá bom, vamos para o Distrito Azul.
+242|Spirit_Green|Vamos ver o irmão Azul de novo! DEMAIS!
+243|Spirit_Red|Cara, espero mesmo que ele tenha mudado. / Aquele cara é inacreditável.
+244|NPC_Scarlett|O Brik e o Bolzo também estão no Distrito Azul. / A missão deles é garantir navios, caso precisemos evacuar a cidade.
+245|NPC_DocBrown|O meu Aeropapel vai ser o jeito mais rápido de entrar no Distrito Azul. Vou preparar o motor.
+246|NPC_Scarlett|Koru, uma palavrinha antes de você ir.
+247|NPC_Scarlett|Você sabe o que significa ser um Tinker? / Você está ligado às / coisas que dão forma a este mundo.
+248|NPC_Scarlett|Isso te dá poder. / Para construir. / Para moldar. / Para inventar.
+249|NPC_Scarlett|Mas acho que você já viu que o maior poder de todos...
+250|NPC_Scarlett|... é inspirar os outros. / Lembre-se sempre disso.
+==
+251|NPC_Big_1|Olááá, meu amiguinho macaco. Meu nome é Rob Boss, bem-vindo ao meu Ateliê Happy Colors!
+252|NPC_Big_1|Você chegou em ótima hora! Tenho um assunto muito preocupante que precisa de atenção.
+253|NPC_Big_1|E você é a pessoa certa para me ajudar.
+254|NPC_Big_1|Veja bem, não sou apenas o melhor pintor da Cidade das Cores, ou, ouso dizer, de toda Tinkerworld. Sou também um estimado colecionador de pincéis.
+255|NPC_Big_1|Os meus mais recentes objetos de desejo são os Pincéis Flutuantes dourados. Você deve ter visto! Eles estão espalhados pela cidade. As pessoas acham que são simples bugigangas, mas, ah, eu sei o verdadeiro valor deles.
+256|NPC_Big_1|O jeito como eles se mexem cria cem pequenos acidentes felizes. Pintar assim é pura alegria. Preciso ter todos eles!
+257|NPC_Big_1|As fofocas locais dizem que você é a única pessoa capaz de andar pela cidade agora. Por isso, proponho uma parceria.
+258|NPC_Big_1|Você me entrega todos os Pincéis Flutuantes que encontrar. Em troca, eu ofereço os melhores quadros da minha coleção!
+259|NPC_Big_1|Nada mau o negócio, hein? Ho ho ho ho ho.
+==
+260|NPC_Normal_1|Isso foi demais!
+261|NPC_Normal_3|Muito obrigado!
+262|NPC_Normal_2|Preciso esticar as pernas! / Quem vem comigo?
+263|NPC_Normal_1|Eu não acreditava muito, sabe. / Que existia um Tinker na Cidade das Cores.
+264|NPC_Normal_1|Enfim, valeu pela ajuda. / Tome, pegue uns cristais. / Tenho certeza de que você pode comprar alguma coisa útil aqui.
+265|Bubble After Dialogue|Valeu de novo.
+==
+266|NPC_Normal_1|Você é o garoto que veio com os barcos? / É verdade que você é um Tinker? / E que o Espírito Vermelho está com você?
+267|NPC_Normal_1|Ainda temos algumas pessoas drenadas aqui. / Elas ficariam gratas se você pudesse, sabe... /  Fazer alguma coisa pra ajudar.
+268|Bubble After Dialogue|Por favor, recolora todos eles.
+==
+269|Main_Sheep|Mr. Mi, você acha mesmo que o Koru é o único Tinker da Cidade das Cores?
+270|NPC_Scarlett|O problema pode ser ainda maior.
+271|Main_Sheep|Por que você diz isso?
+272|NPC_Scarlett|Um tempo atrás, uma visitante veio do continente.
+273|NPC_Scarlett|Ela estava, ao que parece, procurando / um Tinker. / Tinha o ar de quem / viajou para longe, viu muitas coisas / e procurou em muitos lugares.
+274|Main_Sheep|Pera, você está dizendo que não existem mais Tinkers em lugar nenhum? Que o Koru é o último?
+275|NPC_Scarlett|É um pensamento terrível, / e espero que se prove falso. / Sem novos Tinkers, / o nosso mundo vai parar de crescer.
+276|Main_Sheep|A visitante... a gente devia perguntar a ela sobre isso. / Ela ainda está na cidade?
+277|NPC_Scarlett|Não, não está. Mas sugiro que vocês / procurem por ela quando isto acabar.
+278|NPC_Scarlett|O nome dela era Scarlet. / Lembrem-se dele.
+######## e_greendistrict1_00_entrance_loc.txt
+==
+0||S-sai daqui! Tô avisando, e-eu sei Kung Fu Verde!
+1||Lembre que você pode jogar cores segurando <throwmode/>.
+2||Este era o distrito mais seguro da Cidade das Cores!
+3||E agora estamos trancados do lado de fora e um macaco selvagem veio nos devorar.
+4||Use <red/> no Biggs para ele pisar neste botão.
+5||Então, vamos procurar o Doc Brown.
+6||Não, não, não, sai daqui! Intruso! Socorro!
+7||Olha essas rachaduras na parede! Parece instável.
+8||V-você destruiu o meu esconderijo! Agora os Palidinhos vão me pegar!
+9||Como você entrou aqui? N-não chegue mais perto!
+10||O sistema de segurança trancou a gente do lado de fora das nossas próprias casas!
+==
+11|Quest|Encontre um jeito de entrar no Distrito Verde.
+12|Quest|Encontre o Doc Brown
+==
+13|Main_Sheep|Olha esses caras...
+14|Main_Sheep|Eles criaram um escudo... / Você devia testar aquele soco forte que o Brik te deu.
+######## e_greendistrict1_00_main_loc.txt
+==
+0||Nossas barreiras não servem de nada contra a Palidez...
+1||Ouvi dizer que o sistema de segurança foi consertado?
+2||Não foi o próprio Doc Brown! Foi aquele monstro macaco enorme!
+3||Aqui em cima eu fico seguro!
+4||Aquela coisa lá em cima quase me matou do coração!
+5||S-se você precisa do Doc Brown, ele está perto da ponte da cúpula!
+6||Espero que o Doc Brown conserte logo o sistema de segurança.
+7||Minha casa! Posso entrar de novo!
+8||Obrigado! O que aconteceu?
+9||O Doc Brown está logo ali!
+10||Ah! Como você entrou aqui?
+11||Oba, o Doc Brown consertou o nosso sistema de segurança!
+12||Eu também, mas ele se trancou lá dentro, então não vai ser fácil.
+13||Ele lacrou a entrada. Ele precisa achar um jeito de contornar.
+14||Obrigado por consertar o sistema de segurança!
+15||Se ao menos a gente conseguisse chegar ao interruptor de emergência...
+16||E-eu sou uma tartaruga! Eu sou chato! V-vai embora!
+17||Ufa! Isso foi ainda mais assustador que você! Obrigado, eu acho.
+18||Obrigado, macaco gigante de cachecol maneiro!
+19||Você não é verde, mas acho que é gente boa!
+20||Você consertou! Bom trabalho!
+21||Espero que o Doc Brown conserte logo o sistema de segurança.
+22||O-os Vermelhos e os A-azuis são tão assustadores!
+23||Finalmente o sistema pode nos proteger de novo, como deveria.
+24||Não gosto das outras cores. Elas me dão arrepios.
+25||Agora podemos entrar em casa de novo!
+26||Aquele é o caminho para o sistema de segurança... mas ele se trancou lá dentro.
+27||A nossa Cúpula não é linda?
+28||Nenhum lugar é seguro mais. Não sei o que fazer...
+29||Esta é a minha casa, por que, por todas as cores, eu estou trancado do lado de fora!?
+30||Viva! Alguém consertou o sistema de segurança!
+31||Já era hora!
+32||A Cúpula! O portão dela está aberto de novo!
+==
+33|Quest|Livre o sistema de segurança da Palidez.
+34|Quest|Abra o portão do sistema de segurança.
+35|Quest|Entre na Cúpula Verde.
+36|Quest|Vá até o sistema de segurança.
+37|Quest|Encontre o Doc Brown.
+==
+38|NPC_DocBrown|Sim, sim! / Estou decidido a consertar o sistema de segurança! / Agora, por favor, voltem para casa / e me deixem concentrar.
+39|Main_Sheep|A gente tem cara de quem é daqui? / O Mr. Mi mandou a gente te procurar.
+40|NPC_DocBrown|Por todas as engrenagens, que perfeito! Preciso de uma mão pra consertar esta maldita invenção minha.
+41|Main_Sheep|Na verdade, a gente precisa da sua ajuda com o portal no Distrito do Mercado. Carregamos ele com o poder do Espírito Vermelho, mas agora ele está enlouquecendo.
+42|NPC_DocBrown|Nesse caso, vocês precisariam do poder do Espírito Verde para focar o portal.
+43|NPC_DocBrown|Felizmente, o Espírito Verde está logo atrás de mim, na Cúpula Verde.
+44|NPC_DocBrown|Infelizmente, porém, o sistema de segurança bloqueou todo o acesso à cúpula. Então, como eu estava dizendo...
+45|Main_Sheep|Ah, lá vamos nós...
+46|NPC_DocBrown|Precisamos entrar no núcleo do sistema. / Mas o sistema lacrou o acesso a ele.
+47|NPC_DocBrown|Instalei um interruptor de emergência perto da casa do Prefeito, lá em cima.
+48|NPC_DocBrown|Chegar lá vai ser difícil, porque as pontes não estão funcionando direito. Ah, e tem a questão da Palidez, claro.
+49|NPC_DocBrown|Então boa sorte, meus amigos peludos. A ciência e a minha reputação pessoal dependem de vocês.
+50|Bubble After Dialogue|Encontre um caminho até o interruptor que abre o portão do sistema de segurança!
+==
+51|NPC_DocBrown|Suas habilidades são notáveis! Acho que nunca tinha visto um Tinker em ação. / Enfim, passe pelo portão aberto, atravesse o rio e entre no núcleo do sistema! Descubra a causa da falha e conserte. / Estamos todos contando com vocês!
+52|Bubble After Dialogue|Chegue ao outro lado do rio e conserte o sistema de segurança!
+######## e_greendistrict1_00_security_system_loc.txt
+==
+0||Aperte <dodge/> e <move/> para pular de um trilho para outro.
+1||Aqui é Caracol. Octógono, está na escuta?
+==
+2|Quest|Livre-se da Palidez.
+3|Quest|Abra o portão do sistema de segurança
+4|Quest|Entre na Cúpula
+5|Quest|Vá até o sistema de segurança
+6|Quest|Encontre o Dr. Brown
+==
+7|NPC_DocBrown|Intruso, obrigado! / Desculpe! Tentei te matar várias vezes. / É simplesmente o que estou acostumado a fazer. / Enfim, devo pedir que você saia do / sistema de segurança imediatamente!
+==
+8|NPC_DocBrown|Senhor, você é incrível! / Você fez o impensável! / Os cidadãos Verdes e eu agradecemos!
+9|NPC_DocBrown|Agora o sistema de segurança não bloqueia mais o caminho para a cúpula.
+10|NPC_DocBrown|Use esta plataforma de salto para chegar aos trilhos de carga. / Eles vão te levar até a Cúpula. / Agora vou começar a evacuação / do Distrito Verde e te encontro mais à frente!
+11|Bubble After Dialogue|Use esta plataforma de salto para chegar aos trilhos de carga.
+######## e_greendistrict1_01_loc.txt
+==
+0||AH, NÃÃÃO! O que é aquilo!?
+1||Vamos, vamos! Qual era o código mesmo?
+==
+2|Quest|Exploda o Quarto do Pânico!
+3|Quest|Encontre o Espírito Verde.
+4|Quest|Persiga o Espírito Verde!
+5|Quest|Encontre o Espírito Verde nos arbustos.
+6|Quest|Fale com o Espírito Verde.
+==
+7|Spirit_Green|Ha ha, vocês não conseguem entrar aqui e não conseguem me machucar.
+8|Spirit_Red|Irmão, eles não me sequestraram! Precisamos da sua ajuda!
+9|Spirit_Green|Ah, tá bom! Eles te obrigaram a dizer isso!
+10|Spirit_Red|Temos que tirar ele dali...
+==
+11|Spirit_Green|AAAAHHHH SOCORRO! SOCORRO! ESTÃO ME SEQUESTRANDO!
+12|Spirit_Green|Seus selvagens! Me soltem que eu...
+13|Spirit_Green|O-o-o que é AQUILO?
+14|Spirit_Red|ESSE TRUQUE BARATO DE NOVO? VOCÊ REALMENTE...
+==
+15|Main_Sheep|O Verde deve estar escondido em algum lugar nos arbustos!
+==
+16|Spirit_Green|Quem são vocês?! / Como é que vocês entraram aqui?
+17|Spirit_Red|IRMÃO!! A gente queria...
+18|Spirit_Green|Ahhhh! Seus selvagens sequestraram o meu irmão! / Socorro! Sequestradores de Espíritos!
+######## e_greendistrict1_02_loc.txt
+==
+0||NUNCA, NUNCA, NUNCA MAIS FAÇA ISSO DE NOVO! POR FAVOR!
+1||Aonde você vai? NÃO ME DEIXE AQUI!!!
+2||Use <green/> nele!
+3||Use <green/> para espantar os inimigos!
+4||ME TIRA DAQUI!!!
+5||Use <green/> para descer das costas do Biggs!
+6||GRRAAR, O QUE ACONTECEU, EU ODEIO ESSA COISA PÁLIDA, ONDE EU ESTOU?!!
+7||Ha ha... boa. Nem pense nisso!
+==
+8|Quest|Chegue até o Biggs.
+9|Quest|Fuja do mundo dos sonhos!
+10|Quest|Encontre o Espírito Vermelho!
+11|Quest|Fuja do mundo dos sonhos!
+12|Quest|Resgate os seus amigos!
+13|Quest|Fuja do mundo dos sonhos!
+==
+14|Spirit_Green|SOCORRO! ONDE A GENTE ESTÁ? / Uuh, isto é horrível!
+15|Spirit_Green|Rápido, vou te dar o meu poder / pra gente sair deste lugar! / Vamos embora agora, tá? / Tenho certeza de que os outros estão bem! Não precisamos procurar por eles.
+==
+16|Main_Sheep|Koru! / Você me achou! / Rapaz, que alívio!
+17|Spirit_Green|PARA DE FALAR LOGO! A GENTE TEM QUE SAIR DAQUI! OLHA ESTE LUGAR! OLHA SÓ!!!
+18|Main_Sheep|Primeiro a gente tem que achar o Espírito Vermelho! Depois a gente sai daqui!
+19|Main_Sheep|O que será que o Biggs está fazendo lá atrás... talvez ele possa ajudar a gente!
+==
+20|Spirit_Green|Uahh! Não me diga que você quer lutar contra aquela coisa! Você nem tem o poder do Vermelho! Usar <green/> só vai fazer eles fugirem!
+==
+21|Spirit_Green|AHHHHHHHHHHHHHHHHH!
+22|Spirit_Green|Opa.
+23|Main_Player|[ADICIONAR ANIMAÇÃO PÁLIDA COM DIÁLOGO DE GATILHO NO FIM AQUI]
+24|Spirit_Green|[ESPÍRITO GRITA, COMEÇA A CÂMERA LENTA]
+==
+25|Spirit_Red|Uau, eu ODEIO este lugar! / Vamos sair daqui!
+######## f_greendistrict2_fatherandson_00_loc.txt
+==
+0||Me dá um tempo...
+1||Por que você não cala a boca?!
+2||Que massa! Por que eu não pensei nisso?
+3||AHHH! INTRUSO! INTRUSO!
+4||Ai, ai, ele está perto!
+5||Não se preocupem, crianças. Eu estou tão assustado quanto vocês.
+6||Ommmm, eu não tenho medo, ommmm...
+7||Soque o Bomber com <green/> para pegar ele. Solte ele com <green/>.
+8||Bom, não é como se a gente nunca tivesse feito isso antes.
+9||Respira fundo... eu consigo... eu consigo...
+10||Hã... olá! Não estou escondendo nada. Sério.
+11||Como é que eu vou pôr tudo isso a bordo?
+12||S-s-s-sai daqui, garoto assustador. Aqui só entra quem é daqui!
+13||É, o cachecol nem é tão assustador.
+14||Vamos sair logo. Espero que dê tempo.
+15||Ai! O que foi ISSO?!
+16||Hã, este portão não abre. V-você já pode ir embora.
+17||Tá, tá, macaco gigante se aproximando. Finge de morto...
+18||A água! A gente vai se afogar! Eu sei!
+19||Pronto pra uma aventura angustiante, filho?
+20||Não, não, nããão! Você vai cair, você vai cair!!
+21||Alguns dos seus amigos assustadores estão lá embaixo, no porto.
+22||Aham! Eu quero ser corajoso igual ao Koru!
+23||N-não chegue mais perto! Eu sei Kung Fu Verde!
+24||Não, não, não! Alguém vai roubar a nossa loja enquanto a gente estiver fora.
+25||V-você podia só... ir embora? Por favor?
+26||Tem um monstro de tentáculos enorme lá fora! Você vai proteger a gente, não vai?
+27||Tá maluco?! Pontes são perigosas!
+28||N-não! Malvado, hã, pessoa-macaco! Fique longe!
+29||A tensão é insuportável...
+30||Faça o Bomber correr pelos túneis usando <green/>.
+31||Hã, pode mandar o Bombinha na frente de novo?
+32||Até que eu gosto do cachecol dele...
+33||É. Por que a gente não tinha medo naquela época?
+34||Rapaz, vocês nunca ficam sem desculpa, hein.
+35||Olha pra eles. Faz anos que não vejo eles tão empolgados.
+==
+36|Quest|Pergunte pelo Doc Brown.
+37|Quest|Chegue à Ilha Central!
+38|Quest|Encontre o garoto!
+39|Quest|Explore o porto.
+40|Quest|Fale com o Tap.
+41|Quest|Leve o garoto de volta para o pai!
+==
+42|NPC_Son|Valeu, cara. Vou passar por aqui e tentar achar o meu pai.
+43|NPC_Son|Sabe... você tem cara de assustador, mas na verdade é bem legal! / Até daqui a pouco, tá?
+==
+44|NPC_Father|Q-quem são vocês? Vocês sequestraram o meu filho?
+45|Main_Sheep|O quê? Não! / A gente só está procurando o Doc Brown.
+46|NPC_Father|Ah. T-tá. M-meu filho sumiu quando a coisa assustadora começou. /  Eu tentei procurar por ele, mas...
+47|Main_Sheep|... mas você está com medo demais pra sair, né?
+48|Spirit_Green|E eu também estaria... pera, a gente não vai procurar o filho dele, vai?!
+49|NPC_Father|V-vocês estão com o Espírito Verde? / Então talvez eu possa confiar em vocês... / Se vocês acharem o meu filho, / eu ajudo a encontrar o Doc Brown.
+50|Bubble After Dialogue|Ah, espero que vocês achem ele.
+==
+51|NPC_Son|Acho que eu me arrastei por ali. Foi nojento!
+52|Main_Sheep|Quer que o nosso amigo bomba aqui vá com você?
+53|NPC_Son|S-sim! Seria legal! Pode mandar o Bombinha na frente?
+==
+54|NPC_Son|Você é um dos caras assustadores?
+55|Main_Sheep|Não, garoto. Viemos ajudar!
+56|NPC_Son|S-sério? Então... pode me ajudar a voltar pro meu pai?
+57|Main_Sheep|Claro, na verdade ele está te procurando... mais ou menos.
+58|NPC_Son|T-tá, então acho que eu volto com vocês.
+==
+59|NPC_Son|Que divertido! / Ei, ali é a nossa casa!
+==
+60|Main_Sheep|Ufa, que bom que acabou! / Ei, Verde, o que era aquela coisa de câmera lenta que você fez lá atrás?
+61|Spirit_Green|E-eu não sei, tá? Às vezes acontece quando eu fico completamente apavorado.
+62|Main_Sheep|Enfim, acho que estamos / na entrada dos fundos da cúpula.
+63|Main_Sheep|Vamos nos situar e procurar um caminho de volta até o Doc Brown.
+==
+64|NPC_Normal_1|Koru! Saco de lã! Foi por causa de vocês dois que todo mundo começou a fazer as malas de repente?
+65|Main_Sheep|Mais ou menos. O que você e a gangue estão fazendo aqui?
+66|NPC_Normal_1|Bom, a gente pensou em ajudar os baixinhos a chegar num lugar seguro. Acontece que eles têm mais medo da gente do que de todos os Palidinhos juntos.
+67|Main_Sheep|Uau, sinceramente, não consigo imaginar por quê!
+68|NPC_Normal_1|Tá, tá, já entendi. Enfim, / tenho um recado do Doc. / Ele está esperando vocês lá na Ilha Central.
+69|NPC_Normal_1|Ele montou uma plataforma de salto de emergência pra vocês. / Ela leva vocês direto até ele.
+70|NPC_Normal_1|O povo Verde não vai usar, claro. A gente tem que levar eles pra lá de barco.
+71|Main_Sheep|Bom, boa sorte, eu acho. / Vamos, Koru, vamos pegar a plataforma de salto.
+==
+72|NPC_Father|Ei, vizinho, abra o portão! Não precisamos ter medo, eles são amigos!
+73|NPC_Small_1|Hum... se você diz... espero que você saiba o que está fazendo!
+74|NPC_Father|Vocês passam por ali / e depois vão direto pro porto. / Ouvi dizer que alguém que trabalha com o Doc Brown / está perguntando por vocês lá.
+75|Main_Sheep|Vocês também não deviam ficar aqui. / Vocês estão perto demais da Cúpula, e ela está cheia de Palidez.
+76|NPC_Father|O-o quê? Ai, ai! Está vindo!
+77|NPC_Son|Pai, a gente devia juntar os outros e ir pra Ilha Central!
+78|NPC_Father|V-você tem razão, filho. N-não há tempo a perder.
+==
+79|NPC_Son|Pai!
+80|NPC_Father|Filho!
+81|Main_Sheep|Todo mundo!
+82|NPC_Son|Pai, esses caras me salvaram. Foi muito legal!
+83|NPC_Father|Salvaram mesmo, é? / Pessoal, desculpem por não ter confiado em vocês.
+84|Main_Sheep|A gente está acostumado. / Agora, como a gente chega ao Distrito do Mercado?
+85|NPC_Father|Espere um pouco!
+86|NPC_Father|Ei, vizinho, abra o portão! / Não precisamos ter medo! Eles são amigos!
+87|NPC_Small_1|Hum... se você diz... / Espero que você saiba o que está fazendo!
+88|NPC_Father|Vocês passam por ali / e depois vão direto pro porto. / Ouvi dizer que alguém que trabalha com o Doc Brown / anda perguntando por vocês lá.
+89|Main_Sheep|Vocês também não deviam ficar aqui. / Vocês estão perto demais da Cúpula, / e ela está cheia de Palidez.
+90|NPC_Father|O-o quê? Ai, ai! Está vindo!
+91|NPC_Son|Pai, vamos chamar os outros e ir pra Ilha Central!
+92|NPC_Father|V-você tem razão, filho. N-não há tempo a perder.
+==
+93|NPC_Son|Hã... não foi nada assustador. / Estava escuro, mas eu não estava sozinho, então foi tranquilo.
+94|Main_Sheep|Tudo fica mais fácil com um amigo, garoto.
+######## f_greendistrict2_islands_00_loc.txt
+==
+0||Eu devia aprender a fazer isso sozinho!
+1||Cara, como eu senti falta dessa vista...
+2||Uau, faz tipo uma eternidade que eu não venho aqui.
+3||Não foi emocionante, crianças? A gente devia fazer isso de novo algum dia!
+4||Psiu, tem alguém ouvindo.
+5||Ouvi dizer que tem um monte de segredos escondidos nesta ilha.
+6||A gente não pode só se esconder aqui? Eu não quero ir...
+7||Isso foi MUITO mais divertido do que eu esperava!
+8||Acho que tem gente que só quer uma vida mais emocionante.
+9||É tão bom aqui. Por que a gente tem que ir embora de novo?
+10||Acha que estamos seguros aqui?
+11||Acho que eu vou desmaiar!
+12||Finalmente! Agora vamos achar o Doc Brown.
+13||Pra falar a verdade, acho meio chato aqui.
+14||Como você sabe disso?! Eu vou ficar aqui, e ponto final!
+15||Ah, vai levar anos pra levar esses caixotes pra terra.
+16||Não se preocupe, a gente volta quando tudo isso acabar.
+17||A-a Palidez está tão perto.
+18||Subam a bordo. Estamos indo para o moinho.
+19||Parece que eles estão até gostando disso.
+20||Quando aquele tentáculo agarrou a gente, eu quase molhei o casco!
+21||Rapaz, preciso descansar.
+22||Arrumem as coisas! Vamos partir para o Distrito do Mercado.
+23||Ooooh, acho que não quero estar aqui...
+24||Vamos, cara! Você não pode ficar aqui!
+25||Ainda não acredito que a gente conseguiu.
+26||Quem está construindo todas essas coisas? Elas são perigosas!
+27||Não esqueça que agora você pode usar <green/>.
+28||Deixar tudo isso pra trás... até que parece uma aventura!
+29||Opa...
+30||Cara, que viagem. Ah, olá, macaco!
+31||Eu sempre me perco por aqui...
+32||Eu disse que não ia ser tão ruim.
+33||Não se preocupe, a gente não vai deixar aquilo pegar a gente.
+34||O que está acontecendo do outro lado desta ilha?
+35||Ommm, eu me sinto ótimo, ommmm.
+==
+36|Quest|Chegue à Ilha Central!
+37|Quest|Siga o Doc Brown.
+38|Quest|Fale com o Doc Brown!
+39|Quest|Embarque no Aeropapel!
+==
+40|NPC_Father|Olá, Koru. / Que bom ver que você conseguiu. / Achamos que tínhamos te perdido quando / aquela plataforma de salto falhou.
+41|NPC_Son|Viu, pai? Não tem nada que o Koru não resolva!
+42|NPC_Father|Nós também encontramos a Palidez, no mar.
+43|NPC_Son|O pai foi incrível! Um tentáculo tentou me agarrar, e quase me pegou! Mas aí o pai veio e deu uma pancada nele com um leme, e aí...
+44|NPC_Father|Obrigado, filho. Digamos que todos nós já tivemos emoção de sobra por hoje.
+45|NPC_Father|Koru, acho melhor você ir falar com o Doc Brown. Não se preocupe com a gente. / Depois do que acabamos de passar, /  não nos assustamos mais tão fácil.
+==
+46|NPC_DocBrown|Koru! Fico feliz de ver que você está bem.
+47|Spirit_Green|Psiu! Me ajuda! / Esses dois são completamente doidos!
+48|NPC_DocBrown|E você está com o Espírito Verde. / Excelente!
+49|Main_Sheep|Só não pergunta o que a gente teve que fazer / pra tirar ele daquela Cúpula, tá?
+50|NPC_DocBrown|Hum... / Você parece um tantinho aflito, Verde?
+51|Spirit_Green|N-não me toca! NÃO!
+52|Spirit_Red|Ele tem medo de tudo! / Não sei o que aconteceu com ele!
+53|NPC_DocBrown|Não é óbvio?! / Longo isolamento num ambiente controlado. / Ele tem medo de tudo o que não conhece.
+54|Spirit_Green|E-ei! Eu tô bem aqui!
+55|Spirit_Red|Mas ele não é assim! / Ele sempre foi o curioso! / Não tinha medo de perigo nenhum.
+56|Main_Sheep|Ele consegue ajudar a gente desse jeito? / Ele fez aquela coisa da câmera lenta lá atrás...
+57|NPC_DocBrown|Não, não podemos depender de surtos aleatórios. / Mas o que o Vermelho disse me deu uma ideia / de como curar o Verde. / Precisamos chegar ao meu Aeropapel.
+######## f_greendistrict2_windmill_00_loc.txt
+==
+0||Não estou gostando nada disso.
+1||Ah, não! Os trilhos de carga não!
+2||E-e-eles estão p-p-p-por toda parte!
+3||Ah, qual é, de novo não! Por favor?!
+4||E-espinhos... que ótimo! Vamos voltar!
+5||Ah, não, esses monstros estão aqui também...
+6||UAAAAAA!
+7||O portão está fechado! Que pena. É melhor a gente ir embora.
+==
+8|Quest|Entre no Grande Moinho!
+==
+9|NPC_DocBrown|Aqui estamos, o Grande Moinho! / Esta era a maior fábrica dos Verdes / para moer pó de cor. / Agora eles têm medo demais deste lugar.
+10|NPC_DocBrown|Eu penso assim: / se o Verde era tão aventureiro quanto o Vermelho diz, / então escalar o Grande Moinho / pode ser o bastante para acender / de novo aquela faísca de empolgação.
+11|NPC_DocBrown|Vai ser terrivelmente perigoso, claro. / Mas o plano é meio esse. / Agora não vou mais segurar vocês.
+12|Bubble After Dialogue|Boa sorte, amigos. Merda pra vocês!
+==
+13|Spirit_Green|Vocês não podem estar falando sério. Querem subir LÁ?!
+14|Main_Sheep|Vamos, é para o seu próprio bem!
+15|Spirit_Green|Eu duvido MUITO! / Olha só pra isso!
+16|Spirit_Green|Parece a mãe de todas as armadilhas mortais!
+17|Main_Sheep|Vai ser uma escalada interessante, isso é certo.
+18|Spirit_Green|Isso não pode estar acontecendo! / Eu devo estar sonhando! TENHO que estar!
+######## f_greendistrict2_windmill_00_tutorials_loc.txt
+==
+0000||Segure <run/> para pular buracos automaticamente.
+0001||Aperte <red/> para abrir caminho no soco.
+0002||Use <red/> no Biggs para ele pisar no botão.
+0003||Não estou gostando nada disso.
+0004||Ah, não! Os trilhos de carga não!
+0005||Aperte <run/> e <move/> para pular no trilho de carga!
+0006||Lembre: segure <whistle/> para o Bomber te seguir.
+0007||E-e-eles estão p-p-p-por toda parte!
+0008||Ah, qual é, de novo não! Por favor?!
+0009||E-espinhos... que ótimo! Vamos voltar!
+0010||Ah, não, esses monstros estão aqui também...
+0011||Use <dodge/> e <move/> para trocar de trilho!
+0012||Use <green/> no Biggs para passar por essas redes!
+0013||Lembre: segure <run/> para pular buracos automaticamente.
+0014||Coloque o Bomber embaixo da flor grande e acione o interruptor.
+0015||Aperte <run/> para subir pelas raízes.
+0016||O portão está fechado! Que pena. É melhor a gente ir embora.
+==
+0017|Quest|Entre no Grande Moinho!
+0018|Quest|<dodge/> para esquivar!
+0019|Quest|Use <whistle/> para o Bomber te seguir. Acerte o Bomber com <red/> para ele explodir.
+==
+0020|Main_Sheep|Bom trabalho, Koru! Eles não tiveram nem chance.
+0021|Main_Sheep|Está vendo o Bomber ali? / Use ele para explodir essas pedras usando <red/>. /  Jogue cor segurando <throwmode/>.<br>Segure <whistle/> para o Bomber te seguir.
+==
+0022|NPC_DocBrown|Aqui estamos, o Grande Moinho! / Esta era a maior fábrica dos Verdes / para moer pó de cor. / Agora eles têm medo demais deste lugar.
+0023|NPC_DocBrown|Eu penso assim: / se o Verde era tão aventureiro quanto o Vermelho diz, / então escalar o Grande Moinho / pode ser o bastante para acender / de novo aquela faísca de empolgação.
+0024|NPC_DocBrown|Vai ser terrivelmente perigoso, claro. / Mas o plano é meio esse. / Agora não vou mais segurar vocês.
+0025|Bubble After Dialogue|Boa sorte, amigos. Merda pra vocês!
+==
+0026|Main_Sheep|Uau, bom trabalho, Koru! / Aperte <dodge/> segurando <move/> em qualquer direção para esquivar dos ataques inimigos!
+==
+0027|Main_Sheep|Muito bem!
+0028|Main_Sheep|Você pode pegar o Bomber usando <green/>.  / Depois solte ele apertando <green/> de novo.  / Assim você faz ele correr pelos canos!
+==
+0029|Spirit_Green|Vocês não podem estar falando sério. Querem subir LÁ?!
+0030|Main_Sheep|Vamos, é para o seu próprio bem!
+0031|Spirit_Green|Eu duvido MUITO! / Olha só pra isso!
+0032|Spirit_Green|Parece a mãe de todas as armadilhas mortais!
+0033|Main_Sheep|Vai ser uma escalada interessante, isso é certo.
+0034|Spirit_Green|Isso não pode estar acontecendo! / Eu devo estar sonhando! TENHO que estar!
+==
+0035|Main_Sheep|Rá! Isso deve ter dado uma lição neles. / Aperte <tutorial/> que eu te mostro o caminho!
+==
+0036|Main_Sheep|Lembre: <dodge/> e <move/> para esquivar!  / Você também pode espantar os inimigos com <green> / ou atordoá-los com <blue/>!
+######## f_greendistrict2_windmill_01_loc.txt
+==
+0||Vamos, estamos quase no topo!
+1||Ah, não... a Palidez está vindo atrás da gente.
+2||Vamos, estamos quase no topo!
+3||A-aaaai, ai. É-é-é uma queda e tanto.
+4||Mais alto! Mais alto!
+5||Olha o céu! Não tem fim!
+6||UHUUUUUUUU!
+7||Isto é demais!
+==
+8|Quest|Bata na mão do sol!
+9|Quest|Fale com o Doc Brown.
+10|Quest|Só mais um pouquinho pra cima!
+11|Quest|Embarque no Aeropapel.
+==
+12|Spirit_Green|Uau... eu... / Isto...
+13|Spirit_Green|Isto é INCRÍVEL!
+14|Main_Sheep|É, é mesmo! Ainda quer voltar?
+15|Spirit_Green|E-eu não sei. O que você acha? / Talvez só mais um pouquinho pra cima!
+==
+16|Spirit_Green|Nunca imaginei que isso seria tão divertido!
+17|Main_Sheep|E eu nunca achei que a gente ia te trazer até aqui sem você ter um ataque do coração.
+18|Spirit_Red|Parece que ele recuperou o juízo.
+19|Spirit_Green|A gente ainda pode subir mais!
+20|Spirit_Green|Vamos, pessoal, vamos bater na mão do sol!
+21|Spirit_Red|... ou talvez isso seja pior.
+==
+22|Spirit_Green|A gente está mesmo aqui... 
+23|Spirit_Green|Isto é loucura!
+24|Main_Sheep|Afinal, qual é o problema? / Você voa, não voa?
+25|Spirit_Green|Voo! E daí?
+26|Main_Sheep|Então POR QUE você tem medo de altura?!
+27|Spirit_Green|E se eu esquecer como se voa? / Aí, hein?
+28|Main_Sheep|Puxa vida...
+==
+29|Spirit_Green|Os meus poderes podem salvar a gente! Aperte <greenbuff/> AGORA!
+==
+30|NPC_DocBrown|E então, como foi o passeiozinho?
+31|Spirit_Green|Foi incrível! / Podemos fazer de novo? / Tipo, agora mesmo?
+32|NPC_DocBrown|Bem, parece que temos de volta o nosso velho Espírito Verde aventureiro. / Esplêndido! Devemos voltar ao Distrito do Mercado imediatamente.
+33|Bubble After Dialogue|Suba a bordo quando estiver pronto para partir para o Distrito do Mercado.
+######## f_greendistrict2_windmill_01_tutorials_loc.txt
+==
+0||Vamos, estamos quase no topo!
+1||Ah, não... a Palidez está vindo atrás da gente.
+2||Vamos, estamos quase no topo!
+3||A-aaaai, ai. É-é-é uma queda e tanto.
+4||Mais alto! Mais alto!
+5||Olha o céu! Não tem fim!
+6||UHUUUUUUUU!
+7||Isto é demais!
+==
+8|Quest|Bata na mão do sol!
+9|Quest|Fale com o Doc Brown.
+10|Quest|Só mais um pouquinho pra cima!
+11|Quest|Embarque no Aeropapel.
+==
+12|Spirit_Green|Uau... eu... / Isto...
+13|Spirit_Green|Isto é INCRÍVEL!
+14|Main_Sheep|É, é mesmo! Ainda quer voltar?
+15|Spirit_Green|E-eu não sei. O que você acha? / Talvez só mais um pouquinho pra cima!
+==
+16|Spirit_Green|Nunca imaginei que isso seria tão divertido!
+17|Main_Sheep|E eu nunca achei que a gente ia te trazer até aqui sem você ter um ataque do coração.
+18|Spirit_Red|Parece que ele recuperou o juízo.
+19|Spirit_Green|A gente ainda pode subir mais!
+20|Spirit_Green|Vamos, pessoal, vamos bater na mão do sol!
+21|Spirit_Red|... ou talvez isso seja pior.
+==
+22|Spirit_Green|A gente está mesmo aqui... 
+23|Spirit_Green|Isto é loucura!
+24|Main_Sheep|Afinal, qual é o problema? / Você voa, não voa?
+25|Spirit_Green|Voo! E daí?
+26|Main_Sheep|Então POR QUE você tem medo de altura?!
+27|Spirit_Green|E se eu esquecer como se voa? / Aí, hein?
+28|Main_Sheep|Puxa vida...
+==
+29|Spirit_Green|Os meus poderes podem salvar a gente! Aperte <greenbuff/> AGORA!
+==
+30|NPC_DocBrown|E então, como foi o passeiozinho?
+31|Spirit_Green|Foi incrível! / Podemos fazer de novo? / Tipo, agora mesmo?
+32|NPC_DocBrown|Bem, parece que temos de volta o nosso velho Espírito Verde aventureiro. / Esplêndido! Devemos voltar ao Distrito do Mercado imediatamente.
+33|Bubble After Dialogue|Suba a bordo quando estiver pronto para partir para o Distrito do Mercado.
+######## g_bluedistrict1_00_admiral_loc.txt
+==
+0||Essa coisa branca deixa o nosso mundo triste ainda mais triste.
+1||Ouvi dizer que ele está triste... e quem poderia culpar ele?
+2||Hummm... faz tempo que não vou ao Distrito do Mercado.
+3||ESSE sim era um Almirante... já o filho dele... hummm...
+4||Em memória do grande General Barba Azul, que lutou contra incontáveis feras.
+5||Você salvou o nosso porto! Bom trabalho!
+6||Ei, Koru! É muito difícil convencer o Almirante.
+7||A vida é cruel. Tão cruel.
+8||O senhor tem toda a razão. Sem esperança.
+9||Evacuação... que triste... eu não quero ir embora.
+10||Por que o Almirante não faz nada contra isso?
+11||Por que está demorando tanto?
+12||A única coisa que acorda um soldado de verdade é tiro de canhão, rapaz!
+13||De jeito nenhum vou deixar você entrar na área residencial.
+14||Mas que...
+15||O Almirante ordenou que todos evacuem o distrito!
+16||Hã, o que aconteceu? Onde eu estou?
+17||Ele finalmente saiu da depressão!
+18||O... o que aconteceu?
+19||Não dá pra abrir com aquela fera solta por aí!
+20||Eu vi o monstro no porto! Estamos condenados!
+21||zzzZZZzzz
+22||Ser evacuado é tão estressante.
+23||Esta situação parece tão sem esperança.
+24||Cuidado! Tem uma criatura horrível ali.
+25||O que é isso? Temos que avisar o Almir...
+26||Estamos presos numa situação sem esperança. Como sempre.
+27||Tem uma criatura pálida enorme ali...
+28||Apresentando-me para o serviço, senhor Almirante!
+29||Uau, bom trabalho! O Almirante está atrás daquele portão.
+30||Por favor, tenham paciência. O próximo barco já vem.
+31||Ha ha, viu? ... Eu te disse.
+32||O Almirante precisa de vocês na área residencial, rapazes!
+33||O que está acont...
+34||Ah, é você! O Almirante Barba Azul está esperando você!
+==
+35|Quest|Entre na Cúpula Azul.
+36|Quest|Leve todos os soldados até o Almirante!
+37|Quest|Siga o Almirante até o porto.
+38|Quest|Fale com o Almirante.
+39|Quest|Fale com o Almirante.
+40|Quest|Encontre os soldados (<counter=4>).
+41|Quest|Encontre os soldados.
+42|Quest|Leve todos os soldados até o Almirante!
+43|Quest|Entre no barco.
+44|Quest|Encontre os soldados.
+45|Quest|Leve todos os soldados até o Almirante!
+46|Quest|Encontre os soldados.
+47|Quest|Leve todos os soldados até o Almirante!
+48|Quest|Encontre o Almirante.
+==
+49|NPC_DocBrown|Bem, amigo, boa sorte para entrar na Cúpula e achar o Brik e o Bolzo. Este distrito sofreu muito com os ataques da Palidez. Além disso, quem mora aqui tem uma visão bem... pessimista das coisas. Pegue leve com eles, sim?
+50|Bubble After Dialogue|Boa sorte! Eu vou voltar para o Mercado.
+==
+51|NPC_Big_1|Ei! Bom trabalho, rapazes. Andam dizendo que vocês fizeram o nosso Almirante lembrar que tem orgulho e amor-próprio. Que bom ver que ele voltou à antiga força.
+==
+52|NPC_Admiral|Ah, aí estão vocês, rapazes! / Ordenei a evacuação do nosso distrito e preciso mais uma vez da sua ajuda!
+53|Main_Sheep|Desculpe, Almirante, mas a gente precisa muito encontrar uma...
+54|Spirit_Blue|... flor azul! / A irmã da minha bela Eva, / que um dia ela recupere a sua voz e a sua beleza.
+55|NPC_Admiral|O grande Espírito Azul! Vocês o encontraram! Espírito Azul, eu o ajudarei com tudo de que precisar, é claro. / A ilha que pretendo evacuar é onde você vai encontrar a sua flor!
+56|Main_Sheep|Uau, que coincidência!
+57|NPC_Admiral|De fato! Vocês devem entrar nas cavernas para procurar a flor enquanto eu levo a população em segurança para o Distrito do Mercado. / Agora embarquem no meu navio quando estiverem prontos para partir!
+58|Bubble After Dialogue|É só subir no barco se estiver pronto para partir.
+==
+59|NPC_Big_1|Que é que você quer?
+60|Main_Sheep|A gente precisa entrar na Cúpula Azul! É importante!
+61|NPC_Big_1|Desculpe, mas a Cúpula está fechada! / No momento estamos sendo atacados / por um monstro enorme no porto. / Em tempos de crise, só se entra na Cúpula /  por ordem direta do Almirante Barba Azul!
+62|Bubble After Dialogue|Só se entra na Cúpula por ordem direta do Almirante!
+==
+63|NPC_Big_1|Olha o que aconteceu com este lugar! / Só deixa a gente cada vez mais triste... / Queria que o nosso Almirante parasse de ficar deprimido / e fizesse alguma coisa a respeito!
+==
+64|NPC_Big_1|Uahhh, o que foi isso? Ai, meu Deus! / Por favor, não contem ao Almirante que eu estava dormindo! / Seria demais para ele... / Tenho que me apresentar agora mesmo!
+==
+65|NPC_Big_1|Olá! / O Almirante está procurando vocês! / Ele ordenou a evacuação / do distrito e precisa da sua ajuda! / Mas cuidado... o pessoal / viu uma fera medonha no caminho até lá.
+66|Main_Sheep|Ah, cara, a gente não tem tempo pra isso! Precisamos ir às cavernas ajudar o Espírito Azul a encontrar uma nova flor cantora.
+67|NPC_Big_1|Acho que ele quer evacuar / o povo do Riacho Azul. / É a vila turística perto das cavernas! / Vão falar com ele, se conseguirem passar pela fera.
+68|Bubble After Dialogue|O Almirante está esperando vocês!
+==
+69|Main_Sheep|Você aí, soldado! / O Almirante está te procurando! / Corra e se apresente!
+70|NPC_Big_1|O quê? Ai, ai... esqueci o meu canhão no arsenal! / E esqueci o código pra entrar... / Rapaz, estou encrencado. / Não posso me apresentar ao Almirante / sem a minha arma! / Sei que o código está escrito em algum lugar por aqui, / mas só lembro que tinha VERMELHO no fim... / se eu conseguisse lembrar / onde o resto está escrito...
+71|Bubble After Dialogue|O código deve estar escrito em algum lugar por aqui.
+==
+72|NPC_Big_1|Foi o sonho mais estranho que eu já tive. / Hã, acho que agora vou procurar o Almirante!
+==
+73|Main_Sheep|A gente devia falar com o Almirante primeiro!
+==
+74|Spirit_Green|Ei, um santuário! Você sabe que essa coisa enche o seu medidor de poder, né? Vamos, usa o meu poder de câmera lenta de novo! Só desta vez! Eeee talvez mais uma. É taaaaão DEMAIS!
+==
+75|NPC_Admiral|A minha tripulação! Eles voltaram para mim!
+76|NPC_Admiral|Este é um momento histórico. Reunimos as nossas últimas forças e vamos atacar o coração desta monstruosidade que mantém a nossa frota cativa!
+77|NPC_CombatTeacher|Parece que o velho Barba Azul finalmente criou coragem de novo. Mesmo assim, é melhor você ir com ele, Koru. Eu e o Bolzo vamos voltar ao Distrito do Mercado e avisar a todos que os navios estão chegando.
+78|NPC_Admiral|Todos em marcha! Uma grande glória nos espera! Filho, se pretende entrar na batalha conosco, / encontre-nos no Porto Azul!
+79|Bubble After Dialogue|Siga o Almirante! Nós vamos voltar para o Distrito do Mercado.
+==
+80|Main_Sheep|A gente precisa entrar na cúpula!
+==
+81|NPC_Big_1|Olha o que aconteceu com este lugar! / Só deixa a gente cada vez mais triste... / Queria que o nosso Almirante parasse de ficar deprimido / e fizesse alguma coisa a respeito!
+==
+82|NPC_Bolzo|Koru, Tap! Vocês conseguiram!
+83|NPC_Admiral|Quem são vocês? / Por que não deixam em paz um velho urso acabado? / O que o meu pai pensaria de mim...
+84|NPC_Admiral|... ele abateu grandes feras e monstros, ele era um herói de verdade. Eu sou um completo fracasso. / Uma vergonha para o nome Barba Azul.
+85|Main_Sheep|ESSE é o Almirante? Sempre imaginei ele um pouco mais... feroz.
+86|NPC_Admiral|Feroz? Por que eu deveria ser feroz? / Os meus soldados me abandonaram! / Uma grande fera está atacando o porto, / e eu não consigo revidar! / Não sou um Almirante, sou um frouxo!
+87|NPC_Bolzo|Pessoal, a gente tem que ajudar ele a se recuperar! Koru, Tap! Comecem achando os soldados dele! Ter eles de volta pode dar o empurrão de que ele precisa.
+88|Bubble After Dialogue|Um monstro no meu porto, e os meus soldados me abandonaram...
+==
+89|NPC_Big_1|Uau, você achou o código! Rápido, deixa eu pegar a minha arma e me apresentar ao Almirante!
+==
+90|NPC_Big_1|Uau! Onde eu estou? Acabei de ter o sonho mais triste. Queria que o Almirante finalmente fizesse alguma coisa contra essa coisa pálida!
+==
+91|NPC_Big_1|Uhh... o que aconteceu? Estava tudo tão... estranho... / Obrigado por me salvar, / vou procurar o Almirante!
+==
+92|NPC_Big_1|Ouvi dizer que o porto está sendo atacado / por uma monstruosidade enorme! / De que serve o Almirante se / ele não consegue proteger o seu povo?
+93|NPC_Big_1|O que será que ele está fazendo? / Até agora não fez nada! / O pai dele, ah, ele teria / derrotado aquele monstro em segundos!
+######## g_bluedistrict1_00_sluice_boss_loc.txt
+==
+0||Eu estava num dos barcos que você salvou. Foi horrível!
+1||Finalmente o Almirante é um herói de verdade!
+2||Que fera! Finalmente um desafio de verdade!
+3||Conseguimos!
+4||Finalmente temos um Almirante de verdade de novo! Viva!
+5||Logo vou poder navegar até lá e atacar os tentáculos!
+6||Tempos cruéis num mundo cruel... pra que a gente ainda se dá ao trabalho?
+7||Que criatura horrível!
+8||Que batalha emocionante!
+9||Obrigado por salvar os nossos navios!
+10||Que luta magnífica!
+11||Viva o Koru! Viva o Almirante Barba Azul!
+12||Eu sabia! Rápido, destrua essa coisa!
+13||O Almirante está esperando você mais adiante na estrada.
+14||Excelente trabalho!
+15||Conseguimos!
+16||Então a fera foi derrotada! Viva!
+17||Pode acreditar, eu entendo de feras. Isso ainda não acabou!
+18||Se ao menos eu lembrasse qual caixa tem munição.
+19||Isto merece uma comemoração! Viva!
+20||Bom trabalho! Agora ligue a máquina!
+21||Sem energia. Temos que consertar os canos primeiro.
+22||Ótimo trabalho! Foi para isso que treinamos!
+==
+23|Normal|você tem problema no centro
+24|Quest|Carregue o canhão!
+25|Quest|Destrua os tentáculos!
+26|Normal|Chefe derrotado!
+27|Quest|Ative o gerador!
+28|Quest|Derrote os tentáculos.
+29|Normal|Cano consertado!
+30|Quest|Fale com o Almirante!
+31|Quest|Conserte a comporta.
+32|Normal|Canhão carregado!
+33|Quest|Fale com o Almirante!
+34|Quest|Conserte a comporta.
+35|Normal|Todos os canos consertados!
+36|Quest|Conserte a comporta.
+37|Quest|Derrote a monstruosidade!
+38|Quest|Carregue o canhão usando os Bombers!
+39|Quest|Conserte os canos. (<counter=4>)
+==
+40|NPC_Admiral|... Está tudo acabado! / A minha vida miserável está ficando ainda mais miserável. / Como pude ser tão ingênuo de pensar... ah, eu não nasci / para ser Almirante como o meu pai!
+41|Main_Sheep|O quê? Calma. Qual é o problema agora?
+42|NPC_Admiral|Para entrar no porto, / precisamos passar por esta comporta. / Mas, vejam só: ela está quebrada! / Os canos estão vazando! / O mecanismo é inútil. / Assim chega ao fim a minha gloriosa missão, / e eu jazo derrotado. Derrotado por uma comporta... / Eu sou inútil... / Uma desonra para o legado dos Barba Azul...
+43|Bubble After Dialogue|Tem buracos nos canos que alimentam a comporta...
+==
+44|NPC_Admiral|A fera está destruindo a minha frota! / Rápido, aos canhões! Chamem os Bombers! / Cada um ao seu posto. À BATALHA!!
+==
+45|NPC_Admiral|A fera foi abatida! / Finalmente provei / ser digno do legado do meu pai!
+46|NPC_Admiral|Eu sou um herói! Agora vou reivindicar...
+47|Main_Sheep|Hããã, Almirante? ATRÁS DE VOCÊ!!!
+48|NPC_Admiral|O quê? Ai, meu Deus! Estamos perdidos! ... mas não, agora não há volta! Ou resistimos ou caímos! / Grandes vagalhões carregam uma poderosa brancura.
+49|NPC_Admiral|Os meus soldados vão tripular os barcos e se posicionar perto da monstruosidade.
+50|NPC_Admiral|Três a três vocês ficarão! Comandem a poderosa fumaça para dar o sinal, e eles vão lançar as nossas poderosas minas no demônio branco!
+51|NPC_Admiral|Isso pode atordoar a criatura tempo suficiente para expor um ponto fraco. Agora vá, soldado!
+==
+52|Main_Sheep|O que é aquilo?
+53|NPC_Big_1|É luz azul.
+54|Main_Sheep|E o que ela faz?
+55|NPC_Big_1|Ela
+56|NPC_Big_1|Fica
+57|NPC_Big_1|AZUL!
+==
+58|NPC_Admiral|Não pode ser! Você consertou a comporta?! Ah, muito obrigado, meu amiguinho! Agora o caminho para a batalha está livre! AVANTE, SOLDADOS!
+==
+59|NPC_Admiral|Incrível! Derrotamos o monstro! / O miserável fantasma branco do mar jaz morto. / Agora sou um Almirante de verdade! E também ME SINTO um Almirante. / Muito obrigado, Koru! Sem você, eu ainda estaria chorando no bar.
+60|Main_Sheep|É, foi uma boa luta! Agora a gente precisa muito da sua permissão para entrar na Cúpula Azul, Almirante!
+61|NPC_Admiral|Claro! A partir de hoje, vocês são membros honorários da tripulação do Almirante! Rapazes, escoltem o Koru e o Tap até a cúpula! Peço desculpas, mas há assuntos urgentes que exigem a minha atenção imediata. / Boa sorte na cúpula.
+######## g_bluedistrict1_01_new_loc.txt
+==
+0||Não quero voltar para aquela flor cantora que está tão mal!
+1||O código é: <red/>, <blue/>, <green/>, <blue/>, <red/>.
+==
+2|Quest|Deixe a tulipa azul de novo.
+3|Quest|Abra o portão.
+4|Quest|Derrote todos os inimigos.
+5|Quest|Encontre um caminho até a tulipa azul.
+6|Quest|Volte para a tulipa.
+7|Quest|Derrote todos os inimigos azuis para abrir o portão. (<counter=10>)
+8|Quest|Encontre o Biggs para colorir a tulipa.
+9|Quest|Saia da cúpula e ajude o Almirante!
+10|Quest|Encontre o Espírito Azul!
+==
+11|Spirit_Blue|Ai de mim. / A Palidez deve ter arruinado a voz dela! / Que horror!
+12|Spirit_Blue|O seu belo canto se apagou. / O que foi que eu fiz de errado? / Por que não consegui cuidar dela?
+13|Main_Sheep|Mas a culpa não é sua. / Você não pode levar a culpa pelo que os outros fazem. / Se você tivesse outra flor para cuidar... / tenho certeza de que faria isso de forma admirável.
+14|Spirit_Blue|Ela tem uma irmã que mora na caverna aqui perto. / Espero que ela cante tão bem quanto a Eva cantava.
+15|Main_Sheep|Perfeito. É só vir junto que a gente te leva até ela.
+16|Spirit_Blue|Acho que sim.
+==
+17|NPC_Big_1|Tem criaturas lá fora atacando a gente! / O Almirante mandou chamar vocês! / Por favor, rápido!
+18|Bubble After Dialogue|Está horrível lá fora! Por favor, vá ajudar o Almirante!!
+==
+19|Main_Sheep|Tá, vamos achar o Azul, pegar o poder dele e voltar para o Distrito do Mercado. / Aí a gente deve conseguir / passar pelo portal. Finalmente!
+==
+20|Spirit_Blue|Eva... rápido, dê cor a ela, / preciso ouvir a sua bela voz!
+21|Bubble After Dialogue|Dê cor a ela para que ela cante para mim!
+==
+22|Spirit_Blue|Interruptores pálidos não funcionam. Talvez haja um jeito de colori-los?
+==
+23|Spirit_Blue|Olhe!
+24|Spirit_Blue|Essas criaturas malvadas pisotearam os meus amados canteiros de flores!
+25|Spirit_Blue|Isso me deixou tão triste, e a minha tristeza transbordou para elas e as paralisou. Você pode usar <blue/> para atordoar as que ainda se mexem. / Um inimigo atordoado fica especialmente vulnerável pelas costas. Agora salve os meus amados canteiros.
+26|Spirit_Blue|Quando eu souber que o meu jardim está fora de perigo, vou abrir o portão que leva até a Eva.
+27|Spirit_Blue|Ah... e cuidado com as flores enquanto faz isso.
+==
+28|Spirit_Blue|Use <blue/> no Biggs para ele chorar uma semente.
+29|Spirit_Blue|A aura radiante dela vai colorir as áreas pálidas, remover a Palidez e devolver a cor aos objetos pálidos.
+30|Spirit_Blue|Se você plantar uma nova, a antiga vai desaparecer. O triste, triste ciclo da vida.
+==
+31|Spirit_Blue|Eva / ... / O que aconteceu com você?
+32|Spirit_Blue|Precisamos encontrar alguém do povo dos cogumelos. / Vi um no jardim chinês! / Fica logo ali, vamos nos apressar!
+==
+33|Spirit_Blue|Use <blue/> no Biggs para ele chorar uma semente.
+34|Spirit_Blue|A aura radiante dela vai colorir as áreas pálidas, remover a Palidez e devolver a cor aos objetos pálidos.
+35|Spirit_Blue|Se você plantar uma nova, a antiga vai desaparecer. O triste, triste ciclo da vida.
+==
+36|Spirit_Blue|Obrigado por se livrar / desses arruaceiros.
+37|Spirit_Blue|Mas não pense que eu não vi você pisar / nos meus canteiros...
+38|Spirit_Blue|Enfim, agora vou te contar o código.
+==
+39|Spirit_Blue|Está vendo aquela tulipa azul ali?
+40|Spirit_Blue|Não? / Nem eu. /  Só aquela planta branca e feia, onde um dia esteve a minha bela Eva, a flor mais azul deste planeta...
+41|Spirit_Blue|Toda vez que algo me deixava triste, / eu olhava para ela... / ouvia a sua voz... / e ficava bem de novo.
+42|Spirit_Blue|Ela era a portadora da felicidade, a deusa das flores... e agora ela não é nada.
+43|Main_Sheep|Puxa vida... <br>E se a gente conseguir fazer ela cantar de novo?
+44|Spirit_Blue|Então eu fico do seu lado / e faço o possível para ajudar vocês.
+==
+45|Spirit_Blue|Olhe!
+46|Spirit_Blue|Pelo menos alguns dos meus preciosos canteiros sobreviveram ao ataque desses pisoteadores pálidos!
+47|Spirit_Blue|Mesmo assim o Bomber está triste, chorando as suas mais profundas mágoas...
+48|Spirit_Blue|Ah, não! Mais pisoteadores! Não pode ser verdade! De novo não!
+49|Spirit_Blue|Maravilhoso! Viva o Bomber! Viva a tristeza! Sabia que, se usar <blue/> nele, você faz ele fazer isso, e nem te machuca?
+######## h_bluedistrict2_00_loc.txt
+==
+0||Desculpem, rapazes. Não posso deixar vocês passarem por aqui agora.
+1||Bom trabalho, rapazes! Vocês estão perto de resolver tudo!
+2||Tenham uma ótima estadia.
+3||Ei, o que é aquilo ali?
+4||Espero que vocês consigam resolver o caso.
+5||Boa sorte lá dentro...
+6||Assim espero. Não vim até aqui pra ficar esperando!
+7||O nosso honorável Prefeito! Que surpresa!
+8||Desculpem, não posso deixar vocês passarem por aqui agora!
+9||Ora, ora, crianças! Eu disse que não era eu!
+10||Uau, eu não esperava que o culpado fosse ELE!
+11||Desculpem, as cavernas foram fechadas por ordem do Prefeito.
+12||Parece que esses explosivos eram usados na mineração!
+13||Finalmente! Eu quero relaxar naquelas cavernas, e não ficar esperando lá fora.
+14||Que pegadas? Não pisoteiem as minhas flores, rapazes!
+15||Que fofos vocês, brincando de detetive e tudo mais!
+16||Então era o Prefeito o tempo todo! Chocante!
+17||O que será que os novos investigadores vão descobrir?
+18||Esta é a coisa mais emocionante que já aconteceu nesta cidade!
+19||Nem eu! Espero que agora a gente possa entrar nas cavernas.
+20||Hum... temos que descobrir quais destas pegadas são verdes!
+21||O Prefeito! Eu sabia! Que escândalo!
+22||Ouvi dizer que ele é um caçador de homens-urso do Distrito Azul! 
+23||É tudo por dinheiro! Não percam tempo brincando de detetive.
+24||Ouvi dizer que o culpado atacou de novo, lá perto da água!
+25||Esses investigadores parecem bons! Eles acharam o porteiro!
+26||É, o pessoal diz que ele não está bem o mesmo... um zumbi, talvez?
+27||É! Primeiro a Palidez, e agora isso. As minhas férias foram arruinadas!
+28||Vim aqui pra passar as férias, e agora as cavernas estão fechadas!
+29||Ficou sabendo? Tem alguém investigando o caso!
+30||Rá! Coitado. Agora ele tem que voltar pra mulher dele, aquela diaba.
+31||Parece que o culpado deixou umas pegadas verdes pra trás!
+32||Espero logo voltar a me sentir seguro quando saio pra correr.
+33||Ah, surpresa! Desta vez não foi o jardineiro, hein?
+34||Seja água, meu amigo.
+35||Não posso ter isso na minha cidade! Vai pegar mal pra mim!
+36||Eu adoro correr à noite... mesmo que coisas assustadoras possam acontecer!
+37||É! Então ele não pode ser um homem-urso, eles têm medo de água! Hum...
+38||O hotel é bom. Se ao menos o tempo não estivesse tão ruim.
+39||Ouvi dizer que ele era um vampiro, mas agora está curado!
+40||...zZzzzZz...
+41||Acho que eu tinha saído pra correr quando essas coisas aconteceram! Que medo!
+42||Eles acharam o porteiro! Parece que ele é inocente!
+43||Eu estava correndo e de repente ouvi um barulhão!
+44||O PREFEITO? Eu já corri com ele uma vez.
+45||O culpado atacou de novo! Será que isso nunca vai acabar?
+46||Ah, meus fofinhos. Não estou brava com vocês por suspeitarem de mim.
+47||Ouvi dizer que o porteiro sumiu. Eu SABIA que ele era um homem-urso!
+48||Acho que agora os prefeitos são os novos jardineiros, hein?
+==
+49|Quest|Investigue a cena do crime.
+50|Quest|Apresente-se ao Almirante.
+51|Quest|Siga as pegadas.
+52|Quest|Confronte o culpado.
+53|Quest|Fale com todos os suspeitos. (<counter=3>)
+54|Quest|Fale com todos os suspeitos. (<counter=4>)
+55|Quest|Investigue a nova cena do crime.
+56|Quest|Descubra se alguém viu alguma coisa.
+57|Quest|Investigue mais.
+58|Quest|Entre na caverna.
+59|Quest|Siga as pegadas verdes.
+==
+60|NPC_Admiral|Um caso interessante, não é? / E então, o que vocês descobriram, rapazes?
+61|Main_Sheep|Todo mundo aqui me parece meio suspeito...
+62|NPC_Admiral|Hum... digo que está na hora de vocês investigarem a última cena do crime! / O culpado arruinou uma parede delicadamente pintada / pichando palavras feias nela! / Peguem este pó especial de investigador e espalhem / na cena do crime apertando <use/>. Pode ajudar a encontrar pistas importantes!
+63|Bubble After Dialogue|Investigue a cena do crime usando o pó especial!
+==
+64|NPC_Big_1|Rá! Cheiro de rosas, vocês dizem? / Bom, de jeito nenhum eu cheiro a rosas, rapazes.
+65|Bubble After Dialogue|Eu disse, não tenho nada a ver com isso.
+==
+66|NPC_Big_1|Muito obrigado por me salvarem! Vocês são heróis!
+67|Main_Sheep|Imagina! E como você veio parar aqui, afinal?
+68|NPC_Big_1|Fui emboscado! Vi alguém mexendo em alguma coisa na entrada da caverna à noite! / Então perguntei o que ele estava fazendo ali. / Ele se virou tão rápido / que nem deu pra ver o rosto dele. / Ele deve ter me deixado inconsciente. / A próxima coisa de que me lembro / é vocês me acordando!
+69|Main_Sheep|E você não lembra mesmo de nada sobre a pessoa que viu?
+70|NPC_Big_1|Hummm... agora que vocês falaram... / na verdade, TINHA uma coisa! / Não deu pra ver muito, mas o cheiro... / a pessoa tinha um cheiro forte de rosas... / cheirava um pouco como o perfume da minha mulher.
+71|Bubble After Dialogue|Eu lembro que a pessoa cheirava a rosas.
+==
+72|NPC_Admiral|Rapazes, rapazes! / O culpado atacou de novo enquanto vocês estavam fora!
+73|Main_Sheep|O que aconteceu?
+74|NPC_Admiral|Ele derrubou a placa de boas-vindas do porto! / Mas me digam, o que descobriram até agora?
+75|Main_Sheep|A gente achou o porteiro! / Ele é inocente, mas deu umas pistas novas! / Parece que o chapeleiro também é inocente!
+76|NPC_Admiral|Hummm... interessante! / Eu estava conversando com alguns soldados aqui, / mas até agora descobri pouca coisa! / Vocês deviam ir examinar a nova cena do crime!
+==
+77|NPC_Big_1|Ah, agora por ordem do Almirante? / Tudo bem, podem passar. / Mas não toquem em nada!
+==
+78|NPC_Normal_1|Vocês de novo... eu já disse, / não tenho nada a ver com isso.
+79|Main_Sheep|Bom, a gente achou o porteiro! / Ele não lembrava de muita coisa... / só que o culpado cheirava a rosas!
+80|NPC_Normal_1|Ah, claro que eu cheiro a rosas!
+81|NPC_Normal_1|Eu sou o JARDINEIRO, rapazes! / Eu cuido da terra, toco nelas e de vez em quando como uma... ou duas. / Isso não prova nada!
+82|Bubble After Dialogue|Eu, com cheiro de rosas? Isso não prova nada!
+==
+83|NPC_Normal_1|Vocês acharam o meu marido? / Ah... bom... que ótimo! Muito obrigada!
+84|Main_Sheep|Ele disse que a pessoa / que fez isso com ele cheirava a rosas... / como o seu perfume.
+85|NPC_Normal_1|O quê? / Estão insinuando que eu tive alguma coisa a ver com isso? / Que absurdo!
+86|NPC_Normal_1|Eu NUNCA faria nada para machucar o meu marido... / embora eu tenha que admitir que é meio relaxante / não ter ele por perto...
+87|Bubble After Dialogue|É o meu perfume. Isso não prova nada, rapazes!
+==
+88|NPC_Normal_1|Rá... então vocês devem ser os detetives / que o nosso Prefeito queria chamar. / A primeira coisa que vão fazer é interrogar o jardineiro, né? / Puro preconceito. Ei, aconteceu um crime! / Só pode ser o jardineiro! 
+89|NPC_Normal_1|Agora deixa eu dizer uma coisa, rapazes. / Eu não tenho nada a ver com isso, mas a Phyllis, / a mulher do porteiro desaparecido... / é uma mulher manipuladora e perigosa. / Eu não confiaria nela nem em mil anos.
+90|Bubble After Dialogue|A grama me diz que a Phyllis está aprontando alguma!
+==
+91|NPC_Normal_1|O QUÊ? Vocês OUSAM suspeitar de mim?
+92|Main_Sheep|Bem, senhor... a gente achou o porteiro. / Ele disse que sentiu um cheiro de rosas... / e... bem... o senhor meio que cheira a rosas.
+93|NPC_Normal_1|Claro que cheiro, seus pirralhos! / Eu adoro rosas! / Tenho o jardim mais bonito da cidade. / Acusações assim contra uma pessoa honrada / como eu... francamente, estou chocado!
+94|Main_Sheep|Desculpe, senhor Prefeito! / A gente só está fazendo tudo o que pode / pra descobrir o que está acontecendo! / Posso perguntar o que aconteceu com os seus óculos?
+95|NPC_Normal_1|NÃO, NÃO PODE! / Isso, como dizem, não é da sua conta! / Agora façam o seu trabalho / e parem de acusar gente como EU! / Que piada!
+96|Bubble After Dialogue|Isto é um insulto!
+==
+97|NPC_Admiral|Ei! Vocês resolveram mesmo! Muito bem, rapazes!
+98|Main_Sheep|É, nem foi tão difícil... agora a gente pode entrar nas cavernas.
+99|NPC_Admiral|Sim, vocês precisam ajudar o poderoso Espírito Azul a recuperar a sua antiga força! Como fizeram comigo, hein, rapazes? Não se preocupem. Aqui fora está tudo sob controle.
+==
+100|NPC_Big_1|Ninguém pode entrar nem sair da cidade. / Ordens diretas do Prefeito! / O senhor pode entrar, senhor Almirante, / mas o macaco tem que ficar do lado de fora.
+101|NPC_Admiral|Este garoto é o meu braço direito. Ele vai me acompanhar, e não quero ouvir uma palavra de protesto!
+102|NPC_Big_1|Ah... nesse caso o garoto pode entrar, claro!
+103|NPC_Admiral|Afinal, qual é a razão de todo esse alvoroço?
+104|NPC_Big_1|Andam acontecendo coisas estranhas na cidade. Alguém está aterrorizando este lugar.
+105|NPC_Big_1|Fale com o Prefeito para saber mais!
+==
+106|NPC_Big_1|Olá! Eu sou o chapeleiro daqui! / Procurando um chapéu chique, rapazes? / Todo mundo precisa de um chapéu / agora que as cavernas estão fechadas, he he. / O sol queima de tão quente, e as noites são frias!
+107|Main_Sheep|Não, senhor! A gente veio investigar o que está acontecendo nesta cidade!
+108|NPC_Big_1|Ah, muito bem! Nesse caso, / eu daria uma olhada no jardineiro, se fosse vocês! / Ele sempre foi meio sinistro, na minha opinião. / É só olhar aquele chapéu surrado dele... / quem usaria uma coisa daquelas?! / Enfim, eu sei que ele odeia cuidar da planta / cantora das cavernas... Tenho certeza de que ele / ia adorar ver a caverna fechada.
+109|Bubble After Dialogue|Tenho certeza de que é o jardineiro com aquele chapéu surrado!
+==
+110|Main_Sheep|Hummmm... / parece um pedaço de um par de óculos quebrados! / O culpado deve ter deixado cair aqui / quando pegou os explosivos!
+==
+111|NPC_Normal_1|O quê, de novo?! / Já estou cheio e cansado / das suas investigações sem sentido! / Acho melhor vocês dois saírem do Riacho Azul.
+112|Main_Sheep|É... eu imaginei que o senhor ia gostar disso! / Já que foi o senhor o tempo todo!
+113|NPC_Normal_1|O quê?! Vocês estão loucos?! Como se atrevem?!
+114|Main_Sheep|A gente tem provas, senhor! / O cheiro de rosas que o porteiro descreveu? Confere. / E o senhor quebrou os óculos enquanto destruía a placa de boas-vindas. / Pena que perdeu a outra metade na cena do crime!
+115|NPC_Normal_1|O quê... ? Mas... Tá, tá, vocês me pegaram! / Mas eu não tive escolha! / As cavernas foram DEVASTADAS! Estão ARRUINADAS! / Essa Palidez transformou o nosso belo spa / num desastre total! / Eu não podia arriscar que as pessoas vissem isso! / Ia destruir a reputação desta cidade! / A MINHA reputação! Para sempre!
+116|Main_Sheep|Por que o senhor não pediu ajuda? A gente sabe lutar contra a Palidez, e foi pra entrar nas cavernas que a gente veio aqui, pra começo de conversa!
+117|NPC_Normal_1|V... v... vocês fariam isso? / Depois de tudo o que eu fiz? ... / Tomem, peguem este bilhete! / Os meus soldados vão deixar vocês entrarem na caverna! / Obrigado! Muito obrigado!
+118|Bubble After Dialogue|Muito obrigado! Desculpem pelo que eu fiz!
+==
+119|NPC_Normal_1|Olá, crianças, eu sou a Miss Phyllis. / Parece que vocês são novos na cidade... / Posso mostrar tudo por aqui, se quiserem. / Principalmente pra você, meu macaquinho fofo...
+120|Main_Sheep|Hããã... a gente veio investigar / o desaparecimento do porteiro!
+121|NPC_Normal_1|O quê? Ah...
+122|NPC_Normal_1|É tão horrível! Ele é o meu marido, sabe. / Espero que não tenha acontecido nada de ruim com ele. / Por favor, descubram quem é o responsável.
+123|NPC_Normal_1|Aposto que é o Prefeito! Ele sempre teve uma queda por mim... / talvez ele quisesse o meu marido fora do caminho / pra poder me pedir em casamento!
+124|Bubble After Dialogue|Aposto que o Prefeito está por trás de tudo isso! / Ah, o meu pobre marido.
+==
+125|NPC_Normal_1|Ei! Parem! Quem são vocês? Eu proibi todos os cidadãos de entrar ou sair do Riacho Azul! / Principalmente os turistas!
+126|NPC_Admiral|Eu sou o honorável Almirante Barba Azul, / e estes são os meus amigos Koru e Tap. / Soubemos que vocês estão com problemas na cidade.
+127|NPC_Normal_1|Hum... alguém está aterrorizando esta cidade! O culpado exigiu que fechássemos as cavernas! / Mas sem as cavernas esta cidade não é nada, / e sem esta cidade EU não sou nada!
+128|Main_Sheep|Então as cavernas estão fechadas, né? Mas a gente precisa entrar antes que o Azul derreta numa poçinha triste! Parece que vamos ter que descobrir quem está por trás disso tudo!
+129|NPC_Normal_1|Eu suspeito do porteiro! Ele sumiu / logo depois que toda essa confusão começou!
+130|NPC_Admiral|Interessante! / Koru, Tap, vocês dois conversem com o povo da cidade / para descobrir mais! Eu vou continuar conversando com o Prefeito! Encontrem-me no salão principal quando terminarem!
+######## h_bluedistrict2_01_main_loc.txt
+==
+0||Aperte <bluebuff/> para ativar um escudo que nos deixa atravessar a Palidez!
+1||Obrigado por derrotar os monstros assustadores! Agora posso sair daqui.
+2||Que medo! Uns sons horríveis vinham daquela caverna!
+3||Aqueles... perturbadores... nojentos... sons...
+4||Olhe este lugar... um abismo de sonhos despedaçados!
+5||A flor está lá dentro, sim, mas eu não ia querer entrar...
+6||Eu tentei entrar lá... mas aqueles sons...
+7||E eu que achei que aqui dentro ia fugir de todos os horrores lá de fora...
+==
+8|Quest|Procure as partituras que faltam!
+9|Normal|Partituras: <count/>/3
+10|Quest|Fale com o líder da orquestra!
+11|Quest|Destrua a Jaula de Cor.
+12|Quest|Saia pelo túnel pálido!
+13|Quest|Encontre o resto das páginas!
+14|Quest|Explore as cavernas!
+15|Quest|Fuja das cavernas que estão desabando!
+16|Normal|Partituras: <count/>/3
+17|Quest|Fale com o maestro.
+18|Quest|Encontre uma flor azul!
+==
+19|Spirit_Blue|Ah, nossa. Isto é HORRÍVEL! / Como podem fazer isso comigo?! / Assim ela nunca vai cantar!
+20|NPC_Normal_1|Sim, de fato. Sinto muitíssimo, / e estou mais do que um pouco envergonhado. / Parece que perdemos as nossas partituras! / Se vocês nos ajudarem a recuperá-las, / vamos tocar para vocês do jeito que deixou a Grande Orquestra da Cidade das Cores famosa, / e vamos tocar uma introdução à altura / da grande Marla!
+21|Bubble After Dialogue|Encontre as nossas 3 partituras!
+==
+22|Spirit_Blue|A saída está bloqueada! Mas agora que recuperei a minha paz interior e a minha firmeza, / posso ajudar protegendo você com um escudo!
+23|Spirit_Blue|Assim podemos atravessar a Palidez por pouco tempo e sair por aqui!
+==
+24|NPC_Normal_1|Excelente trabalho! Preparem-se para a maior experiência musical das suas vidas. / Colegas músicos! Peguem os seus instrumentos!
+==
+25|NPC_Normal_1|Olá! Imagino que vocês vieram ouvir a grande Marla cantar?
+26|Spirit_Blue|Marla... sim, foi por isso que viemos a este lugar escuro e lúgubre. Por favor, faça-a cantar!
+27|NPC_Normal_1|Eu adoraria! Mas essa coisa pálida congelou cada um dos meus músicos... A Marla é a maior planta cantora de Tinkerworld, mas, nossa, como é diva! Ela só nos agracia com uma canção se a minha orquestra tocar uma introdução à altura para ela.
+28|Spirit_Blue|Então vamos despalidecer esses gênios musicais! Pois preciso desesperadamente de uma distração / deste mundo cruel e doentio em que temos que habitar.
+29|Bubble After Dialogue|Por favor, faça a Palidez ir embora!
+==
+30|Spirit_Blue|Hã?! O que foi isso?
+31|Spirit_Red|O chão está tremendo! / Parece um terremoto!
+32|Spirit_Red|Temos que sair daqui! Vamos, todo mundo!
+33|NPC_Normal_1|...
+34|Spirit_Red|Vamos!
+35|Spirit_Blue|Temos que ir!
+36|NPC_Normal_1|... / Não.
+37|NPC_Normal_1|Nós somos a Grande Orquestra da Cidade das Cores...
+38|NPC_Normal_1|O nosso trabalho é fazer música bonita...
+39|NPC_Normal_1|Então vamos continuar tocando...
+40|NPC_Normal_1|... até o fim.
+41|Spirit_Red|...
+42|Spirit_Blue|... mas... 
+43|NPC_Normal_1|Todos...
+44|NPC_Normal_1|... TOQUEM!
+45|Bubble After Dialogue|Vamos continuar tocando até o fim! Boa sorte, Koru!
+==
+46|NPC_Normal_1|Então vamos começar! / Os regentes vão pedir cores a você! /  Use <move/> para escolher um alvo. / Depois aperte <red/>, <green/> ou <blue/> para mandar a cor.
+==
+47|Spirit_Blue|Então finalmente chegamos / às cavernas sombrias do Riacho Azul! Que lugar triste e deprimente... / nenhum raio de sol acariciando a minha pele delicada. / Um ar úmido e molhado enche os meus pulmões... ah, / vamos encontrar essa irmã da minha Eva, / pois ela talvez me traga um pouco de alegria, / nem que seja por alguns segundos.
+==
+48|NPC_Admiral|Koru, Tap! Vocês conseguiram! Admito que eu já estava começando a ficar um pouco preocupado! A Palidez inundou o Riacho Azul inteiro! Felizmente consegui evacuar todos os cidadãos para o meu navio. Esperávamos encontrar vocês aqui, / já que a entrada principal desabou.
+49|Main_Sheep|A gente só conseguiu graças ao Azul aqui!
+50|Spirit_Blue|De fato! Chega de tristeza! De agora em diante vamos enfrentar os desafios da vida com a firmeza de um cavaleiro branco em reluzente armadura dourada! / Vamos voltar depressa para o Distrito do Mercado!
+51|NPC_Admiral|Rá! Esse é o espírito! Muito bem, subam a bordo do meu barco que voltaremos para a cidade!
+52|Bubble After Dialogue|Subam a bordo do barco para navegarmos até o Mercado!
+==
+53|Spirit_Blue|Aqui estão as páginas rasgadas que encontramos nas profundezas do ventre destas vastas cavernas. / Agora, por favor, faça-me sentir de novo o que anseio sentir há tanto tempo. / Que a sua música conduza ao belo canto dela.
+54|NPC_Normal_1|Será um prazer! Mas vou precisar da sua ajuda, meu amigo macaco. Você vai ficar no meu lugar, e a Grande Orquestra da Cidade das Cores vai seguir os seus movimentos como regente! Me avise quando estiver pronto!
+==
+55|NPC_Normal_1|Ótimo! Pegue o resto que nós vamos te deixar de queixo caído com a nossa grande apresentação!
+56|Bubble After Dialogue|Ótimo! Agora encontre o resto também!
+==
+57|Spirit_Blue|Ai, ai... continua péssimo. / Você devia se esforçar mais se quiser / que eles soem ao menos vagamente aceitáveis.
+==
+58|Spirit_Blue|Ah, nossa! Foi lindo! Eu me sinto... meio que... renovado de um jeito que eu nem conseguia imaginar antes! Estou pronto para grandes feitos, para desafios e oportunidades!
+59|Spirit_Red|Finalmente! Se eu tivesse que ouvir a sua choradeira mais um minuto, eu ia SURTAR!
+60|Spirit_Blue|Sinto muito, irmão! Adeus, tristeza! Bem-vindo, abraço agridoce da melancolia!
+61|Spirit_Red|Ai, meu Deus!
+62|Spirit_Red|Hã?
+63|Bubble After Dialogue|Que bom que a Grande Orquestra da Cidade das Cores pôde ajudar!
+==
+64|NPC_Big_1|Estão procurando a Marla, a flor cantora? Ela fica mais pra dentro da caverna, mas aqueles sons horríveis que vinham de lá... / Eu não entraria lá se fosse vocês.
+######## h_bluedistrict2_01_mushroom_loc.txt
+==
+0||Melodias encantadoras em cada canto desta masmorra. Bem animador!
+1||Socorro! Fiquei enroscado nessas plantas!
+2||Uma abóbada gigante que guarda a alegria do som. A vida tem os seus momentos.
+==
+3|Quest|Encontre as partituras.
+4|Quest|Fale com o maestro.
+5|Quest|Encontre a última partitura.
+6|Normal|Partituras: <count/>/3
+7|Normal|Partituras: <count/>/3
+8|Normal|PERDA
+9|Quest|Encontre a partitura.
+10|Quest|Você já tem esta partitura.
+11|Quest|Encontre a última partitura.
+==
+12|Spirit_Green|Uau, olha!
+13|Spirit_Green|Cogumelos musicais! Dá pra tocar neles usando cores!
+14|Spirit_Blue|Hum... por favor, não machuque os meus ouvidos.
+15|Spirit_Blue|Dê uma olhada nesta coisa primeiro, se puder ter a bondade.
+==
+16|NPC_DocBrown|Muito obrigado pela ajuda! /  Está atrás desta partitura? Hummm... eu roubei da orquestra. Não aguentava mais a música horrível deles. Vejo que você já tem a partitura que o meu amigo baleia comeu. Vou te dar esta por ter me libertado.
+==
+17|NPC_DocBrown|Quem está me chamando? Ah! É você de novo. Como você me libertou, estarei às suas ordens. VOCÊ, pequeno macaco, agora é o mestre dos pássaros, o imperador dos corvos e o governador dos grifos! Estamos todos às suas ordens! Conduza-nos à vitória ou a um renascimento certo - vamos te seguir para sempre. Você me libertou, e agora sou seu até o fim dos meus dias. E, comigo, todos os pássaros da Cidade das Cores. Imagine as grandes coisas que nos esperam: poderíamos tomar cidades de assalto, voar por cima de muralhas - seremos imperadores! Serei o seu braço direito, pois eu sou o PÁSSARO ALFA. Juntos governaremos toda Tinkerworld. / Ha  ha. Você acreditou nisso? Ai, ai... tão ingênuo. Eu só vim pegar alguma coisa pra comer e agora já estou indo embora de novo... bobalhão.
+==
+18|NPC_DocBrown|Muito obrigado pela ajuda! /  Está atrás desta partitura? Hummm... eu roubei da orquestra. / Não aguentava mais a música horrível deles. / Vou te dar ela por ter me libertado.
+######## h_bluedistrict2_01_turtle_loc.txt
+==
+0||Movendo-se ao som da música, como um casal dançante, triste e solitário.
+1||É bem agradável aqui, devo admitir. A harmonia faz cócegas na minha alma apática.
+2||E aí, cara. Faz anos que eu escuto a melodia dessa água.
+3||Subimos e subimos, rumo ao auge do som - ou à pura decepção.
+==
+4|Quest|Encontre a última partitura.
+5|Normal|Partituras: <count/>/3
+6|Quest|Encontre a partitura.
+7|Quest|Encontre a última partitura.
+8|Quest|Você já tem esta partitura.
+9|Quest|Encontre a última partitura.
+10|Quest|Encontre a partitura.
+11|Normal|Partituras: <count/>/3
+==
+12|NPC_Scarlett|Partitura? Ah, cara! / Um dos caras da orquestra perdeu ela aqui, / e eu engoli. / Eu simplesmente não aguentava mais a música horrível deles. / Pode ficar com ela, mas promete que vai enfiar algum talento na cabeça daquele pessoal. Toma!
+==
+13|NPC_Scarlett|E aí, cara! Eu já te dei a partitura. Mas, se quiser, a gente pode conversar sobre o ciclo da vida de uma baleia numa poçinha d'água numa caverna. É muito triste, sabe, quer dizer, o que é que eu vou fazer? Primeiro, é difícil achar plâncton suficiente nesta poçinha... mas, mesmo quando eu tenho o bastante pra comer, é sempre o mesmo tipo de plâncton. Muuuuito chato! Esse é o verdadeiro motivo de eu ter comido a partitura, sabe? Variedade! Quem sobrevive sem variedade?! Agora, a segunda coisa: uma vez eu tentei chegar ao lago lá embaixo e conversar com as tartarugas. Mas, cara, essas tartarugas são metidas! Nem quiseram me ajudar a descer. Eu quase tive que renascer pra chegar lá embaixo, porque é difícil pra mim me mexer em terra firme, sabe? Aí tive que dar meia-volta e voltar pra cá. É triste, sério... Eu sou uma baleinha triste, mas tenho uma cara engraçada, então tá de boa!
+==
+14|NPC_Scarlett|Partitura? Ah, cara. / Um dos caras da orquestra perdeu ela aqui, / e eu engoli. / Eu simplesmente não aguentava mais a música horrível deles. / Pode ficar com ela, mas promete que vai enfiar algum talento na cabeça daquele pessoal. Toma!
+######## i_finalboss_00_loc.txt
+==
+0||Cadê esse GRANDE COVARDE BRANCO!
+1||Então estamos, literalmente, no olho da tempestade.
+2||Tem um certo mau pressentimento no ar, não acham?
+3||O Espírito Pálido deve estar aqui em algum lugar.
+4||Ei, isto parece uma arena de Chefe!
+==
+==
+5|Spirit_Purple|Espírito Pálido! Vim aqui para te deter!
+6|Spirit_Purple|Devolva o quadro da Cidade das Cores / e deixe a cidade em paz.
+7|Spirit_Bleak|Você sabe que não é tão fácil assim.
+8|Spirit_Purple|Bem, tentar não custa nada.
+9|Main_Sheep|O que está acontecendo, Roxo?
+10|Spirit_Purple|Enquanto ele tiver o quadro da Cidade das Cores, / ele tem poder sobre a cidade. /  Temos que recuperar o quadro e colori-lo. / É o único jeito de salvar a cidade.
+11|Spirit_Bleak|Não vou permitir isso.
+12|Main_Sheep|Afinal, o que é você?
+13|Spirit_Bleak|Eu sou a Palidez. / Eu sou parte de Tinkerworld.
+14|Spirit_Bleak|Eu existo para apagar as ideias quebradas / para que as novas possam tomar o lugar delas.
+15|Spirit_Bleak|Sou chamado por aqueles que caem vítimas das crueldades da vida.
+16|Spirit_Bleak|E nunca vou embora antes de cumprir a minha tarefa.
+17|Spirit_Purple|Não dê ouvidos a ele, Koru. / Juntos somos fortes o bastante para derrotá-lo.
+18|Spirit_Red|Era bem isso que eu queria dizer.
+19|Spirit_Green|Muito bem, pessoal, vamos nessa!
+20|Spirit_Blue|O poder da cor vai prevalecer!
+21|Main_Sheep|Vocês têm um plano? / Da última vez ele engoliu a gente numa mordida só.
+22|Spirit_Purple|Espere uma oportunidade para usar o meu poder. / A sua imaginação vai fazer o resto.
+23|Spirit_Purple|É agora, Koru! / O teste final. / Mostre a ele o que significa ser um Tinker!
+==
+24|Spirit_Bleak|Por que vocês resistem? / São mesmo tão ingênuos a ponto de achar que, / só porque as pessoas estão se ajudando agora, / elas não vão voltar aos velhos hábitos?
+25|Spirit_Bleak|Não vai adiantar! Não vou permitir! / Vou engolir esta cidade quebrada / e arrastar os navios / para o fundo do mar.
+==
+26|Spirit_Bleak|Então vocês querem mesmo salvar a Cidade das Cores...
+27|Spirit_Purple|Sim! Agora mais do que nunca!
+28|Spirit_Bleak|Como quiserem. / Mas quero que todos vocês se lembrem: ...
+29|Spirit_Bleak|Eu sou a Palidez. / Eu sou parte de Tinkerworld. Eu sempre estarei aqui. Vou esperar. Vou escutar.
+30|Spirit_Bleak|E quando os tempos estiverem sombrios o bastante, / alguém vai me chamar de novo.
+31|Spirit_Purple|Talvez. / Mas ninguém mais precisa de você aqui.
+==
+32|Spirit_Bleak|Então este é o poder da criatividade! / Fascinante!
+33|Spirit_Purple|É também o poder da união! / E é tudo de que precisamos para te destruir.
+34|Spirit_Bleak|Sim! Destruir! / Destruir vocês! / Destruir a Cidade das Cores! / Destruir! Destruir!
+######## i_finaldream_00_loc.txt
+==
+0||Vocês vão me escutar?
+1||Não é de admirar. Aquele lugar é uma armadilha mortal.
+2||Senhor, os navios aguardam as suas ordens.
+3||Sim, mas ninguém escuta a gente.
+4||Deve haver algum tipo de remédio.
+5||Eu não entendo!
+6||Tenho medo dos outros!
+7||Ei, qual é a melhor cor?
+8||Mas você não precisa ter!
+9||Tem que ter um número um, né?
+10||Por que eles não trabalham mais juntos?
+11||SIM, SENHOR!
+12||A nossa arte não tem comparação, senhores.
+13||Verde e Azul são burros!
+14||O-o que está acontecendo?
+15||O que será que vem agora!
+16||Sim, filho. Nunca saia de casa, tá bom?
+17||Hum, uma boa pergunta, com certeza.
+18||Vamos, pessoal! Vamos nessa!
+19||Lá está o Roxo!
+20||É só isso que eu posso fazer, assistir?
+21||Nenhuma cura conserta um povo quebrado.
+22||Olá, fracotes. Agora este distrito é meu.
+23||Isso foi realmente deprimente...
+24||Por que você diz isso?
+25||Como isso pôde acontecer...
+26||Imagine um caminho até a Torre e depois aperte <use/>.
+27||Hã, o Koru não é tão perigoso quanto parece!
+28||Sabedoria e firmeza!
+29||Protejam a cidade! O nosso povo precisa de nós!
+30||Medo!
+31||Os Verdes não deixam mais ninguém entrar no distrito deles.
+32||Hã...
+33||Vamos fazer a melhor cor do mundo.
+34||Vermelho e Verde deixam a gente triste.
+35||Eu odeio os outros!
+36||É, abram o portão pra ele!
+37||Alguém quer fazer umas cores?
+38||A gente está seguro aqui, pai?
+39||O comércio só pode acontecer no Distrito do Mercado e no Distrito Externo.
+40||Ninguém usa mais o moinho.
+41||Misturar cores agora é considerado comportamento antissocial.
+42||A Cidade das Cores está, a partir de agora, fechada a todos os forasteiros.
+43||Homens, o tempo de ficar emburrado acabou!
+44||... Olá?
+45||Trabalhar juntos é demais!
+46||Será que eles... se esqueceram de mim?
+47||Tristeza...
+48||Agora, passe por aquele portal que nós criamos.
+49||SIM, SENHOR!
+50||Rapidez e curiosidade!
+51||Pra quê? Não tem cor nenhuma pra entregar.
+52||Os outros me deixam triste...
+53||Ah, é?! Então a gente vai fazer o mesmo!
+54||SIM, SENHOR!
+55||...?
+56||A gente precisa desses barcos antes que a Palidez chegue.
+57||Força e coragem!
+58||Agora deixem-me mostrar o nosso verdadeiro poder.
+59||A produção de cor quase parou.
+60||União!
+61||Só pra te deixar bravo, pai!
+62||Por que ninguém me escuta?
+63||Não me lembro de nada disso!
+64||Nunca vou estar à altura do seu nome. Nunca...
+65||Raiva!
+66||Não há nada que a gente possa fazer?
+67||Por que você está jogando a sua vida fora!
+68||...
+69||Vermelho e Azul são assustadores!
+70||SIM, SENHOR!
+==
+71|Quest|Mostre a verdade ao Roxo.
+72|Quest|Explore as lembranças do Roxo.
+73|Quest|Explore.
+74|Quest|Use o verdadeiro poder do Roxo.
+75|Normal|Marcador atualizado
+==
+76|Spirit_Purple|Agora vocês entendem? / A cidade está quebrada / desde a própria base da sua ideia.
+77|Spirit_Green|F-foi assim mesmo?
+78|Spirit_Red|POR QUE A GENTE NÃO CONSEGUE LEMBRAR?!
+79|Spirit_Blue|... talvez porque não queremos...
+80|Main_Sheep|Então você quer destruir a cidade / porque as pessoas não se dão bem?
+81|Spirit_Purple|Fiz tudo o que podia para consertar a cidade. / Mas, se ninguém escuta, / tudo o que resta é a miséria.
+82|Spirit_Purple|Sem cor. Sem uma vida que valha a pena. / O único jeito é destruir a cidade. / Depois que a última lembrança da Cidade das Cores sumir,
+83|Spirit_Purple|talvez algum dia / alguém tenha uma ideia melhor / para uma cidade das cores.
+84|Main_Sheep|Você não entendeu mesmo, né?
+85|Spirit_Purple|Hã?
+86|Main_Sheep|Eu disse: você não entendeu! / Não precisa destruir nada. / Você já consertou a cidade.
+87|Spirit_Purple|Eu... não entendo...
+88|Main_Sheep|Tá, você mostrou as suas lembranças pra gente. / Agora deixa eu te mostrar uma coisa.
+89|Main_Sheep|É só pular na mochila do Koru / e limpar essa bagunça pálida, pode ser?
+==
+90|Spirit_Purple|O-o que foi aquilo?
+91|Main_Sheep|Foi o que aconteceu em toda a Cidade das Cores / depois que a Palidez atacou a cidade.
+92|Spirit_Purple|...
+93|Spirit_Purple|... como?
+94|Main_Sheep|Você fez a Cidade das Cores passar por tempos sombrios. / Acho que era disso que as pessoas precisavam pra finalmente acordar.
+95|Main_Sheep|Claro, / alguns precisaram de um empurrãozinho extra ou dois,
+96|Main_Sheep|mas no fim todos esqueceram os seus problemas
+97|Main_Sheep|e lembraram o que era realmente importante.
+98|Main_Sheep|Entendeu agora, Roxo?
+99|Spirit_Purple|Eles estão juntos de novo? / Eu... Eu salvei eles?
+100|Spirit_Purple|Eu salvei eles! / EU SALVEI ELES!
+101|Spirit_Red|MUITO BEM, IRMÃO!
+102|Spirit_Blue|Agora só falta você encerrar a sua atual campanha de destruição.
+103|Spirit_Green|É, só cancela a Palidez, mano!
+104|Spirit_Purple|...
+105|Spirit_Green|Que foi?
+106|Spirit_Purple|Não consigo cancelar a Palidez assim, sem mais nem menos.
+107|Main_Sheep|Por que não? Você é o Espírito Pálido!
+108|Spirit_Purple|O Espírito Pálido é só a parte de mim / que eu entreguei à Palidez quando a chamei.
+109|Spirit_Purple|Ele me colocou neste sonho pálido. / Eu sabia, mas não me importei muito.
+110|Main_Sheep|Tá, mas como a gente detém ele?
+111|Spirit_Purple|Ele está esperando no olho da tempestade pálida, / no topo da Torre da Cidade das Cores.
+112|Spirit_Purple|Se nós, espíritos, juntarmos os nossos poderes, / posso nos levar até lá para enfrentá-lo.
+113|Main_Sheep|Acho que é o melhor plano que a gente vai ter.
+114|Spirit_Blue|Muito bem, irmãos. Vamos todos juntar os nossos poderes.
+115|Spirit_Green|Uhuuu, juntar...
+116|Spirit_Green|... como é que a gente faz isso?
+117|Spirit_Red|É só seguir o Roxo. Afinal, é o que ele faz.
+==
+118|Spirit_Purple|Não se preocupe! / Vai ficar tudo bem.
+119|Spirit_Purple|Vamos, Koru. / Me ajude a resolver este problema.
+120|Spirit_Bleak|Só existe uma solução.
+121|Spirit_Bleak|Vou destruir a Cidade das Cores!
+==
+122|Main_Sheep|... o que aconteceu?
+123|Spirit_Green|Acho que o Roxo comeu a gente!
+124|Spirit_Red|O QUÊ?!
+125|Spirit_Red|Mas então...
+126|Spirit_Blue|Isso nos deixa uma pergunta: / onde estamos agora?
+127|Main_Sheep|Bom, isso não pode ser bom...
+128|Spirit_Blue|Parece que o Roxo nos prendeu / em algum lugar do mundo dos sonhos.
+129|Spirit_Green|O que quer dizer...
+130|Spirit_Red|Ele ganha, a gente perde.
+131|Main_Sheep|Ah, não, a gente não vai desistir tão fácil! / Tenho a impressão de que este lugar / é mais do que só uma prisão. / Vamos explorar.
+132|Spirit_Blue|Isso parece... bem razoável.
+133|Spirit_Green|UHUUU! EXPLORAR!
+==
+134|Main_Sheep|Hã... olá? Roxo?
+135|Spirit_Purple|A Cidade das Cores. / A nossa bela Cidade das Cores. /  Quem diria / que ela acabaria assim.
+136|Main_Sheep|O que ele tem?
+137|Spirit_Blue|Será que isto é... arrependimento?
+138|Spirit_Red|EI, ROXO!
+139|Spirit_Purple|Hã?
+140|Spirit_Purple|Ah, olá! / Eu conheço vocês? / Acho que conheço vocês de algum lugar.
+141|Spirit_Green|Somos nós, Roxo! Os seus irmãos!
+142|Spirit_Purple|Sério? / Têm certeza? / Vocês não se parecem nada com eles.
+143|Main_Sheep|Isso não faz sentido nenhum... Roxo, você lembra o que está acontecendo com a Cidade das Cores?
+144|Spirit_Purple|Sim, eu sei. / A Palidez.
+145|Spirit_Purple|Eu a chamei até aqui. / Ela está fazendo o que deve fazer.
+146|Main_Sheep|Por que você fez isso, Roxo? / A Cidade das Cores não é o seu lar?
+147|Spirit_Purple|A Cidade das Cores parou de funcionar / há muito tempo. / Ela está quebrada, e não tem como consertar.
+148|Main_Sheep|Por que você diz isso? / Pode contar pra gente?
+149|Spirit_Purple|Não preciso contar.
+150|Spirit_Purple|Posso MOSTRAR!

@@ -1,0 +1,46 @@
+==
+0000||Segure <run/> para pular buracos automaticamente.
+0001||Aperte <red/> para abrir caminho no soco.
+0002||Use <red/> no Biggs para ele pisar no botão.
+0003||Não estou gostando nada disso.
+0004||Ah, não! Os trilhos de carga não!
+0005||Aperte <run/> e <move/> para pular no trilho de carga!
+0006||Lembre: segure <whistle/> para o Bomber te seguir.
+0007||E-e-eles estão p-p-p-por toda parte!
+0008||Ah, qual é, de novo não! Por favor?!
+0009||E-espinhos... que ótimo! Vamos voltar!
+0010||Ah, não, esses monstros estão aqui também...
+0011||Use <dodge/> e <move/> para trocar de trilho!
+0012||Use <green/> no Biggs para passar por essas redes!
+0013||Lembre: segure <run/> para pular buracos automaticamente.
+0014||Coloque o Bomber embaixo da flor grande e acione o interruptor.
+0015||Aperte <run/> para subir pelas raízes.
+0016||O portão está fechado! Que pena. É melhor a gente ir embora.
+==
+0017|Quest|Entre no Grande Moinho!
+0018|Quest|<dodge/> para esquivar!
+0019|Quest|Use <whistle/> para o Bomber te seguir. Acerte o Bomber com <red/> para ele explodir.
+==
+0020|Main_Sheep|Bom trabalho, Koru! Eles não tiveram nem chance.
+0021|Main_Sheep|Está vendo o Bomber ali? / Use ele para explodir essas pedras usando <red/>. /  Jogue cor segurando <throwmode/>.<br>Segure <whistle/> para o Bomber te seguir.
+==
+0022|NPC_DocBrown|Aqui estamos, o Grande Moinho! / Esta era a maior fábrica dos Verdes / para moer pó de cor. / Agora eles têm medo demais deste lugar.
+0023|NPC_DocBrown|Eu penso assim: / se o Verde era tão aventureiro quanto o Vermelho diz, / então escalar o Grande Moinho / pode ser o bastante para acender / de novo aquela faísca de empolgação.
+0024|NPC_DocBrown|Vai ser terrivelmente perigoso, claro. / Mas o plano é meio esse. / Agora não vou mais segurar vocês.
+0025|Bubble After Dialogue|Boa sorte, amigos. Merda pra vocês!
+==
+0026|Main_Sheep|Uau, bom trabalho, Koru! / Aperte <dodge/> segurando <move/> em qualquer direção para esquivar dos ataques inimigos!
+==
+0027|Main_Sheep|Muito bem!
+0028|Main_Sheep|Você pode pegar o Bomber usando <green/>.  / Depois solte ele apertando <green/> de novo.  / Assim você faz ele correr pelos canos!
+==
+0029|Spirit_Green|Vocês não podem estar falando sério. Querem subir LÁ?!
+0030|Main_Sheep|Vamos, é para o seu próprio bem!
+0031|Spirit_Green|Eu duvido MUITO! / Olha só pra isso!
+0032|Spirit_Green|Parece a mãe de todas as armadilhas mortais!
+0033|Main_Sheep|Vai ser uma escalada interessante, isso é certo.
+0034|Spirit_Green|Isso não pode estar acontecendo! / Eu devo estar sonhando! TENHO que estar!
+==
+0035|Main_Sheep|Rá! Isso deve ter dado uma lição neles. / Aperte <tutorial/> que eu te mostro o caminho!
+==
+0036|Main_Sheep|Lembre: <dodge/> e <move/> para esquivar!  / Você também pode espantar os inimigos com <green> / ou atordoá-los com <blue/>!

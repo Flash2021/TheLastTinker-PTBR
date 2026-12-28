@@ -1,0 +1,115 @@
+==
+0||Essa coisa branca deixa o nosso mundo triste ainda mais triste.
+1||Ouvi dizer que ele está triste... e quem poderia culpar ele?
+2||Hummm... faz tempo que não vou ao Distrito do Mercado.
+3||ESSE sim era um Almirante... já o filho dele... hummm...
+4||Em memória do grande General Barba Azul, que lutou contra incontáveis feras.
+5||Você salvou o nosso porto! Bom trabalho!
+6||Ei, Koru! É muito difícil convencer o Almirante.
+7||A vida é cruel. Tão cruel.
+8||O senhor tem toda a razão. Sem esperança.
+9||Evacuação... que triste... eu não quero ir embora.
+10||Por que o Almirante não faz nada contra isso?
+11||Por que está demorando tanto?
+12||A única coisa que acorda um soldado de verdade é tiro de canhão, rapaz!
+13||De jeito nenhum vou deixar você entrar na área residencial.
+14||Mas que...
+15||O Almirante ordenou que todos evacuem o distrito!
+16||Hã, o que aconteceu? Onde eu estou?
+17||Ele finalmente saiu da depressão!
+18||O... o que aconteceu?
+19||Não dá pra abrir com aquela fera solta por aí!
+20||Eu vi o monstro no porto! Estamos condenados!
+21||zzzZZZzzz
+22||Ser evacuado é tão estressante.
+23||Esta situação parece tão sem esperança.
+24||Cuidado! Tem uma criatura horrível ali.
+25||O que é isso? Temos que avisar o Almir...
+26||Estamos presos numa situação sem esperança. Como sempre.
+27||Tem uma criatura pálida enorme ali...
+28||Apresentando-me para o serviço, senhor Almirante!
+29||Uau, bom trabalho! O Almirante está atrás daquele portão.
+30||Por favor, tenham paciência. O próximo barco já vem.
+31||Ha ha, viu? ... Eu te disse.
+32||O Almirante precisa de vocês na área residencial, rapazes!
+33||O que está acont...
+34||Ah, é você! O Almirante Barba Azul está esperando você!
+==
+35|Quest|Entre na Cúpula Azul.
+36|Quest|Leve todos os soldados até o Almirante!
+37|Quest|Siga o Almirante até o porto.
+38|Quest|Fale com o Almirante.
+39|Quest|Fale com o Almirante.
+40|Quest|Encontre os soldados (<counter=4>).
+41|Quest|Encontre os soldados.
+42|Quest|Leve todos os soldados até o Almirante!
+43|Quest|Entre no barco.
+44|Quest|Encontre os soldados.
+45|Quest|Leve todos os soldados até o Almirante!
+46|Quest|Encontre os soldados.
+47|Quest|Leve todos os soldados até o Almirante!
+48|Quest|Encontre o Almirante.
+==
+49|NPC_DocBrown|Bem, amigo, boa sorte para entrar na Cúpula e achar o Brik e o Bolzo. Este distrito sofreu muito com os ataques da Palidez. Além disso, quem mora aqui tem uma visão bem... pessimista das coisas. Pegue leve com eles, sim?
+50|Bubble After Dialogue|Boa sorte! Eu vou voltar para o Mercado.
+==
+51|NPC_Big_1|Ei! Bom trabalho, rapazes. Andam dizendo que vocês fizeram o nosso Almirante lembrar que tem orgulho e amor-próprio. Que bom ver que ele voltou à antiga força.
+==
+52|NPC_Admiral|Ah, aí estão vocês, rapazes! / Ordenei a evacuação do nosso distrito e preciso mais uma vez da sua ajuda!
+53|Main_Sheep|Desculpe, Almirante, mas a gente precisa muito encontrar uma...
+54|Spirit_Blue|... flor azul! / A irmã da minha bela Eva, / que um dia ela recupere a sua voz e a sua beleza.
+55|NPC_Admiral|O grande Espírito Azul! Vocês o encontraram! Espírito Azul, eu o ajudarei com tudo de que precisar, é claro. / A ilha que pretendo evacuar é onde você vai encontrar a sua flor!
+56|Main_Sheep|Uau, que coincidência!
+57|NPC_Admiral|De fato! Vocês devem entrar nas cavernas para procurar a flor enquanto eu levo a população em segurança para o Distrito do Mercado. / Agora embarquem no meu navio quando estiverem prontos para partir!
+58|Bubble After Dialogue|É só subir no barco se estiver pronto para partir.
+==
+59|NPC_Big_1|Que é que você quer?
+60|Main_Sheep|A gente precisa entrar na Cúpula Azul! É importante!
+61|NPC_Big_1|Desculpe, mas a Cúpula está fechada! / No momento estamos sendo atacados / por um monstro enorme no porto. / Em tempos de crise, só se entra na Cúpula /  por ordem direta do Almirante Barba Azul!
+62|Bubble After Dialogue|Só se entra na Cúpula por ordem direta do Almirante!
+==
+63|NPC_Big_1|Olha o que aconteceu com este lugar! / Só deixa a gente cada vez mais triste... / Queria que o nosso Almirante parasse de ficar deprimido / e fizesse alguma coisa a respeito!
+==
+64|NPC_Big_1|Uahhh, o que foi isso? Ai, meu Deus! / Por favor, não contem ao Almirante que eu estava dormindo! / Seria demais para ele... / Tenho que me apresentar agora mesmo!
+==
+65|NPC_Big_1|Olá! / O Almirante está procurando vocês! / Ele ordenou a evacuação / do distrito e precisa da sua ajuda! / Mas cuidado... o pessoal / viu uma fera medonha no caminho até lá.
+66|Main_Sheep|Ah, cara, a gente não tem tempo pra isso! Precisamos ir às cavernas ajudar o Espírito Azul a encontrar uma nova flor cantora.
+67|NPC_Big_1|Acho que ele quer evacuar / o povo do Riacho Azul. / É a vila turística perto das cavernas! / Vão falar com ele, se conseguirem passar pela fera.
+68|Bubble After Dialogue|O Almirante está esperando vocês!
+==
+69|Main_Sheep|Você aí, soldado! / O Almirante está te procurando! / Corra e se apresente!
+70|NPC_Big_1|O quê? Ai, ai... esqueci o meu canhão no arsenal! / E esqueci o código pra entrar... / Rapaz, estou encrencado. / Não posso me apresentar ao Almirante / sem a minha arma! / Sei que o código está escrito em algum lugar por aqui, / mas só lembro que tinha VERMELHO no fim... / se eu conseguisse lembrar / onde o resto está escrito...
+71|Bubble After Dialogue|O código deve estar escrito em algum lugar por aqui.
+==
+72|NPC_Big_1|Foi o sonho mais estranho que eu já tive. / Hã, acho que agora vou procurar o Almirante!
+==
+73|Main_Sheep|A gente devia falar com o Almirante primeiro!
+==
+74|Spirit_Green|Ei, um santuário! Você sabe que essa coisa enche o seu medidor de poder, né? Vamos, usa o meu poder de câmera lenta de novo! Só desta vez! Eeee talvez mais uma. É taaaaão DEMAIS!
+==
+75|NPC_Admiral|A minha tripulação! Eles voltaram para mim!
+76|NPC_Admiral|Este é um momento histórico. Reunimos as nossas últimas forças e vamos atacar o coração desta monstruosidade que mantém a nossa frota cativa!
+77|NPC_CombatTeacher|Parece que o velho Barba Azul finalmente criou coragem de novo. Mesmo assim, é melhor você ir com ele, Koru. Eu e o Bolzo vamos voltar ao Distrito do Mercado e avisar a todos que os navios estão chegando.
+78|NPC_Admiral|Todos em marcha! Uma grande glória nos espera! Filho, se pretende entrar na batalha conosco, / encontre-nos no Porto Azul!
+79|Bubble After Dialogue|Siga o Almirante! Nós vamos voltar para o Distrito do Mercado.
+==
+80|Main_Sheep|A gente precisa entrar na cúpula!
+==
+81|NPC_Big_1|Olha o que aconteceu com este lugar! / Só deixa a gente cada vez mais triste... / Queria que o nosso Almirante parasse de ficar deprimido / e fizesse alguma coisa a respeito!
+==
+82|NPC_Bolzo|Koru, Tap! Vocês conseguiram!
+83|NPC_Admiral|Quem são vocês? / Por que não deixam em paz um velho urso acabado? / O que o meu pai pensaria de mim...
+84|NPC_Admiral|... ele abateu grandes feras e monstros, ele era um herói de verdade. Eu sou um completo fracasso. / Uma vergonha para o nome Barba Azul.
+85|Main_Sheep|ESSE é o Almirante? Sempre imaginei ele um pouco mais... feroz.
+86|NPC_Admiral|Feroz? Por que eu deveria ser feroz? / Os meus soldados me abandonaram! / Uma grande fera está atacando o porto, / e eu não consigo revidar! / Não sou um Almirante, sou um frouxo!
+87|NPC_Bolzo|Pessoal, a gente tem que ajudar ele a se recuperar! Koru, Tap! Comecem achando os soldados dele! Ter eles de volta pode dar o empurrão de que ele precisa.
+88|Bubble After Dialogue|Um monstro no meu porto, e os meus soldados me abandonaram...
+==
+89|NPC_Big_1|Uau, você achou o código! Rápido, deixa eu pegar a minha arma e me apresentar ao Almirante!
+==
+90|NPC_Big_1|Uau! Onde eu estou? Acabei de ter o sonho mais triste. Queria que o Almirante finalmente fizesse alguma coisa contra essa coisa pálida!
+==
+91|NPC_Big_1|Uhh... o que aconteceu? Estava tudo tão... estranho... / Obrigado por me salvar, / vou procurar o Almirante!
+==
+92|NPC_Big_1|Ouvi dizer que o porto está sendo atacado / por uma monstruosidade enorme! / De que serve o Almirante se / ele não consegue proteger o seu povo?
+93|NPC_Big_1|O que será que ele está fazendo? / Até agora não fez nada! / O pai dele, ah, ele teria / derrotado aquele monstro em segundos!

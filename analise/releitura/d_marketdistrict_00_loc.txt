@@ -1,0 +1,300 @@
+==
+0||A sua família do Distrito Verde conseguiu chegar aqui?
+1||Aham. Você não acredita como eles mudaram!
+2||Por que isso está acontecendo com a Cidade das Cores?
+3||Nenhum Azul?! POR QUE NÃO TEM NINGUÉM AQUI?!
+4||Que emocionante! Aperte <greenbuff/>!!!
+5||Visite o Canto Vermelho para treinar luta!
+6||Visite o Canto Vermelho para treinar luta!
+7||Que bom que você conseguiu chegar aqui.
+8||Estou ansioso pra ver como você vai enfrentar a Palidez, Koru.
+9||Nós acreditamos em você, Koru!
+10||Isso não é hora de tirar soneca, grandalhão!
+11||Visite o Canto Vermelho para treinar luta!
+12||Segure <red/> para dar um soco forte.
+13||Acho que estou começando a gostar de vocês, Externos.
+14||Vazio. Será que estão escondidos em algum lugar?
+15||Então o Koru te ajudou também?
+16||Olá.
+17||Só um punhado de Azuis conseguiu chegar aqui...
+18||Deixem-me contemplar meu reflexo miserável neste lago.
+19||Vai, cara de maca... Koru!
+20||Segure <red/> para dar um soco forte. Ele quebra escudos e objetos duros.
+21||É agora, amigo! Aperte <bluebuff/> e atravesse!
+22||Esses Vermelhos comem que é uma beleza.
+23||Visite o Canto Vermelho para treinar luta!
+24||É? Vai entender.
+25||Não fique aí sentado de bunda pro ar! Tem trabalho pra fazer!
+26||Visite o Canto Vermelho para treinar luta!
+27||Faz muito tempo que a gente não vem aqui.
+28||Hum, acha que os Azuis não conseguiram chegar?
+29||Eu consigo! Eu consigo! Eu consigo!
+30||Olá, amiguinho. Encontrou todos os Pincéis Flutuantes?
+31||Vocês, Vermelhos, não são tão malvados e assustadores, afinal.
+32||Eles desenham comida boa, então acho que são gente boa.
+33||Será que os Externos não vão desperdiçar a nossa cor?
+34||Então você é um Tinker, é?
+35||Não faço ideia.
+36||Uau! Quanto espaço! ESPAAAAÇO!
+37||Agora! Aperte <redbuff/>!
+38||Esses Verdes não te dão nos nervos?
+39||Valeu! Você também não é nada mau.
+40||Acho que isso compensa o quanto eles são irritantes.
+41||Aguardarei ansiosamente o seu retorno, jovem Tinker.
+42||Koru, foi você que trouxe os Verdes pra cá?
+43||Os Verdes trouxeram montes de pó.
+44||Espero que os Vermelhos continuem na paz.
+45||Eu não ligo pra eles. Eles são bem fofos.
+46||Todos a bordo!
+47||Eu não teria conseguido, se não fosse o Koru.
+48||Visite o Canto Vermelho para treinar luta!
+49||A gente não vai pescar nada com esse buraco sinistro na água.
+50||Pronto, baixinho? Vamos segurar a Palidez!
+51||Por que não tem ninguém do Distrito Verde aqui?
+52||Pega esses Palidinhos!
+53||Visite o Canto Vermelho para treinar luta!
+54||Então nenhum dos Azuis se deu ao trabalho de aparecer?
+55||Vai saber? Talvez não tenha nenhum motivo em especial.
+56||Como será que os Azuis estão...
+57||É bom estar no Distrito do Mercado de novo.
+58||Z-Z-Z-Z-Z
+59||Ouvi dizer que um Tinker salvou o último grupo de pessoas.
+60||EI!! POR QUE ISSO NÃO FUNCIONA?!!
+61||Dê orgulho pra gente, garoto.
+62||Trouxe mais pincéis flutuantes pra mim, amiguinho?
+63||O Brik foi para o Distrito Azul.
+64||Por que você está de moleza aqui?
+65||Quase nenhum cidadão Azul... a coisa deve estar feia no Distrito Azul.
+66||Não se preocupe, eles vão ficar seguros com a gente.
+67||Te digo, foi assustador demais!
+68||Ei, cuidado com o rabo!
+69||Volte são e salvo, ouviu bem?!
+70||Espero que os caldeirões velhos ainda funcionem.
+71||Visite o Canto Vermelho para treinar luta!
+72||Ei, você aí em cima! Hora de pôr o pó!
+73||Aposto que estão todos escondidos debaixo da cama.
+74||Espero que o resto deles esteja bem.
+75||Ei, Verdes!? Não se preocupem, EU NÃO SOU ASSUSTADOR!!!
+76||O que ele está dizendo lá embaixo?
+77||Vocês vieram mesmo de barco?
+78||Hã, isso era pra acontecer?
+79||Bom, preparar cor dá muito trabalho.
+80||Os nossos santuários recarregam o seu medidor de poder.
+81||Ufa, que bom que finalmente estamos seguros.
+82||Aposto que os Vermelhos sabem esmagar esses cristais grandes.
+83||Vai saber o que se passa naquelas cabeças-duras.
+84||Eu ficaria vendo isso o dia todo.
+85||Abaixa!
+86||Sim... vazio como o abismo que é o meu coração.
+87||Cara, olha os Azuis! EI, VOCÊ! ACORDA!
+88||Seja o que for que está dentro da Torre, adora se exibir.
+89||E aí, Koru. Mandou bem, cara!
+90||Ele segurou os Palidinhos pra gente poder construir os barcos.
+==
+91|Quest|Siga o Muddy.
+92|Quest|Encontre um jeito de entrar no Distrito Verde
+93|Quest|Explore o Distrito do Mercado e depois fale com o Mr. Mi.
+94|Quest|Lance o poder do Verde no portal!
+95|Quest|Use o Dojo do Brik para liberar o soco forte.
+96|Quest|Siga o Muddy.
+97|Quest|Siga o Doc Brown.
+98|Quest|Explore o Distrito do Mercado e depois fale com o amigo do Muddy.
+99|Quest|Use o poder do Vermelho para ativar o portal.
+100|Quest|Embarque no Aeropapel.
+101|Quest|Fale com os outros.
+102|Quest|Encontre o Doc Brown e o Mr. Mi no portal.
+103|Quest|Use o escudo do Azul para entrar no portal!
+104|Quest|Vá até o portal!
+==
+105|NPC_Admiral|Aqui estamos. / E bem na hora. Meus homens estão evacuando todos para os navios. / Não há tempo a perder! / Vá até aquele portal, rapaz!
+==
+106|NPC_Scarlett|Ah, Muddy. / É bom ver você.
+107|NPC_Farmer|Você também, velho toco. Escutem todos, tenho o prazer de apresentar o chefe do Distrito do Mercado. O honorável...
+108|NPC_Farmer|Mr. Mi!
+109|Main_Sheep|...
+110|Main_Sheep|... sério? Mr. MI?!
+111|NPC_Scarlett|É uma honra conhecer todos vocês. Koru, Tap. Os seus nomes são muito elogiados / pelos cidadãos Externos e Vermelhos.
+112|Main_Sheep|Hã... obrigado, eu acho.
+113|NPC_Scarlett|Bem, pelo que entendi, vocês sabem a causa da nossa situação atual. / Eu gostaria de uma explicação.
+114|Main_Sheep|Sim, o Koru contou tudo pra gente no caminho até aqui.
+115|Spirit_Red|VERSÃO CURTA...
+116|Spirit_Red|Hã... desculpe. Resumindo a história, o meu irmão Roxo usou as habilidades de Tinker do Koru para entrar na Torre e invocar a Palidez.
+117|NPC_Scarlett|O Espírito Roxo? ... preocupante! Quais são os motivos dele?
+118|Main_Sheep|A gente não sabe. O Koru disse que o Espírito Roxo queria consertar a Cidade das Cores.
+119|Spirit_Red|Ele só disse isso pra enganar o Koru. Temos que entrar na Torre...
+120|Spirit_Red|E COLOCAR JUÍZO NELE NA BASE DO SOCO!!!
+121|NPC_Scarlett|Hummm... e como vocês vão chegar à Torre?
+122|NPC_Scarlett|Os navios não alcançam a ilha flutuante. O buraco no mar engole tudo.
+123|Spirit_Red|QUEM PRECISA DE NAVIOS?!
+124|Spirit_Red|Mil desculpas. Mas, sério, / por que a gente não usa logo o portal?
+125|Spirit_Red|Ele foi construído para tempos como estes! E o Koru pode usar os meus poderes para despertar ele!
+126|NPC_Scarlett|Seus pensamentos são rápidos. Apressados. Mas não vou impedi-los. Vão em frente.
+127|Spirit_Red|ISSO! VAMOS, KORU! PARA O PORTAL!
+==
+128|NPC_Son|Olha, pai, é o Koru!
+129|NPC_Father|Olá, rapazinho! / Que bom ver que você está bem.
+130|NPC_Son|Conta pra ele o segredo, pai!
+131|NPC_Father|S-sim, deixa eu só ver / se eu decorei direito.
+132|NPC_Father|Bom, um tempo atrás, nós, os Verdes, deixamos um lote de cristais e outras mercadorias no Distrito do Mercado.
+133|NPC_Son|A gente deixou os Vermelhos vigiando / porque eles são malvados e bravos.
+134|NPC_Father|Pelo menos eram, naquela época. / Ainda tenho pesadelos com isso.
+135|NPC_Father|Enfim, a questão é que / as mercadorias estão trancadas no Canto Vermelho. / É preciso digitar um código para chegar até elas. / 
+136|NPC_Father|Não sei dizer exatamente qual é o código. / A frase para lembrar dele era...
+137|NPC_Son|Para o portão destravar, / Verde e Vermelho vão se assar.
+138|NPC_Father|... vão alternar, filho. / E obrigado por estragar o final dramático.
+139|NPC_Father|Então, se você estiver procurando cristais ou outras mercadorias, / procure um interruptor com código no Canto Vermelho.
+140|Bubble After Dialogue|Para o portão destravar, Verde e Vermelho vão alternar.
+==
+141|NPC_Bolzo|E aí, cara de macaco, saco de lã! E qual é o plano? Agora vocês fazem favor pro velho toco?
+142|Main_Sheep|Ah, claro! Na verdade, estamos indo pro Distrito Verde. Tentar salvar a cidade e tal.
+143|NPC_Bolzo|É, saquei. Sabe, eu andei pensando...
+144|Main_Sheep|Sério? Doeu?
+145|NPC_Bolzo|Grrrrrrr... !
+146|Main_Sheep|Tá, tá, é brincadeira.
+147|NPC_Bolzo|Ah, que seja. Assim que os meus rapazes descansarem, a gente vai pro Distrito Verde também.
+148|Main_Sheep|Pra fazer o quê?
+149|NPC_Bolzo|Pensei em ajudar o pessoal a fugir. / Reunir todo mundo aqui.
+150|NPC_Bolzo|A gente não serve pra muita coisa aqui mesmo, e conhece a cidade como a palma do rabo. A gente pode ser os únicos capazes de fazer isso.
+151|Main_Sheep|Isso... na verdade não é uma má ideia!
+152|NPC_Bolzo|Surpreso?
+153|Main_Sheep|Imensamente!
+154|NPC_Bolzo|Tá bom, então a gente se vê por aí, eu acho. Boa sorte... Koru. Você também, saco de lã!
+==
+155|NPC_Scarlett|Vocês voltaram. / Minha fé nas suas habilidades foi mais do que justificada.
+156|Main_Sheep|Como estão as coisas? / Todo mundo embarcou nos navios?
+157|NPC_Scarlett|Sim, bem a tempo. / Parece que o Roxo está decidido a levar o plano dele adiante.
+158|NPC_Admiral|Então não temos tempo a perder. / Vou reassumir o comando da frota e nos levar a uma distância segura. / Peço encarecidamente que me acompanhe, Mestre Mi.
+159|NPC_Scarlett|Em um momento, Almirante. / Koru, Tap, Espíritos. / Estão preparados para enfrentar a Palidez?
+160|Spirit_Red|Como nunca! QUE VENHA A AÇÃO!!!
+161|Spirit_Green|UHUUUU! VAI, EQUIPE TINKER!
+162|NPC_Scarlett|E você, Azul?
+163|Spirit_Blue|O Koru me arrancou das garras da depressão sombria. / Devo a ele mais do que jamais poderia pagar. / Ele é o herói de todos nós, e...
+164|Spirit_Red|A GENTE JÁ ENTENDEU, AZUL!!
+165|NPC_Scarlett|Mas ele está dizendo a verdade, Vermelho. Quando tudo parecia sombrio, o Koru salvou o nosso povo do pior. E, como suspeito, até de si mesmo.
+166|Spirit_Blue|Eu não poderia ter dito melhor. Aproxime-se do portal, Koru. Use o meu poder para enfrentarmos o Roxo e pôr um fim nisso.
+167|NPC_Admiral|De fato. É hora de irmos também, Mestre Mi.
+168|NPC_Scarlett|De acordo. Desejo-lhe toda a sorte, Koru. Estaremos com você em espírito.
+==
+169|NPC_Scarlett|Brik, Bolzo. Ver vocês dois juntos... / é muito incomum, sim.
+170|NPC_CombatTeacher|É um jeito de dizer.
+171|NPC_Bolzo|Não vai agourar, velho.
+172|NPC_Scarlett|Hummm, de fato. / Os tempos são difíceis. / Vocês devem cultivar esta aliança frágil. / Não quero saber de brigas neste distrito.
+173|NPC_CombatTeacher|Não se preocupe. O que aconteceu no Distrito Vermelho colocou juízo suficiente na cabeça dos Vermelhos e dos Externos para manter a paz.
+174|NPC_Scarlett|E se alguém começar a fazer besteira de novo?
+175|NPC_Bolzo|A gente coloca juízo neles de novo na pancada.
+176|NPC_Scarlett|Sejam pacientes. / Deixem a boca falar. / Guardem os punhos para o inimigo. / Dominem as suas emoções. / Só assim vocês vão ouvir um ao outro.
+177|NPC_CombatTeacher|Sim, Mr. Mi! 
+178|NPC_Bolzo|É! ... seja lá o que isso quer dizer.
+179|NPC_Scarlett|Ah, recém-chegados. / Venham, vamos conversar. / Acho que temos muito o que discutir.
+==
+180|NPC_Farmer|Aqui estamos, o Distrito do Mercado. / Achei que teria mais cidadãos aqui. / Espero que não seja porque todo mundo ficou pálido.
+181|NPC_Farmer|Enfim, / por que você não vai explorar um pouco? / Vou visitar um velho amigo que comanda as coisas por aqui. / Passe lá quando estiver pronto.
+==
+182|NPC_DocBrown|Foi uma bela aventura. / Se tiver assuntos a resolver, / fique à vontade para fazer isso agora.
+183|NPC_DocBrown|Vou ver como está o nosso honorável Mr. Mi. / Quando estiver pronto, por favor, encontre-nos no portal.
+==
+184|Spirit_Red|POR QUE ISSO NÃO FUNCIONA!
+185|NPC_Scarlett|Força não basta. / É preciso saber onde pôr a faca antes de fazer o corte.
+186|Spirit_Red|DO QUE ELE ESTÁ FALANDO?!!!!!
+187|Main_Sheep|Ele está dizendo que, na verdade, a gente não faz ideia de como esse portal funciona.
+188|NPC_Scarlett|Precisamente.
+189|NPC_Farmer|Então precisamos de um especialista! / Onde está o Doc Brown agora?
+190|NPC_Scarlett|No Distrito Verde, / cuidando de questões de segurança. / Koru, Tap, Vermelho. / Vocês devem ir até lá. / Encontrem o Doc Brown. / Precisamos do conhecimento dele.
+191|NPC_Scarlett|Um aviso. / Os Verdes têm medo de forasteiros. / Eles lacraram o distrito deles há pouco tempo / com cristais.
+192|NPC_Scarlett|Sugiro perguntarem aos Vermelhos como passar. / Boa viagem.
+==
+193|NPC_Scarlett|Pelo que entendi, o Koru não sabia que era um Tinker.
+194|Main_Sheep|Tenho quase certeza de que ele nem faz ideia do que isso significa.
+195|NPC_Scarlett|Então precisamos remediar isso!
+196|NPC_Scarlett|Koru, você sabe em que se baseia o alicerce do nosso mundo?
+197|Main_Sheep|Cor, papel e cola, né? / Tudo é feito disso.
+198|NPC_Scarlett|Precisamente. Mas, sendo um Tinker, / você não apenas usa essas coisas, / você as compreende até a sua essência. / É um dom maravilhoso.
+199|Main_Sheep|Os Tinkers são bem importantes, né? Ouvi dizer que todos eles saem em viagem em algum momento.
+200|NPC_Scarlett|Sim, eles viajam pelo mundo / para aprender diferentes artes e ofícios, / para descobrir a cultura artística de Tinkerworld.
+201|NPC_Scarlett|Essa viagem, e essa experiência, geram milhares de ideias em suas mentes.
+202|Main_Sheep|E no fim, eles procuram o centro do mundo e gravam as suas ideias na Árvore Tinker, né?
+203|NPC_Scarlett|A Árvore se lembra. A Árvore constrói. Tinkerworld cresce.
+204|Main_Sheep|Ei, Koru, quando tudo isso acabar, que tal a gente sair por aí e conhecer o mundo, hein? O que me diz?
+205|Main_Sheep|... Demais!
+==
+206|NPC_CombatTeacher|Ei, Koru, como vai? / Aqui, deixa eu te mostrar uma coisa.
+207|NPC_CombatTeacher|Aquela coisa atrás de mim se chama Dojo do Brik. Pense nela como uma máquina de vender golpes de luta novos. Espalhei elas por praticamente toda a Cidade das Cores.
+208|NPC_CombatTeacher|Tenho um presentinho pra você, um pequeno agradecimento por tudo o que você fez.
+209|NPC_CombatTeacher|O Bolzo me contou que você ajudou eles também. Deve ter dado trabalho. Pode acreditar, eu sei. Ele era muito diferente. Acho que, lá no fundo, ele ainda é um bom garoto.
+210|NPC_CombatTeacher|Enfim, comprei um golpe pra você. Ele se chama soco forte. Serve para quebrar escudos e objetos resistentes. Vá em frente, use a máquina para liberar o soco forte.
+211|Bubble After Dialogue|Vá em frente, use a máquina para liberar o soco forte.
+==
+212|NPC_Normal_1|E aí, Koru. / Já viu um desses antes? / Você tem que digitar um código ou as grades não se mexem. / Acho que algum cara Verde sabe o código...
+213|Bubble After Dialogue|Acho que algum cara Verde sabe o código...
+==
+214|NPC_Scarlett|Fico feliz de ver que estão todos bem.
+215|Spirit_Green|E aí, vovô! Quanto tempo!
+216|NPC_Scarlett|Ah, Espírito Verde. A sua falta de modos é bem-vinda. Ela me mostra que você voltou a ser curioso como antes.
+217|Spirit_Green|Valeu! Não faço ideia do que você acabou de dizer!
+218|NPC_DocBrown|Saudações, Mi. / Soube que você está com um problema com o dispositivo / local de transporte com tecnologia Tinker?
+219|Main_Sheep|Acho que ele quer dizer o portal, Mr. Mi.
+220|NPC_Scarlett|Eu o entendo, Tap. Embora às vezes isso exija um esforço considerável.
+221|Spirit_Red|Olha só quem fala.
+222|Spirit_Green|E o portal?! / Posso fazer a coisa da câmera lenta agora?!
+223|NPC_DocBrown|É exatamente isso que você deve fazer! / Koru, vá em frente e use o poder do Verde para focar o portal!
+==
+224|NPC_Farmer|Vocês estão indo para o Distrito Verde? / Mandem um oi pro Doc Brown por mim, pode ser?
+225|NPC_Farmer|Tenho certeza de que ele está bem, apesar da Palidez. / Conheço ele de longa data, e nunca houve problema que aquele cérebro sofisticado / não resolvesse.
+226|NPC_Farmer|Só que tem um crânio bem grosso em volta desse cérebro. Aposto que vocês vão ter que bater mais de uma vez pra entrar.
+227|NPC_Farmer|Muito bem, rapazes, é melhor irem andando. / Vou descansar estes ossos amassados um pouco. / Boa sorte pra vocês.
+==
+228|Spirit_Green|Ei, pessoal! Hã, tem Palidez do outro lado daquele portal!
+229|NPC_DocBrown|Não é de surpreender. Pelo estado atual da Torre, eu diria que os salões internos / estão inundados de matéria pálida.
+230|Main_Sheep|Mas isso quer dizer que não temos / nenhuma chance de chegar até o Roxo!
+231|NPC_Scarlett|Sejam pacientes. / Um verdadeiro Tinker usa todas as ferramentas disponíveis antes de abandonar uma ideia.
+232|Spirit_Green|Isso parece meio chato...
+233|Main_Sheep|Então... / você está dizendo que temos que pensar nas nossas opções.
+234|NPC_Scarlett|Foi o que eu disse.
+235|Main_Sheep|Tá. Onde a gente encontra alguma coisa que permita atravessar a Palidez?
+236|NPC_DocBrown|Parece que vamos fazer / uma viagem ao Distrito Azul.
+237|Spirit_Red|O quê? Não!
+238|Spirit_Red|NÃO, NÃO, NÃO!
+239|Spirit_Red|Desculpe... / mas a gente tem mesmo que ir pra lá? Por favor, não diga que precisamos...
+240|NPC_DocBrown|Do poder do Espírito Azul, sim. Talvez seja a única coisa capaz de proteger vocês dos efeitos corrosivos da Palidez.
+241|Main_Sheep|Tá bom, vamos para o Distrito Azul.
+242|Spirit_Green|Vamos ver o irmão Azul de novo! DEMAIS!
+243|Spirit_Red|Cara, espero mesmo que ele tenha mudado. / Aquele cara é inacreditável.
+244|NPC_Scarlett|O Brik e o Bolzo também estão no Distrito Azul. / A missão deles é garantir navios, caso precisemos evacuar a cidade.
+245|NPC_DocBrown|O meu Aeropapel vai ser o jeito mais rápido de entrar no Distrito Azul. Vou preparar o motor.
+246|NPC_Scarlett|Koru, uma palavrinha antes de você ir.
+247|NPC_Scarlett|Você sabe o que significa ser um Tinker? / Você está ligado às / coisas que dão forma a este mundo.
+248|NPC_Scarlett|Isso te dá poder. / Para construir. / Para moldar. / Para inventar.
+249|NPC_Scarlett|Mas acho que você já viu que o maior poder de todos...
+250|NPC_Scarlett|... é inspirar os outros. / Lembre-se sempre disso.
+==
+251|NPC_Big_1|Olááá, meu amiguinho macaco. Meu nome é Rob Boss, bem-vindo ao meu Ateliê Happy Colors!
+252|NPC_Big_1|Você chegou em ótima hora! Tenho um assunto muito preocupante que precisa de atenção.
+253|NPC_Big_1|E você é a pessoa certa para me ajudar.
+254|NPC_Big_1|Veja bem, não sou apenas o melhor pintor da Cidade das Cores, ou, ouso dizer, de toda Tinkerworld. Sou também um estimado colecionador de pincéis.
+255|NPC_Big_1|Os meus mais recentes objetos de desejo são os Pincéis Flutuantes dourados. Você deve ter visto! Eles estão espalhados pela cidade. As pessoas acham que são simples bugigangas, mas, ah, eu sei o verdadeiro valor deles.
+256|NPC_Big_1|O jeito como eles se mexem cria cem pequenos acidentes felizes. Pintar assim é pura alegria. Preciso ter todos eles!
+257|NPC_Big_1|As fofocas locais dizem que você é a única pessoa capaz de andar pela cidade agora. Por isso, proponho uma parceria.
+258|NPC_Big_1|Você me entrega todos os Pincéis Flutuantes que encontrar. Em troca, eu ofereço os melhores quadros da minha coleção!
+259|NPC_Big_1|Nada mau o negócio, hein? Ho ho ho ho ho.
+==
+260|NPC_Normal_1|Isso foi demais!
+261|NPC_Normal_3|Muito obrigado!
+262|NPC_Normal_2|Preciso esticar as pernas! / Quem vem comigo?
+263|NPC_Normal_1|Eu não acreditava muito, sabe. / Que existia um Tinker na Cidade das Cores.
+264|NPC_Normal_1|Enfim, valeu pela ajuda. / Tome, pegue uns cristais. / Tenho certeza de que você pode comprar alguma coisa útil aqui.
+265|Bubble After Dialogue|Valeu de novo.
+==
+266|NPC_Normal_1|Você é o garoto que veio com os barcos? / É verdade que você é um Tinker? / E que o Espírito Vermelho está com você?
+267|NPC_Normal_1|Ainda temos algumas pessoas drenadas aqui. / Elas ficariam gratas se você pudesse, sabe... /  Fazer alguma coisa pra ajudar.
+268|Bubble After Dialogue|Por favor, recolora todos eles.
+==
+269|Main_Sheep|Mr. Mi, você acha mesmo que o Koru é o único Tinker da Cidade das Cores?
+270|NPC_Scarlett|O problema pode ser ainda maior.
+271|Main_Sheep|Por que você diz isso?
+272|NPC_Scarlett|Um tempo atrás, uma visitante veio do continente.
+273|NPC_Scarlett|Ela estava, ao que parece, procurando / um Tinker. / Tinha o ar de quem / viajou para longe, viu muitas coisas / e procurou em muitos lugares.
+274|Main_Sheep|Pera, você está dizendo que não existem mais Tinkers em lugar nenhum? Que o Koru é o último?
+275|NPC_Scarlett|É um pensamento terrível, / e espero que se prove falso. / Sem novos Tinkers, / o nosso mundo vai parar de crescer.
+276|Main_Sheep|A visitante... a gente devia perguntar a ela sobre isso. / Ela ainda está na cidade?
+277|NPC_Scarlett|Não, não está. Mas sugiro que vocês / procurem por ela quando isto acabar.
+278|NPC_Scarlett|O nome dela era Scarlet. / Lembrem-se dele.

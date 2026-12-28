@@ -1,0 +1,413 @@
+[ hardcore] 
+EN: Instant Death
+PT: Morte Instantânea
+
+[ ctrl_des_08] 
+EN: Red Punch
+PT: Soco Vermelho
+
+[ ctrl_des_09] 
+EN: Green Punch
+PT: Soco Verde
+
+[ ctrl_des_12] 
+EN: Blue Punch
+PT: Soco Azul
+
+[ cs_des_00] 
+EN: Hard Punch
+PT: Soco Forte
+
+[ cs_des_04] 
+EN: Normal Punch Upgrade 1
+PT: Melhoria do Soco Normal 1
+
+[ cs_des_05] 
+EN: Normal Punch Upgrade 2
+PT: Melhoria do Soco Normal 2
+
+[ cs_des_06] 
+EN: Hard Punch Upgrade
+PT: Melhoria do Soco Forte
+
+[ as_des_06] 
+EN: Shooting Enemy
+PT: Inimigo Atirador
+
+[ as_des_28] 
+EN: Tank Enemy (Removed)
+PT: Inimigo Tanque (Removido)
+
+[ as_des_35] 
+EN: God Mode
+PT: Modo Deus
+
+[ subs_intro_16] 
+EN: even starting to hate other colors.
+PT: e começou até a odiar as outras cores.
+
+[ subs_intro_22] 
+EN: that will destroy the city.
+PT: que vai destruir a cidade.
+
+[a_slums_farm_00 5] 
+EN: The final punch in a combo attack inflicts extra damage.
+PT: O último soco de um combo causa dano extra.
+
+[a_slums_farm_00 42] Normal
+EN: Punch bag training completed!
+PT: Treino no saco de pancada concluído!
+
+[a_slums_farm_00 58] Normal
+EN: Punch bag exercise completed!
+PT: Exercício no saco de pancada concluído!
+
+[a_slums_farm_00 72] NPC_Farmer
+EN: Working with the mushroom folk, you have to get used to crazy things like that.
+PT: Quem trabalha com o povo dos cogumelos tem que se acostumar com maluquices assim.
+
+[a_slums_farm_00 93] NPC_CombatTeacher
+EN: You're ready to face more opponents. Keep dodging: <dodge/>! Use the dodge punch: <dodge/> then <red/>!
+PT: Você está pronto para enfrentar mais oponentes. Continue esquivando: <dodge/>! Use o soco de esquiva: <dodge/> e depois <red/>!
+
+[a_slums_farm_00 99] NPC_Farmer
+EN: So this is what we're going to do.<br/>I'm going to cut down those good-for-nothing weeds while you practice with Biggs and activate all those mushroom beds.
+PT: Então vamos fazer o seguinte.<br/>Eu vou cortar essas ervas daninhas imprestáveis enquanto você treina com o Biggs e ativa todos esses canteiros de cogumelos.
+
+[a_slums_farm_00 104] NPC_Normal_1
+EN: OK, uh, now it's time for dodge punch practice.
+PT: Tá, é... agora é hora de treinar o soco de esquiva.
+
+[a_slums_farm_00 113] NPC_Normal_1
+EN: Koru? Is that you?!<br/>Guess what, I've set up a new record!<br/>14 hits in a row!<br/>Impressed? Good!<br/>I dare you to beat that.
+PT: Koru? É você?!<br/>Adivinha só, bati um recorde novo!<br/>14 golpes seguidos!<br/>Impressionado? Ótimo!<br/>Duvido você superar isso.
+
+[a_slums_hideout_00 5] 
+EN: I hope you beat Bolzo in the race.
+PT: Espero que você ganhe do Bolzo na corrida.
+
+[a_slums_hideout_00 20] 
+EN: What's up, freak? Collecting trash again?
+PT: E aí, aberração? Catando lixo de novo?
+
+[a_slums_hideout_00 22] 
+EN: Press <red/> to punch.
+PT: Aperte <red/> para socar.
+
+[a_slums_hideout_00 89] NPC_Bolzo
+EN: And there's the flying rat! Your big mouth will be very bad for your health today! It's time you learned some respect.
+PT: E aí está o rato voador! Essa sua boca grande vai fazer muito mal pra sua saúde hoje! Tá na hora de você aprender a ter respeito.
+
+[a_slums_hideout_00 98] Main_Sheep
+EN: I say your fearless leader is a coward and a cheat!
+PT: Eu disse que o seu líder destemido é um covarde e um trapaceiro!
+
+[a_slums_race_00 10] Main_Sheep
+EN: You slimeball!<br/>You sabotaged the race!<br/>Just because you were afraid<br/>we'd kick your scaly butt!
+PT: Seu nojento!<br/>Você sabotou a corrida!<br/>Só porque tava com medo<br/>de a gente chutar essa sua bunda escamosa!
+
+[a_slums_race_00 15] NPC_Bolzo
+EN: That's it!<br/>Take that stupid prize for all I care!
+PT: Chega!<br/>Fiquem com esse prêmio idiota, tô nem aí!
+
+[b_bleakdream_00 4] Spirit_Red
+EN: OK, I'LL PUNCH SOME ANSWERS OUT OF YOU LATER!<br/>FOLLOW MY SIGNS, AND I'LL GUIDE YOU TO SAFETY!
+PT: TÁ BOM, DEPOIS EU ARRANCO AS RESPOSTAS DE VOCÊ NO SOCO!<br/>SIGA OS MEUS SINAIS QUE EU TE LEVO PRA UM LUGAR SEGURO!
+
+[b_gooddream_00 24] NPC_Bolzo
+EN: Tap, I'm very sorry I hurt you. Only I could be so incredibly stupid! Please, let's be friends.
+PT: Tap, me desculpe por ter te machucado. Só eu mesmo pra ser tão incrivelmente burro! Por favor, vamos ser amigos.
+
+[b_gooddream_00 28] NPC_Normal_1
+EN: You're both stupid! Red is the best color of all! Green and Blue stink!
+PT: Vocês dois são burros! O vermelho é a melhor cor de todas! Verde e azul fedem!
+
+[b_palace_00 50] Spirit_Bleak
+EN: I'm going to destroy you all.
+PT: Vou destruir todos vocês.
+
+[b_palace_00 57] Spirit_Purple
+EN: It's that brightly lit room up on the balcony. We'll have to cut across the hall to get there.
+PT: É aquela sala bem iluminada lá em cima, na sacada. Vamos ter que cortar caminho pelo salão pra chegar lá.
+
+[c_reddistrict_00_dome 7] 
+EN: Did someone punch me in the face?
+PT: Alguém me deu um soco na cara?
+
+[c_reddistrict_00_dome 9] 
+EN: Go and punch those shooters!
+PT: Vá socar esses atiradores!
+
+[c_reddistrict_00_dome 49] Spirit_Red
+EN: NAH SCREW IT!<br/> LET'S PUNCH SOME COLOR INTO THEIR FACES!!
+PT: AH, QUE SE DANE!<br/> VAMOS SOCAR UM POUCO DE COR NA CARA DELES!!
+
+[c_reddistrict_00 4] 
+EN: Thanks man, my neck was killing me.
+PT: Valeu, cara, meu pescoço tava me matando.
+
+[c_reddistrict_00 16] 
+EN: I HATE GREEN WEEDS!!!
+PT: EU ODEIO ESSES MATOS VERDES!!!
+
+[c_reddistrict_00 26] 
+EN: Now be careful! The color red makes him explode!
+PT: Agora, cuidado! A cor vermelha faz ele explodir!
+
+[c_reddistrict_00 30] 
+EN: We'll show that ugly slime not to mess with the Reds!
+PT: A gente vai mostrar pra essa gosma feia que não se mexe com os Vermelhos!
+
+[c_reddistrict_00 48] 
+EN: Place Bomber here, and then make him explode.
+PT: Coloque o Bomber aqui e depois faça ele explodir.
+
+[c_reddistrict_00 65] NPC_Normal_1
+EN: I'll give you the same advice I gave the others.<br/>This is the Red District.<br/>We process colored dust into high quality color.<br/>We love our work and hate to be disturbed.<br/>Especially by people who don't share our color.
+PT: Vou dar o mesmo conselho que dei aos outros.<br/>Este é o Distrito Vermelho.<br/>Nós transformamos pó colorido em cor de alta qualidade.<br/>Amamos o nosso trabalho e odiamos ser incomodados.<br/>Principalmente por gente que não tem a nossa cor.
+
+[c_reddistrict_00 104] NPC_Normal_1
+EN: Man, you really pack a punch, you know that?
+PT: Cara, você bate forte mesmo, sabia?
+
+[d_marketdistrict_00 12] 
+EN: Hold <red/> to perform a hard punch.
+PT: Segure <red/> para dar um soco forte.
+
+[d_marketdistrict_00 20] 
+EN: Hold <red/> to perform a hard punch. It can break shields and hard objects.
+PT: Segure <red/> para dar um soco forte. Ele quebra escudos e objetos duros.
+
+[d_marketdistrict_00 25] 
+EN: Don't just sit on your butt! There's work to do!
+PT: Não fique aí sentado de bunda pro ar! Tem trabalho pra fazer!
+
+[d_marketdistrict_00 82] 
+EN: I bet the Reds know how to smash those big crystals.
+PT: Aposto que os Vermelhos sabem esmagar esses cristais grandes.
+
+[d_marketdistrict_00 95] Quest
+EN: Use Brik's Dojo to unlock the hard punch.
+PT: Use o Dojo do Brik para liberar o soco forte.
+
+[d_marketdistrict_00 116] Spirit_Red
+EN: Errm... sorry. To cut a long story short, my sibling Purple used Koru's Tinker abilities to get inside the Tower and invoke the Bleakness.
+PT: Hã... desculpe. Resumindo a história, o meu irmão Roxo usou as habilidades de Tinker do Koru para entrar na Torre e invocar a Palidez.
+
+[d_marketdistrict_00 120] Spirit_Red
+EN: AND PUNCH SOME SENSE INTO HIM!!!
+PT: E COLOCAR JUÍZO NELE NA BASE DO SOCO!!!
+
+[d_marketdistrict_00 174] NPC_Scarlett
+EN: And, if anyone starts acting stupid again?
+PT: E se alguém começar a fazer besteira de novo?
+
+[d_marketdistrict_00 176] NPC_Scarlett
+EN: Be patient.<br/>Let your mouth do the talking.<br/>Save your fists for the enemy.<br/>Master your emotions.<br/>Only then will you listen to each other.
+PT: Sejam pacientes.<br/>Deixem a boca falar.<br/>Guardem os punhos para o inimigo.<br/>Dominem as suas emoções.<br/>Só assim vocês vão ouvir um ao outro.
+
+[d_marketdistrict_00 185] NPC_Scarlett
+EN: Strength is not enough.<br/>One must know where to place the knife before making the cut.
+PT: Força não basta.<br/>É preciso saber onde pôr a faca antes de fazer o corte.
+
+[d_marketdistrict_00 210] NPC_CombatTeacher
+EN: Anyhow, I have bought a move for you. It's called the hard punch. Useful for breaking shields and tough objects. Go on, use the machine to unlock the hard punch.
+PT: Enfim, comprei um golpe pra você. Ele se chama soco forte. Serve para quebrar escudos e objetos resistentes. Vá em frente, use a máquina para liberar o soco forte.
+
+[d_marketdistrict_00 211] Bubble After Dialogue
+EN: Go on, use the machine to unlock the hard punch.
+PT: Vá em frente, use a máquina para liberar o soco forte.
+
+[e_greendistrict1_00_entrance 14] Main_Sheep
+EN: They grew a shield...<br/>You should try that hard punch Brik gave you.
+PT: Eles criaram um escudo...<br/>Você devia testar aquele soco forte que o Brik te deu.
+
+[e_greendistrict1_00_main 24] 
+EN: I don't like the other colors. They creep me out.
+PT: Não gosto das outras cores. Elas me dão arrepios.
+
+[e_greendistrict1_00_main 40] NPC_DocBrown
+EN: Great gears, that's perfect! I need a hand fixing this damn invention of mine.
+PT: Por todas as engrenagens, que perfeito! Preciso de uma mão pra consertar esta maldita invenção minha.
+
+[e_greendistrict1_00_security_system 7] NPC_DocBrown
+EN: Intruder, thank you!<br/>Sorry! I tried to kill you several times.<br/>It's simply what I'm used to doing.<br/>Anyway, I must ask you to leave the<br/>security system immediately!
+PT: Intruso, obrigado!<br/>Desculpe! Tentei te matar várias vezes.<br/>É simplesmente o que estou acostumado a fazer.<br/>Enfim, devo pedir que você saia do<br/>sistema de segurança imediatamente!
+
+[e_greendistrict1_02 6] 
+EN: GROAR, WHAT HAPPENED, I HATE THIS BLEAK STUFF, WHERE AM I?!!
+PT: GRRAAR, O QUE ACONTECEU, EU ODEIO ESSA COISA PÁLIDA, ONDE EU ESTOU?!!
+
+[e_greendistrict1_02 25] Spirit_Red
+EN: Wow, I HATE this place!<br/>Let's get out of here!
+PT: Uau, eu ODEIO este lugar!<br/>Vamos sair daqui!
+
+[f_greendistrict2_fatherandson_00 1] 
+EN: Why don't you shut up?!
+PT: Por que você não cala a boca?!
+
+[f_greendistrict2_fatherandson_00 7] 
+EN: Punch Bomber with <green/> to pick him up. Release him with <green/>.
+PT: Soque o Bomber com <green/> para pegar ele. Solte ele com <green/>.
+
+[f_greendistrict2_fatherandson_00 17] 
+EN: OK, OK, giant monkey approaching. Just play dead...
+PT: Tá, tá, macaco gigante se aproximando. Finge de morto...
+
+[f_greendistrict2_fatherandson_00 18] 
+EN: The water! We're going to drown! I know it!
+PT: A água! A gente vai se afogar! Eu sei!
+
+[f_greendistrict2_fatherandson_00 27] 
+EN: Are you crazy?! Bridges are dangerous!
+PT: Tá maluco?! Pontes são perigosas!
+
+[f_greendistrict2_fatherandson_00 52] Main_Sheep
+EN: You want our bomb friend here to go with you?
+PT: Quer que o nosso amigo bomba aqui vá com você?
+
+[f_greendistrict2_islands_00 47] Spirit_Green
+EN: Psst! Help me!<br/>These two are totally crazy!
+PT: Psiu! Me ajuda!<br/>Esses dois são completamente doidos!
+
+[f_greendistrict2_windmill_00 16] Spirit_Green
+EN: It looks like the mother of death traps!
+PT: Parece a mãe de todas as armadilhas mortais!
+
+[f_greendistrict2_windmill_00_tutorials 0001] 
+EN: Press <red/> to punch your way through.
+PT: Aperte <red/> para abrir caminho no soco.
+
+[f_greendistrict2_windmill_00_tutorials 0019] Quest
+EN: Use <whistle/> to make Bomber follow you. Hit Bomber with <red/> to make him explode.
+PT: Use <whistle/> para o Bomber te seguir. Acerte o Bomber com <red/> para ele explodir.
+
+[f_greendistrict2_windmill_00_tutorials 0026] Main_Sheep
+EN: Wow, good job Koru!<br/>Press <dodge/> while holding <move/> in any direction to dodge enemy attacks!
+PT: Uau, bom trabalho, Koru!<br/>Aperte <dodge/> segurando <move/> em qualquer direção para esquivar dos ataques inimigos!
+
+[f_greendistrict2_windmill_00_tutorials 0032] Spirit_Green
+EN: It looks like the mother of death traps!
+PT: Parece a mãe de todas as armadilhas mortais!
+
+[g_bluedistrict1_00_admiral 70] NPC_Big_1
+EN: What? Oh boy... I forgot my cannon in the armory!<br/>AND I forgot the code to get in...<br/>Boy, I'm in trouble.<br/>I can't report to the Admiral<br/>without my weapon!<br/>I know the code is written down here somewhere,<br/>but I only remember it was RED at the end...<br/>if I could just remember<br/>where the rest is written...
+PT: O quê? Ai, ai... esqueci o meu canhão no arsenal!<br/>E esqueci o código pra entrar...<br/>Rapaz, estou encrencado.<br/>Não posso me apresentar ao Almirante<br/>sem a minha arma!<br/>Sei que o código está escrito em algum lugar por aqui,<br/>mas só lembro que tinha VERMELHO no fim...<br/>se eu conseguisse lembrar<br/>onde o resto está escrito...
+
+[g_bluedistrict1_00_sluice_boss 12] 
+EN: I knew it! Quick, destroy this thing!
+PT: Eu sabia! Rápido, destrua essa coisa!
+
+[g_bluedistrict1_00_sluice_boss 25] Quest
+EN: Destroy the tentacles!
+PT: Destrua os tentáculos!
+
+[g_bluedistrict1_00_sluice_boss 42] NPC_Admiral
+EN: To enter the harbor,<br/>we need to get through this sluice.<br/>But lo and behold: it's broken!<br/>The pipes are leaking!<br/>The mechanism is useless.<br/>Thus my glorious quest comes to an end,<br/>and I lie defeated. Defeated by a sluice...<br/>I am useless...<br/>A dishonor to the Bluebeard legacy...
+PT: Para entrar no porto,<br/>precisamos passar por esta comporta.<br/>Mas, vejam só: ela está quebrada!<br/>Os canos estão vazando!<br/>O mecanismo é inútil.<br/>Assim chega ao fim a minha gloriosa missão,<br/>e eu jazo derrotado. Derrotado por uma comporta...<br/>Eu sou inútil...<br/>Uma desonra para o legado dos Barba Azul...
+
+[g_bluedistrict1_00_sluice_boss 59] NPC_Admiral
+EN: Incredible! We have defeated the monster!<br/>The wretched white phantom of the sea lies dead.<br/>I am a real Admiral now! I FEEL like an Admiral too.<br/>Thank you so much, Koru! Without you, I would still be crying at the bar.
+PT: Incrível! Derrotamos o monstro!<br/>O miserável fantasma branco do mar jaz morto.<br/>Agora sou um Almirante de verdade! E também ME SINTO um Almirante.<br/>Muito obrigado, Koru! Sem você, eu ainda estaria chorando no bar.
+
+[g_bluedistrict1_01_new 25] Spirit_Blue
+EN: It made me so sad, and my sadness spilled over to them and paralyzed them. You can use <blue/> to stun those who are still mobile.<br/>A stunned enemy is especially vulnerable from behind. Now save my beloved flowerbeds.
+PT: Isso me deixou tão triste, e a minha tristeza transbordou para elas e as paralisou. Você pode usar <blue/> para atordoar as que ainda se mexem.<br/>Um inimigo atordoado fica especialmente vulnerável pelas costas. Agora salve os meus amados canteiros.
+
+[g_bluedistrict1_01_new 40] Spirit_Blue
+EN: No?<br/>Me neither.<br/> Only that ugly white plant, where once my beautiful Eva, the bluest flower on this planet stood...
+PT: Não?<br/>Nem eu.<br/> Só aquela planta branca e feia, onde um dia esteve a minha bela Eva, a flor mais azul deste planeta...
+
+[h_bluedistrict2_00 62] NPC_Admiral
+EN: Mhm... I say it's time you investigated the latest crime scene!<br/>The culprit ruined a delicately painted wall<br/>by spraying it with ugly words!<br/>Take this special investigator dust, and sprinkle<br/>it over the crime scene by pressing <use/>. It may help you find important clues!
+PT: Hum... digo que está na hora de vocês investigarem a última cena do crime!<br/>O culpado arruinou uma parede delicadamente pintada<br/>pichando palavras feias nela!<br/>Peguem este pó especial de investigador e espalhem<br/>na cena do crime apertando <use/>. Pode ajudar a encontrar pistas importantes!
+
+[h_bluedistrict2_00 64] NPC_Big_1
+EN: Ha! Smell of roses you say?<br/>Well, no way do I smell of roses, boys.
+PT: Rá! Cheiro de rosas, vocês dizem?<br/>Bom, de jeito nenhum eu cheiro a rosas, rapazes.
+
+[h_bluedistrict2_00 70] NPC_Big_1
+EN: Mhhh... now you mention it...<br/>there actually WAS something!<br/>I couldn't see much, but the smell...<br/>the person had this strong scent of roses...<br/>they smelled a little like my wife's perfume.
+PT: Hummm... agora que vocês falaram...<br/>na verdade, TINHA uma coisa!<br/>Não deu pra ver muito, mas o cheiro...<br/>a pessoa tinha um cheiro forte de rosas...<br/>cheirava um pouco como o perfume da minha mulher.
+
+[h_bluedistrict2_00 80] NPC_Normal_1
+EN: Oh, sure I smell of roses!
+PT: Ah, claro que eu cheiro a rosas!
+
+[h_bluedistrict2_00 92] Main_Sheep
+EN: Well, Sir... we found the gatekeeper.<br/>He told us he smelled a scent of roses...<br/>and... well... you do kind of smell of roses.
+PT: Bem, senhor... a gente achou o porteiro.<br/>Ele disse que sentiu um cheiro de rosas...<br/>e... bem... o senhor meio que cheira a rosas.
+
+[h_bluedistrict2_00 111] NPC_Normal_1
+EN: What, again?!<br/>I'm getting sick and tired<br/>of your senseless investigations!<br/>I think it's best that you both leave Blue Creek.
+PT: O quê, de novo?!<br/>Já estou cheio e cansado<br/>das suas investigações sem sentido!<br/>Acho melhor vocês dois saírem do Riacho Azul.
+
+[h_bluedistrict2_00 113] NPC_Normal_1
+EN: What?! Are you insane?! How dare you?!
+PT: O quê?! Vocês estão loucos?! Como se atrevem?!
+
+[h_bluedistrict2_00 114] Main_Sheep
+EN: We have proof, Sir!<br/>The smell of roses the gatekeeper described? Check.<br/>And you broke your glasses while you were destroying the welcome sign.<br/>Too bad you lost the other half at the crime scene!
+PT: A gente tem provas, senhor!<br/>O cheiro de rosas que o porteiro descreveu? Confere.<br/>E o senhor quebrou os óculos enquanto destruía a placa de boas-vindas.<br/>Pena que perdeu a outra metade na cena do crime!
+
+[h_bluedistrict2_00 115] NPC_Normal_1
+EN: What... ? But... OK, OK, you've got me!<br/>But I had no choice!<br/>The caves have been DEVASTATED! They are RUINED!<br/>This Bleakness has turned our beautiful spa<br/>into a total disaster!<br/>I couldn't risk people seeing this!<br/>It would destroy the reputation of this town!<br/>MY reputation! For ever!
+PT: O quê... ? Mas... Tá, tá, vocês me pegaram!<br/>Mas eu não tive escolha!<br/>As cavernas foram DEVASTADAS! Estão ARRUINADAS!<br/>Essa Palidez transformou o nosso belo spa<br/>num desastre total!<br/>Eu não podia arriscar que as pessoas vissem isso!<br/>Ia destruir a reputação desta cidade!<br/>A MINHA reputação! Para sempre!
+
+[h_bluedistrict2_01_main 11] Quest
+EN: Destroy the Colorcage.
+PT: Destrua a Jaula de Cor.
+
+[h_bluedistrict2_01_turtle 12] NPC_Scarlett
+EN: Sheets of music? Oh man!<br/>One of the guys in the orchestra lost it here,<br/>and I swallowed it.<br/>I just couldn't take their horrible music any longer.<br/>I'll let you have it, but promise me you'll beat some skill into those people. Here!
+PT: Partitura? Ah, cara!<br/>Um dos caras da orquestra perdeu ela aqui,<br/>e eu engoli.<br/>Eu simplesmente não aguentava mais a música horrível deles.<br/>Pode ficar com ela, mas promete que vai enfiar algum talento na cabeça daquele pessoal. Toma!
+
+[h_bluedistrict2_01_turtle 14] NPC_Scarlett
+EN: Sheets of music? Oh man.<br/>One of the guys in the orchestra lost it here,<br/>and I swallowed it.<br/>I just couldn't take their horrible music any longer.<br/>I'll let you have it, but promise me you'll beat some skill into those people. Here!
+PT: Partitura? Ah, cara.<br/>Um dos caras da orquestra perdeu ela aqui,<br/>e eu engoli.<br/>Eu simplesmente não aguentava mais a música horrível deles.<br/>Pode ficar com ela, mas promete que vai enfiar algum talento na cabeça daquele pessoal. Toma!
+
+[i_finalboss_00 0] 
+EN: Where is this BIG WHITE COWARD!
+PT: Cadê esse GRANDE COVARDE BRANCO!
+
+[i_finalboss_00 33] Spirit_Purple
+EN: It's also the power of unity!<br/>And it's all we need to destroy you.
+PT: É também o poder da união!<br/>E é tudo de que precisamos para te destruir.
+
+[i_finalboss_00 34] Spirit_Bleak
+EN: Yes! Destroy!<br/>Destroy you!<br/>Destroy Colortown!<br/>Destroy! Destroy!
+PT: Sim! Destruir!<br/>Destruir vocês!<br/>Destruir a Cidade das Cores!<br/>Destruir! Destruir!
+
+[i_finaldream_00 1] 
+EN: No wonder. That place is a death trap.
+PT: Não é de admirar. Aquele lugar é uma armadilha mortal.
+
+[i_finaldream_00 13] 
+EN: Green and Blue are stupid!
+PT: Verde e Azul são burros!
+
+[i_finaldream_00 35] 
+EN: I hate the others!
+PT: Eu odeio os outros!
+
+[i_finaldream_00 80] Main_Sheep
+EN: So you want to destroy the city<br/>because people don't get along together?
+PT: Então você quer destruir a cidade<br/>porque as pessoas não se dão bem?
+
+[i_finaldream_00 82] Spirit_Purple
+EN: No color. No life worth living.<br/>The only way is to destroy the city.<br/>After the last memory of Colortown is gone,
+PT: Sem cor. Sem uma vida que valha a pena.<br/>O único jeito é destruir a cidade.<br/>Depois que a última lembrança da Cidade das Cores sumir,
+
+[i_finaldream_00 86] Main_Sheep
+EN: I said: you don't get it!<br/>There's no need to destroy anything.<br/>You have already fixed the city.
+PT: Eu disse: você não entendeu!<br/>Não precisa destruir nada.<br/>Você já consertou a cidade.
+
+[i_finaldream_00 121] Spirit_Bleak
+EN: I will destroy Colortown!
+PT: Vou destruir a Cidade das Cores!
+
+[i_finaldream_00 131] Main_Sheep
+EN: Oh no, we're not giving up that easily!<br/>I have a feeling this place<br/>is more than just a prison.<br/>Let's explore it.
+PT: Ah, não, a gente não vai desistir tão fácil!<br/>Tenho a impressão de que este lugar<br/>é mais do que só uma prisão.<br/>Vamos explorar.
+
+TOTAL 103

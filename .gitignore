@@ -1,6 +1,16 @@
 backup/
 saida/
-analise/
+analise/*
+!analise/LEIA.md
+!analise/censura.txt
+!analise/roteiro_pt.txt
+!analise/ui_pt.txt
+!analise/releitura/
+!analise/video/
+!analise/telas/
+!analise/candidatos.txt
+!analise/texturas.tsv
+!analise/tex_cand.tsv
 venv/
 teste/
 instalador/arquivos/

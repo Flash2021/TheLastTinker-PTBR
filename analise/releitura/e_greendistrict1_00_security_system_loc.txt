@@ -1,0 +1,16 @@
+==
+0||Aperte <dodge/> e <move/> para pular de um trilho para outro.
+1||Aqui é Caracol. Octógono, está na escuta?
+==
+2|Quest|Livre-se da Palidez.
+3|Quest|Abra o portão do sistema de segurança
+4|Quest|Entre na Cúpula
+5|Quest|Vá até o sistema de segurança
+6|Quest|Encontre o Dr. Brown
+==
+7|NPC_DocBrown|Intruso, obrigado! / Desculpe! Tentei te matar várias vezes. / É simplesmente o que estou acostumado a fazer. / Enfim, devo pedir que você saia do / sistema de segurança imediatamente!
+==
+8|NPC_DocBrown|Senhor, você é incrível! / Você fez o impensável! / Os cidadãos Verdes e eu agradecemos!
+9|NPC_DocBrown|Agora o sistema de segurança não bloqueia mais o caminho para a cúpula.
+10|NPC_DocBrown|Use esta plataforma de salto para chegar aos trilhos de carga. / Eles vão te levar até a Cúpula. / Agora vou começar a evacuação / do Distrito Verde e te encontro mais à frente!
+11|Bubble After Dialogue|Use esta plataforma de salto para chegar aos trilhos de carga.

@@ -1,0 +1,41 @@
+==
+0||Vamos, estamos quase no topo!
+1||Ah, não... a Palidez está vindo atrás da gente.
+2||Vamos, estamos quase no topo!
+3||A-aaaai, ai. É-é-é uma queda e tanto.
+4||Mais alto! Mais alto!
+5||Olha o céu! Não tem fim!
+6||UHUUUUUUUU!
+7||Isto é demais!
+==
+8|Quest|Bata na mão do sol!
+9|Quest|Fale com o Doc Brown.
+10|Quest|Só mais um pouquinho pra cima!
+11|Quest|Embarque no Aeropapel.
+==
+12|Spirit_Green|Uau... eu... / Isto...
+13|Spirit_Green|Isto é INCRÍVEL!
+14|Main_Sheep|É, é mesmo! Ainda quer voltar?
+15|Spirit_Green|E-eu não sei. O que você acha? / Talvez só mais um pouquinho pra cima!
+==
+16|Spirit_Green|Nunca imaginei que isso seria tão divertido!
+17|Main_Sheep|E eu nunca achei que a gente ia te trazer até aqui sem você ter um ataque do coração.
+18|Spirit_Red|Parece que ele recuperou o juízo.
+19|Spirit_Green|A gente ainda pode subir mais!
+20|Spirit_Green|Vamos, pessoal, vamos bater na mão do sol!
+21|Spirit_Red|... ou talvez isso seja pior.
+==
+22|Spirit_Green|A gente está mesmo aqui... 
+23|Spirit_Green|Isto é loucura!
+24|Main_Sheep|Afinal, qual é o problema? / Você voa, não voa?
+25|Spirit_Green|Voo! E daí?
+26|Main_Sheep|Então POR QUE você tem medo de altura?!
+27|Spirit_Green|E se eu esquecer como se voa? / Aí, hein?
+28|Main_Sheep|Puxa vida...
+==
+29|Spirit_Green|Os meus poderes podem salvar a gente! Aperte <greenbuff/> AGORA!
+==
+30|NPC_DocBrown|E então, como foi o passeiozinho?
+31|Spirit_Green|Foi incrível! / Podemos fazer de novo? / Tipo, agora mesmo?
+32|NPC_DocBrown|Bem, parece que temos de volta o nosso velho Espírito Verde aventureiro. / Esplêndido! Devemos voltar ao Distrito do Mercado imediatamente.
+33|Bubble After Dialogue|Suba a bordo quando estiver pronto para partir para o Distrito do Mercado.

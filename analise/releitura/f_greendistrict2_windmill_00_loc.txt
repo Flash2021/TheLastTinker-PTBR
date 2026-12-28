@@ -1,0 +1,23 @@
+==
+0||Não estou gostando nada disso.
+1||Ah, não! Os trilhos de carga não!
+2||E-e-eles estão p-p-p-por toda parte!
+3||Ah, qual é, de novo não! Por favor?!
+4||E-espinhos... que ótimo! Vamos voltar!
+5||Ah, não, esses monstros estão aqui também...
+6||UAAAAAA!
+7||O portão está fechado! Que pena. É melhor a gente ir embora.
+==
+8|Quest|Entre no Grande Moinho!
+==
+9|NPC_DocBrown|Aqui estamos, o Grande Moinho! / Esta era a maior fábrica dos Verdes / para moer pó de cor. / Agora eles têm medo demais deste lugar.
+10|NPC_DocBrown|Eu penso assim: / se o Verde era tão aventureiro quanto o Vermelho diz, / então escalar o Grande Moinho / pode ser o bastante para acender / de novo aquela faísca de empolgação.
+11|NPC_DocBrown|Vai ser terrivelmente perigoso, claro. / Mas o plano é meio esse. / Agora não vou mais segurar vocês.
+12|Bubble After Dialogue|Boa sorte, amigos. Merda pra vocês!
+==
+13|Spirit_Green|Vocês não podem estar falando sério. Querem subir LÁ?!
+14|Main_Sheep|Vamos, é para o seu próprio bem!
+15|Spirit_Green|Eu duvido MUITO! / Olha só pra isso!
+16|Spirit_Green|Parece a mãe de todas as armadilhas mortais!
+17|Main_Sheep|Vai ser uma escalada interessante, isso é certo.
+18|Spirit_Green|Isso não pode estar acontecendo! / Eu devo estar sonhando! TENHO que estar!

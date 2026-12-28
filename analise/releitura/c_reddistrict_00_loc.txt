@@ -1,0 +1,119 @@
+==
+0||Não posso sair agora! Tenho que consertar estes canos!
+1||Fiquem longe do nosso bairro!
+2||Eu... não esperava por essa.
+3||Aaai... espero que ninguém tenha roubado minhas coisas enquanto eu não conseguia me mexer.
+4||Valeu, cara, meu pescoço tava me matando.
+5||Some daqui, cara de macaco! Esse tesouro é NOSSO!
+6||É impressão minha ou esses símbolos estão guiando a gente?
+7||Valeu, cara!
+8||Abra caminho com o Bomber!
+9||A Gangue Vermelha está na cúpula agora. Cuidado.
+10||Se você fosse um de nós, custaria a metade. Mas você não é.
+11||Não vou deixar você usar o interruptor!
+12||Lá está o Bomber! Consegue trazer ele aqui pra baixo?
+13||Ei, cara de macaco! Isso é entre mim e o Brik!
+14||Tá de brincadeira? Caro demais!
+15||Você não entende?! A gente tem que sair daqui!
+16||EU ODEIO ESSES MATOS VERDES!!!
+17||Fique fora disso, garoto!
+18||Sai pra lá. Eu tô parado aqui!
+19||Use <throwmode/> e <red/> para jogar cor no Bomber.
+20||V-você não se esqueceu de mim! Demais!
+21||Legal, seus punhos borrifam cor vermelha!
+22||Derrote esses Palidinhos pra gente poder passar.
+23||Vocês, Externos frouxos, nunca dariam conta do nosso trabalho.
+24||É agora, pessoal! Deem tudo de si!
+25||É agora, pessoal! Deem tudo de si!
+26||Agora, cuidado! A cor vermelha faz ele explodir!
+27||Ah, finalmente respirando de novo!
+28||Mãe! Não fala comigo como se eu fosse criança!
+29||Papagaios coloridos como você não podem entrar na nossa cúpula!
+30||A gente vai mostrar pra essa gosma feia que não se mexe com os Vermelhos!
+31||Valeu! Cadê todo mundo?
+32||Ei, olha, é o Koru!
+33||Valeu, cara! Achei que eu já era.
+34||Os símbolos... eles estão levando a gente pra Cúpula Vermelha!
+35||A gente usa cor para deter a coisa branca.
+36||Todos os outros já deram no pé. Covardes!
+37||Tenho certeza de que um de vocês, Externos, é o culpado disso.
+38||O-o caminho pro Distrito do Mercado... está bloqueado!
+39||E-e agora, o que a gente faz?
+40||Esta é a minha casa! Tenho cor suficiente pra expulsar essa gosma!
+41||Pegou tudo? Não esquece a sua escova de escamas!
+42||Valeu, cara! Não me lembro de nada...
+43||Segure <throwmode/> e aperte <red/> para jogar cor. Use <move_camera/> para mirar.
+44||Cara, isso tá feio...
+45||Por aqui para o Distrito do Mercado!
+46||Vamos, Koru, se mexe!
+47||Vamos, pessoal, mais rápido!
+48||Coloque o Bomber aqui e depois faça ele explodir.
+==
+49|Quest|Lute contra os Palidinhos na ponte.
+50|Quest|Use o Bomber para abrir caminho.
+51|Quest|Siga os símbolos vermelhos.
+52|Quest|Escolte o grupo do Muddy até as docas.
+53|Quest|Encontre o Bomber.
+54|Normal|Marcador atualizado!
+55|Quest|Liberte a cor.
+56|Quest|Siga para o Distrito do Mercado.
+57|Quest|Siga para o Distrito do Mercado.
+==
+58|Main_Sheep|Por que vocês estão demorando tan...
+59|Main_Sheep|... ei, cadê eles?!
+60|Main_Sheep|N-não me diga que deixaram a gente pra trás!
+61|NPC_Bolzo|Ei, Koru! Saco de lã! Aqui embaixo!
+62|NPC_Bolzo|Vocês dois estão se divertindo aí em cima? / Vamos, pulem!
+==
+63|NPC_Normal_1|Vocês também são do Distrito Externo?
+64|Main_Sheep|Somos, e a gente precisa muito que você abra aquele portão.
+65|NPC_Normal_1|Vou dar o mesmo conselho que dei aos outros. / Este é o Distrito Vermelho. / Nós transformamos pó colorido em cor de alta qualidade. / Amamos o nosso trabalho e odiamos ser incomodados. / Principalmente por gente que não tem a nossa cor.
+66|NPC_Normal_1|Dá pra imaginar como a gente está com os nervos à flor da pele agora. / Fiquem longe de todo mundo que for vermelho vivo. Entendido?
+67|Main_Sheep|Ah, isso vai ser divertido. Tá, entendido!
+68|NPC_Normal_1|Ótimo. Abram o portão e passem. / Eu fecho depois de vocês.
+==
+69|Spirit_Red|SÃO TANTOS!
+70|Spirit_Red|Ah... aposto que ainda não acabou! Mas ver como você luta contra eles... / A sua coragem me inspira!
+71|Spirit_Red|Eu...
+72|Spirit_Red|FAZ SÉCULOS QUE EU NÃO ME SINTO ASSIM!!!
+73|Spirit_Red|Você liberou o meu verdadeiro poder! / Ele vai te deixar muito mais forte, e é exatamente disso que precisamos agora!
+74|Spirit_Red|Está vendo aquele medidor embaixo da sua barra de vida? Você enche ele socando inimigos / ou pegando gotas de poder.
+75|Spirit_Red|Quando estiver cheio, você pode usar o meu poder. Ele fica ativo até o medidor esvaziar.
+76|Spirit_Red|AGORA! Aperte <redbuff/> para ativar o meu PODER DA FÚRIA!
+==
+77|NPC_Farmer|Koru! Rapaz, como estou feliz de ver que você conseguiu!
+78|Main_Sheep|Também é bom te ver, vovô. / O que vocês todos estão fazendo aqui? / Achei que todo mundo estava indo pro Distrito do Mercado.
+79|NPC_Farmer|Bom, tem um problema! Como todas as ruas estão bloqueadas, vamos ter que usar os canais. Não sobrou nenhum barco, então viemos aqui buscar material para montar barcos novos. 
+80|NPC_Farmer|A gente já ia voltar quando uns prédios desabaram, e agora estão bloqueando o caminho de volta.
+81|Spirit_Red|NÃO DIGA MAIS NADA!!
+82|Spirit_Red|Desculpe, quer dizer... não diga mais nada! Eu tenho a solução pros nossos problemas!
+83|NPC_Farmer|Ho ho, o Espírito Vermelho! / Como você conseguiu tirar ele / daquela cúpula aconchegante, Koru?
+84|Spirit_Red|Ele é um Tinker, velho! / E como ele é o único da Cidade das Cores, / provavelmente é a última chance que esta cidade tem.
+85|NPC_Farmer|Um Tinker! / Eu sabia que esse garoto tinha alguma coisa.
+86|Main_Sheep|Hã, foco em sair daqui...
+87|Spirit_Red|Certo, certo! / Então, o meu poder faz mais do que socar Palidinhos. Se a gente achar uma daquelas criaturinhas-cogumelo, dá pra passar por esse entulho.
+88|NPC_Farmer|Tipo o Bomber? / Ele estava por aqui em algum lugar. / Tente aquele caminho à sua direita.
+89|Bubble After Dialogue|O Bomber deve estar subindo aquele caminho à sua direita.
+==
+90|NPC_Farmer|O que está acontecendo aqui?
+91|NPC_Bolzo|Nada de importante! Só passa o material pra gente começar a trabalhar.
+92|NPC_CombatTeacher|Não dê ouvidos a ele. A única coisa que ele e os amigos sabem fazer é quebrar coisas! Aposto que nem sabem como é uma ferramenta!
+93|NPC_Farmer|Parem com isso, vocês dois! A última coisa de que precisamos agora é de vocês dois brigando.
+94|NPC_CombatTeacher|Quem está brigando? Só estou dizendo que não vou confiar a nossa última chance de fuga a esses pirralhos.
+95|NPC_Bolzo|E você, velhote? Eu monto 10 barcos antes de você levantar o martelo.
+96|NPC_Bolzo|Conversa fiada não basta quando é preciso ser rápido...
+97|NPC_Bolzo|... pera, que barulho é esse?!
+98|Main_Player| 
+99|NPC_CombatTeacher|O que a gente está fazendo?! Temos que construir esses barcos, e rápido.
+100|NPC_Bolzo|Bem como eu pensei. Quais as chances, né? Tá bom, todo mundo pros martelos!
+101|NPC_Farmer|Finalmente! Achei que eles nunca iam parar. Koru, pode deixar a construção dos barcos com a gente.
+102|NPC_Farmer|Não estou gostando nada de ver / esses Palidinhos na ponte. / É melhor você ir lá em cima / e garantir que eles não cheguem até nós.
+==
+103|NPC_Normal_1|O que o cérebro de macaco está fazendo aqui? / Rapazes, não podemos deixar ele entrar na Cúpula Vermelha. / O Bolzo já tem problema demais. / Protejam o interruptor!
+==
+104|NPC_Normal_1|Cara, você bate forte mesmo, sabia?
+105|Main_Sheep|Vocês tão falando sério?! Não têm nada melhor pra fazer agora do que arrumar briga com a gente?
+106|NPC_Normal_1|Não é isso, cara. Uns de nós foram drenados por aquela coisa branca. / O chefe está procurando um jeito de curar eles.
+107|Main_Sheep|E a gente ajuda ele, se for preciso. Mas o pessoal lá na praça precisa de ajuda agora.
+108|Main_Sheep|Então parem de moleza e levem essas bundas escamosas pra lá!
+109|NPC_Normal_1|Tá, tá bom! Mas se acontecer alguma coisa com o chefe, a gente te mói em pedacinhos, entendeu?! Vamos, Gangue Vermelha!

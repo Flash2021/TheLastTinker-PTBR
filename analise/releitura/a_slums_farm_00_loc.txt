@@ -1,0 +1,140 @@
+==
+0||Eles são tão legais, mas o que impede que eles tombem?
+1||O sol está de bom humor hoje.
+2||Às vezes, tudo o que você precisa fazer é relaxar.
+3||Suma daqui, camponês reles... ha ha, brincadeira.
+4||V-Você conseguiu! Você é demais!
+5||O último soco de um combo causa dano extra.
+6||Aperte <use/> para ativar interruptores.
+7||Vá se juntar aos outros pra eu poder começar a oficina.
+8||Ai, ai... isso pode demorar um pouco, Koru.
+9||Lá está ele! Agora aperte <whistle/> para assobiar e chamar ele.
+10||Coloque o Biggs embaixo da flor grande e acione o interruptor.
+11||Você ganha vida dos caixotes e barris.
+12||Vá ativar o próximo grupo de canteiros que eu cuido desses espinhos.
+13||Já esquivou bastante, Koru. Bom trabalho.
+14||Lembre: <run/> e <move/> para pular no trilho de carga!
+15||Segure <run/> e <move/> para pular no trilho de carga!
+16||Agora vamos visitar a oficina de luta do Brik!
+17||Não esqueça o Biggs. A gente vai precisar dele.
+18||Vá para o centro do ringue quando estiver pronto.
+19||É você, garoto? Estou aqui atrás!
+20||Aperte <whistle/> uma vez para marcar um ponto.
+21||Esquive na direção do alvo e aperte <red/>.
+22||Use <whistle/> para fazer o Biggs pisar em todos os canteiros de cogumelos.
+23||Você também pode segurar <whistle/> para o Biggs te seguir.
+24||Você conhece as regras, Koru: nada de luta sem se preparar antes.
+25||Tem muita gente usando o trilho de carga hoje.
+26||<run/> ou <dodge/> fazem você atravessar.
+27||Só faltam uns canteiros e mais um maldito arbusto.
+28||Use <move/> e <dodge/> juntos para esquivar em qualquer direção.
+29||Não dá pra ficar deprimido em outro lugar, não?!
+30||Aperte <red/> várias vezes para fazer combos.
+31||Acerte cada um pelo menos uma vez, mas nunca o mesmo duas vezes seguidas!
+32||O QUÊ?! 15 GOLPES! TÁ DE BRINCADEIRA COMIGO?!
+==
+33|Quest|Exercite-se e pratique (0/3)
+34|Normal|Rodada 2
+35|Quest|Aprenda com o Muddy.
+36|Quest|Golpes de esquiva acertados (<counter=3>)
+37|Quest|Mostre a eles do que você é capaz!
+38|Quest|Exercícios concluídos (<counter=3>)
+39|Quest|Vá à oficina de luta (aperte <tutorial/> para ver o marcador).
+40|Normal|Treino de combo concluído.
+41|Quest|Aperte o interruptor de um canteiro de cogumelos ativado.
+42|Normal|Treino no saco de pancada concluído!
+43|Normal|Rodada 1
+44|Quest|Encontre o Muddy
+45|Quest|Esquivas feitas (<counter=3>)
+46|Quest|Vá para o centro do ringue.
+47|Quest|Canteiros de cogumelos ativados (<counter=4>)
+48|Quest|Golpes de combo em grupo (<counter=5>)
+49|Quest|Vá à Fazenda de Cogumelos (aperte <tutorial/> para ver o marcador).
+50|Quest|Ganhe 500 <colorcrystal/> (aperte <tutorial/> para ver o marcador).
+51|Quest|Golpes (<counter=15>)
+52|Normal|Exercício do pneu concluído!
+53|Quest|Encontre o Muddy
+54|Normal|Treino de esquiva concluído!
+55|Quest|Entre na corrida!
+56|Normal|Round Final
+57|Quest|Aperte o interruptor de um canteiro de cogumelos ativado.
+58|Normal|Exercício no saco de pancada concluído!
+59|Quest|Fale com o Brik.
+60|Quest|Visite a oficina de luta.
+61|Quest|Encontre o Muddy
+62|Normal|Exercício com os bonecos de treino concluído!
+63|Quest|Encontre o Muddy
+64|Quest|Fale com o Muddy.
+65|Normal|Rodada 3
+==
+66|NPC_Farmer|Aqui está, garoto: 250 <colorcrystal/>. / Você mereceu cada cristal.
+67|NPC_Farmer|Pode ficar com a minha mochila velha também. Deve te ajudar a carregar todo esse dinheiro, he he!
+68|NPC_Farmer|Graças a você, posso colher esses / cogumelos com calma. / Enfim, imagino que vocês já vão indo, né?
+69|Bubble After Dialogue|A gente se vê na corrida!
+==
+70|NPC_Farmer|Diga oi para o Bomber!
+71|NPC_Farmer|Não se preocupe, ele continua sendo o Biggs, / só que um pouco mais compacto.
+72|NPC_Farmer|Quem trabalha com o povo dos cogumelos tem que se acostumar com maluquices assim.
+==
+73|NPC_Farmer|Ei, garoto! / O que traz vocês dois aqui?
+74|Main_Sheep|A gente quer ganhar uns cristais, velhote! / Ah, e por falar nisso, / as plantas de espinho cresceram de novo.
+75|NPC_Farmer|Malditas plantas! / ... mas isso me deu uma ideia! / Até agora, você só me ajudou a colher cogumelos. Está na hora de eu te ensinar uma coisa nova. / Vamos ver se a gente acha o Biggs por aqui.
+==
+76|NPC_CombatTeacher|Tente contra-atacar os golpes que vêm. / Acerte os oponentes antes que eles ataquem.
+==
+77|NPC_Normal_1|Koru! Veio treinar esquiva? / Tá bom, então me mostre o que você sabe. / Primeiro, quero ver 3 esquivas de treino. / Use <move/> e <dodge/> juntos para esquivar em qualquer direção.
+==
+78|NPC_Farmer|Bom, parece que o Biggs era um pouco pesado demais pra ponte velha. Assobiar não vai adiantar nada aqui, mas não se preocupe.
+79|NPC_Farmer|O Biggs tem uma ligação especial / com todos os canteiros que ativou. / Vá apertar o interruptor / de um dos canteiros que a gente fez antes.
+80|Bubble After Dialogue| Vá apertar o interruptor de um dos canteiros que a gente fez antes.
+==
+81|NPC_Farmer|Muito bem, garoto, agora a coisa complica um pouco.
+82|NPC_Farmer|O problema é que o Biggs é grande demais pra esses arcos baixos. / As porcarias vivem afundando na água.
+83|NPC_Farmer|Enfim, a gente precisa encolher ele um pouco.
+==
+84|NPC_Farmer|Bom trabalho, garoto! Você leva jeito! / Mais um lote e a gente termina.
+==
+85|Main_Sheep|Ei, Biggs! /  Pode mostrar pra gente onde está o Muddy?
+==
+86|NPC_Farmer|Você conseguiu, garoto! E, rapaz, foi rápido!
+87|NPC_Farmer|Acho que você mereceu um bônus hoje.
+88|NPC_Farmer|Me encontre perto do pátio que eu te pago.
+==
+89|NPC_CombatTeacher|Você é uma figura, garoto. Acho que não tenho mais nada pra te ensinar.
+90|NPC_CombatTeacher|Aqui estão 250 <colorcrystal/> por mostrar aos outros o que é lutar de verdade. E leve isto também!
+91|NPC_CombatTeacher|Estas luvas provam que você aprendeu suas habilidades comigo.
+92|NPC_CombatTeacher|Agora você está pronto para usar suas habilidades na rua. Proteja a si mesmo e aos outros. Nunca perca a cabeça. Agora vá e dê uma lição naqueles valentões!
+==
+93|NPC_CombatTeacher|Você está pronto para enfrentar mais oponentes. Continue esquivando: <dodge/>! Use o soco de esquiva: <dodge/> e depois <red/>!
+==
+94|NPC_CombatTeacher|Koru! Eu estava torcendo pra você vir. / Os outros estão esperando lá dentro.
+==
+95|NPC_CombatTeacher|Muito bem, pessoal, prestem atenção! / Todos sabemos que o Koru é o melhor lutador daqui. / Vamos dar um pequeno desafio pra ele hoje! / Vocês vão lutar contra ele em grupos. / Koru, mostre a eles do que você é capaz!
+==
+96|NPC_Farmer|Bom trabalho, garoto.
+97|NPC_Farmer|Agora, está vendo todos esses canteiros de cogumelos por aqui?
+98|NPC_Farmer|Eles começam a brilhar quando o velho Biggs aqui / pisa neles.
+99|NPC_Farmer|Então vamos fazer o seguinte. / Eu vou cortar essas ervas daninhas imprestáveis enquanto você treina com o Biggs e ativa todos esses canteiros de cogumelos.
+==
+100|NPC_Farmer|Nada mal pra primeira tentativa. / Vamos deixar os canteiros assim. Eu colho os cogumelos depois. / Agora, pro próximo grupo.
+==
+101|NPC_CombatTeacher|Fique de olho na sua vida. / Pegue cristais de vida <healthpickup/> se precisar. / Round final, Koru, então dê tudo de si!
+==
+102|NPC_CombatTeacher|Parece que você está pronto pra luta, Koru! Preparei uma coisa especial pra você desta vez. Vá para o centro do ringue quando estiver pronto.
+==
+103|NPC_Normal_1|Como você consegue, Koru? / Eu não chego nem na metade disso!
+104|NPC_Normal_1|Tá, é... agora é hora de treinar o soco de esquiva.
+105|NPC_Normal_1|Você já sabe como é, claro. / Escolha um alvo e me mostre 3 socos de esquiva. / Esquive na direção do alvo e aperte <red/>.
+==
+106|NPC_CombatTeacher|Ei, Koru! / Imagino que você esteja indo pra fazenda. / Vou dar outra oficina de luta hoje.
+107|NPC_CombatTeacher|Se quiser participar, é no mesmo lugar de sempre. / É só pegar o trilho de carga lá em cima, na estação.
+==
+108|NPC_CombatTeacher|Vocês são mais a cada dia! É bom saber que o pessoal está disposto a enfrentar os valentões do Distrito Vermelho.
+109|NPC_CombatTeacher|Muito bem, pessoal, vamos alongar. Façam todos os exercícios. Nada de pular!
+110|NPC_CombatTeacher|Vamos lá, pessoal!
+==
+111|NPC_Normal_1|Ah... o-o-o-oi. / E-eu sou novo aqui. / Você é o K-Koru, né? / Pode me a-ajudar a entender este t-teste?
+112|NPC_Normal_1|A-acho que o Brik disse: / Faça um combo de cinco golpes, acerte cada boneco pelo menos uma vez, mas nunca acerte o mesmo duas vezes seguidas. / Estou tão confuso... / T-talvez você consiga?
+==
+113|NPC_Normal_1|Koru? É você?! / Adivinha só, bati um recorde novo! / 14 golpes seguidos! / Impressionado? Ótimo! / Duvido você superar isso.
+114|NPC_Normal_1|Agora vá pro seu saco. / Aperte <red/> várias vezes para fazer combos.

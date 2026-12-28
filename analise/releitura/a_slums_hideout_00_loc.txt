@@ -1,0 +1,152 @@
+==
+0||Adorei esse bigode de macho que você fez pra mim, Koru!
+1||Pouca gente no Lagarto hoje.
+2||Ei, Koru, a gente finalmente consertou... a-aconteceu alguma coisa?
+3||Um navio? Eu pegaria um avião de papel e iria explorar as Colmeias de Cola!
+4||Ei, Koru! Valeu de novo por consertar meus óculos!
+5||Espero que você ganhe do Bolzo na corrida.
+6||Segure <run/> para correr!
+7||O Tap vai te mostrar o caminho.
+8||É só apertar <tutorial/> se estiver perdido.
+9||Esta cabine é... bem apertadinha.
+10||Até onde dá pra ir de rápido?!
+11||Fiquei sabendo da corrida. Esses Vermelhos vão levar uma surra!
+12||Bom dia, Koru! Pronto pra corrida de hoje?
+13||Segure <run/> e corra contra as raízes.
+14||A Gangue Vermelha está aterrorizando o nosso distrito de novo.
+15||O que houve, querido? Você parece meio pra baixo.
+16||Vejamos: uns aviões de papel, cascas de banana, um sapato velho...
+17||Será que alguém já se deu ao trabalho de montar uns peixes?
+18||Parem de brigar uns com os outros!
+19||Entre no seu bloco de largada para começar a corrida.
+20||E aí, aberração? Catando lixo de novo?
+21||Use <move/> para se mover!
+22||Aperte <red/> para socar.
+23||ZZZzzzZZZ
+24||Produtos! Peguem seus produtos!
+25||Faça um lanchinho antes de a corrida começar!
+26||É, e valeu pelo chapéu de palha também.
+27||Se eu tivesse um navio, zarparia para visitar as Montanhas de Papel.
+28||A inscrição é à direita, Koru.
+29||Muito obrigado, Koru! Agora vou ter que fazer caixotes novos! De novo!
+30||Você precisa de 500 <colorcrystal/> para entrar na corrida.
+31||B-boa ideia, filho! Este lugar tem cores diferentes demais!
+32||E-eu tô com medo, pai! A gente pode voltar pro Distrito Verde?
+33||Use <move_camera/> para olhar em volta!
+34||Maçãpeis... morangos desenhados... hum, beterraba...
+35||Ei! Por que isso?!
+36||Ah... vamos pra casa.
+37||Ei, pessoal! Contemplem o poderoso mago!
+38||Últimos pedidos, pessoal, já vamos fechar!
+39||Quem é o melhor pintor? Mostre o que sabe!
+40||Acho a falta de azul por aqui realmente deprimente.
+41||Aperte <red/> para abrir caminho.
+42||Pão de papelão! Pretzels de papel! Legumes desenhados na hora!
+43||Vou ver se arranjo um pouco de tinta. Estou seco.
+44||Qual é? De boa, cara!
+45||Foi mal pelo que o Bolzo fez. Nem todo Vermelho é igual a ele.
+46||Ei, o que é aquilo lá atrás?
+47||Koru, meu bem! Valeu de novo por consertar minha barraca.
+48||Ei, Koru, já juntou cristais suficientes?
+49||Uhuu! Isto é divertido!
+50||Um amigo meu pintou aquela árvore. Não é demais?
+51||Ei, Koru! Vai participar também? Então é melhor se inscrever.
+52||Eu disse nada de bananas! E não vem fazer essa carinha triste pra mim!
+53||EU DISSE SÓ FRUTAS VERMELHAS! VOCÊ É SURDO?!
+54||Qual é o seu plano pra hoje?
+55||Ei, olha, é o cara de macaco!
+56||Abrace o espírito da união!
+57||Ha ha, você é demais, Koru. Boa sorte na corrida.
+58||Segure <run/> para pular buracos automaticamente.
+59||Quer ir pescar?
+60||Passei o ano inteiro me preparando pra isso. Que desperdício.
+61||Todas as cores são iguais!
+62||Aperte <dodge/> e <move/> para pular para baixo.
+63||Por aqui! Pelas pedras!
+64||Aqui embaixo.
+65||O Bolzo passou por aqui mais cedo. Parecia mais irritado que o normal.
+66||O que a gente pescou até agora?
+67||Olha que cabelo incrível o meu!
+68||Devem estar todos na festa pós-corrida.
+69||Por que eles não deixam a gente em paz?
+70||Veio roubar minhas bananas de novo? Duas palavras: Fique! Longe!
+71||A corrida já acabou. Vocês dois deviam ir pra casa.
+==
+72|Normal|Cristais insuficientes!
+73|Quest|Volte para o esconderijo.
+74|Quest|Enfrente a Gangue Vermelha!
+75|Quest|Entre na corrida!
+76|Quest|Siga o Tap! (aperte <tutorial/> para ver o marcador)
+==
+77|NPC_Normal_1|Escute, amigo! Separar o nosso povo é errado! Dividir a cidade em distritos é errado!
+78|NPC_Normal_1|Somos um só! Precisamos voltar a trabalhar juntos!
+79|NPC_Normal_1|Todas as cores são iguais! / Abrace o espírito da união!
+==
+80|NPC_Normal_1|Koru! Tap! O que posso fazer por vocês?
+81|Main_Sheep|Viemos fazer a inscrição pra corrida.
+82|NPC_Normal_1|Certo, vai custar 500 <colorcrystal/>.
+83|Main_Sheep|O quê?! / Desde quando vocês cobram dos corredores de canal?
+84|NPC_Normal_1|Foi mal, pessoal, mas o distrito está mal das pernas. / As tensões entre os outros distritos / estão afetando a gente também. / Se eles não produzem cor, / a gente não tem com o que pintar. / Então temos que ganhar cristais / do jeito que der.
+85|Main_Sheep|Parece que a gente vai ter que arranjar uns cristais, e rápido. O pessoal da taverna talvez tenha algum trabalho pra nós. Aperte <tutorial/> que eu te mostro o caminho!
+==
+86|NPC_Bolzo|Opa! Nunca vi essa cara antes. / Segurem ele longe de mim, rapazes. Tô caindo fora.
+==
+87|NPC_Bolzo|Olha só quem voltou rastejando / pro seu monte de lixo.
+88|Main_Sheep|Bolzo! Você sabe mesmo como estragar um dia bonito.
+89|NPC_Bolzo|E aí está o rato voador! Essa sua boca grande vai fazer muito mal pra sua saúde hoje! Tá na hora de você aprender a ter respeito.
+90|Main_Sheep|E por que eu deveria te respeitar?
+91|NPC_Bolzo|Porque eu sou melhor.
+92|Main_Sheep|Em quê?
+93|NPC_Bolzo|Em tudo.
+94|Main_Sheep|Bom, em feder esquisito você é melhor mesmo, isso é certe...
+==
+95|NPC_Normal_1|Olha, pessoal! É o cara de macaco! / É dele que o Bolzo falou. / Foi mal, macaco de sarjeta, / mas você não vai entrar na corrida hoje.
+96|Main_Sheep|Ah, é? Parece que o Bolzo tá com medo de perder pra gente!
+97|NPC_Normal_1|O que foi que você disse?
+98|Main_Sheep|Eu disse que o seu líder destemido é um covarde e um trapaceiro!
+99|NPC_Normal_1|E eu digo que você acabou de ganhar umas cores novas! Vou passar elas com os meus punhos!
+==
+100|NPC_Normal_1|Foi mal, Koru, o portão emperrou de novo. / Deve levar umas horas pra consertar.
+101|Main_Sheep|Puxa, o de sempre. Parece que a gente vai pegar o caminho mais longo de novo!
+102|Main_Sheep|Vai ser um bom aquecimento pra corrida.
+==
+103|Main_Sheep|Isto é um pincel flutuante. Me disseram que alguém no Distrito do Mercado adora colecionar essas coisas.
+==
+104|NPC_Bolzo|Olha só quem apareceu, afinal! O cara de macaco e o seu saco de lã voador! Tem certeza de que não tá com medo de me enfrentar?
+105|Main_Sheep|Bolzo, se você tem tanta certeza de si, não manda seus capangas pra cima da gente.
+106|Main_Sheep|Mas chutar a bunda deles foi um bom aquecimento. Agora vai deixar a gente pagar a inscrição pra você comer a nossa poeira?
+107|NPC_Bolzo|Cuidado, ovelhinha, ou um dia eu faço umas luvas de você.
+==
+108|NPC_Normal_1|Alto lá, macaco demoníaco! Eu sou um grande mago! Prepare-se para a minha magia das cores! / VOCÊ NÃO PASSARÁ!
+109|NPC_Normal_1|Ha ha ha ha ha!
+110|NPC_Normal_1|Ha ha... desculpa, Koru! Não consegui resistir. Essa roupa de mago que você fez pra mim é incrível!
+111|NPC_Normal_1|Muito obrigado! / Você é incrível montando coisas!
+112|NPC_Normal_1|Aqui estão 30 <colorcrystal/> pelo trabalho. Vou mostrar isto pros meus amigos. Boa sorte na corrida!
+==
+113|NPC_Normal_1|Ele é forte demais! Recuar! Recuar!
+==
+114|NPC_Normal_1|Ei, Koru
+115|NPC_Normal_1|Sua vida <healthpickup/> aparece no canto superior esquerdo da tela. Se você cair na água, vai perder vida e reaparecer na beirada.
+116|NPC_Normal_1|Se você perder toda a vida, vai voltar para a última Semente Tinker.
+117|Bubble After Dialogue|Tem cristais de vida <healthpickup/> guardados nos caixotes por aqui.
+==
+118|Main_Sheep|Koru! De novo?! / Por que você sempre assusta assim o seu velho amigo Tap, hein? / Vamos lá, é hora da corrida! Primeiro, vamos fazer a inscrição lá na cabine. / Nem precisa se aquecer. / Eu te treino no caminho.
+==
+119|NPC_Normal_1|Aí está você. O Bolzo tava me dizendo que você provavelmente nem ia aparecer. Espero que ele não tenha te dado problema.
+120|Main_Sheep|Nada além do normal. A gente se acostuma.
+121|NPC_Normal_1|É mesmo? Enfim, você pagou a inscrição. / A corrida já vai começar! / Vá até o seu bloco de largada / e assuma a sua posição. / Boa sorte!
+==
+122|NPC_Normal_1|E aí, Koru! O portão quebrou, né? Imaginei quando ouvi você arrebentando os nossos caixotes. De novo. / Mas você pode me pagar / depois de ganhar a corrida hoje. Fechado?
+123|NPC_Normal_1|Agora, pra plataforma de salto!
+124|Bubble After Dialogue|Suba na plataforma e aperte <use/>. Boa viagem!
+==
+125|NPC_Normal_1|Nossa! Essa foi rápida. Só por curiosidade: você farmou? Ou carregou esta fase de um save mais adiantado?
+126|Main_Sheep|Todo mundo tem seus segredos, não é?
+127|NPC_Normal_1|Hunf! Bom, se quiser, já pode entrar na corrida. Mas vai perder uns tutoriais importantes. Fica o aviso de amigo!
+==
+128|NPC_Normal_1|Koru! Tap! Como vão as coisas?
+129|Main_Sheep|Ei, pessoal! Sabem quem pode ter algum trabalho pra gente? Precisamos de 500 <colorcrystal/> pra entrar na corrida!
+130|NPC_Normal_1|Isso é novidade!
+131|NPC_Normal_2|Não me surpreende, nos tempos de hoje. Enfim, eu ando ajudando o Muddy lá na Fazenda de Cogumelos. Hoje é minha folga, / então talvez você possa ajudar ele no meu lugar.
+132|NPC_Normal_1|O Brik vai fazer uma nova oficina de luta hoje. Ele pediu por você pessoalmente, Koru! / Talvez você possa fazer alguma coisa por ele.
+133|Main_Sheep|Valeu, pessoal! Vamos, Koru! / Lembre: aperte <tutorial/> que eu te mostro o caminho.

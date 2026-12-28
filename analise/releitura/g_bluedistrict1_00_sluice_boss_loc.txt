@@ -1,0 +1,70 @@
+==
+0||Eu estava num dos barcos que você salvou. Foi horrível!
+1||Finalmente o Almirante é um herói de verdade!
+2||Que fera! Finalmente um desafio de verdade!
+3||Conseguimos!
+4||Finalmente temos um Almirante de verdade de novo! Viva!
+5||Logo vou poder navegar até lá e atacar os tentáculos!
+6||Tempos cruéis num mundo cruel... pra que a gente ainda se dá ao trabalho?
+7||Que criatura horrível!
+8||Que batalha emocionante!
+9||Obrigado por salvar os nossos navios!
+10||Que luta magnífica!
+11||Viva o Koru! Viva o Almirante Barba Azul!
+12||Eu sabia! Rápido, destrua essa coisa!
+13||O Almirante está esperando você mais adiante na estrada.
+14||Excelente trabalho!
+15||Conseguimos!
+16||Então a fera foi derrotada! Viva!
+17||Pode acreditar, eu entendo de feras. Isso ainda não acabou!
+18||Se ao menos eu lembrasse qual caixa tem munição.
+19||Isto merece uma comemoração! Viva!
+20||Bom trabalho! Agora ligue a máquina!
+21||Sem energia. Temos que consertar os canos primeiro.
+22||Ótimo trabalho! Foi para isso que treinamos!
+==
+23|Normal|você tem problema no centro
+24|Quest|Carregue o canhão!
+25|Quest|Destrua os tentáculos!
+26|Normal|Chefe derrotado!
+27|Quest|Ative o gerador!
+28|Quest|Derrote os tentáculos.
+29|Normal|Cano consertado!
+30|Quest|Fale com o Almirante!
+31|Quest|Conserte a comporta.
+32|Normal|Canhão carregado!
+33|Quest|Fale com o Almirante!
+34|Quest|Conserte a comporta.
+35|Normal|Todos os canos consertados!
+36|Quest|Conserte a comporta.
+37|Quest|Derrote a monstruosidade!
+38|Quest|Carregue o canhão usando os Bombers!
+39|Quest|Conserte os canos. (<counter=4>)
+==
+40|NPC_Admiral|... Está tudo acabado! / A minha vida miserável está ficando ainda mais miserável. / Como pude ser tão ingênuo de pensar... ah, eu não nasci / para ser Almirante como o meu pai!
+41|Main_Sheep|O quê? Calma. Qual é o problema agora?
+42|NPC_Admiral|Para entrar no porto, / precisamos passar por esta comporta. / Mas, vejam só: ela está quebrada! / Os canos estão vazando! / O mecanismo é inútil. / Assim chega ao fim a minha gloriosa missão, / e eu jazo derrotado. Derrotado por uma comporta... / Eu sou inútil... / Uma desonra para o legado dos Barba Azul...
+43|Bubble After Dialogue|Tem buracos nos canos que alimentam a comporta...
+==
+44|NPC_Admiral|A fera está destruindo a minha frota! / Rápido, aos canhões! Chamem os Bombers! / Cada um ao seu posto. À BATALHA!!
+==
+45|NPC_Admiral|A fera foi abatida! / Finalmente provei / ser digno do legado do meu pai!
+46|NPC_Admiral|Eu sou um herói! Agora vou reivindicar...
+47|Main_Sheep|Hããã, Almirante? ATRÁS DE VOCÊ!!!
+48|NPC_Admiral|O quê? Ai, meu Deus! Estamos perdidos! ... mas não, agora não há volta! Ou resistimos ou caímos! / Grandes vagalhões carregam uma poderosa brancura.
+49|NPC_Admiral|Os meus soldados vão tripular os barcos e se posicionar perto da monstruosidade.
+50|NPC_Admiral|Três a três vocês ficarão! Comandem a poderosa fumaça para dar o sinal, e eles vão lançar as nossas poderosas minas no demônio branco!
+51|NPC_Admiral|Isso pode atordoar a criatura tempo suficiente para expor um ponto fraco. Agora vá, soldado!
+==
+52|Main_Sheep|O que é aquilo?
+53|NPC_Big_1|É luz azul.
+54|Main_Sheep|E o que ela faz?
+55|NPC_Big_1|Ela
+56|NPC_Big_1|Fica
+57|NPC_Big_1|AZUL!
+==
+58|NPC_Admiral|Não pode ser! Você consertou a comporta?! Ah, muito obrigado, meu amiguinho! Agora o caminho para a batalha está livre! AVANTE, SOLDADOS!
+==
+59|NPC_Admiral|Incrível! Derrotamos o monstro! / O miserável fantasma branco do mar jaz morto. / Agora sou um Almirante de verdade! E também ME SINTO um Almirante. / Muito obrigado, Koru! Sem você, eu ainda estaria chorando no bar.
+60|Main_Sheep|É, foi uma boa luta! Agora a gente precisa muito da sua permissão para entrar na Cúpula Azul, Almirante!
+61|NPC_Admiral|Claro! A partir de hoje, vocês são membros honorários da tripulação do Almirante! Rapazes, escoltem o Koru e o Tap até a cúpula! Peço desculpas, mas há assuntos urgentes que exigem a minha atenção imediata. / Boa sorte na cúpula.

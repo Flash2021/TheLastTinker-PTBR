@@ -1,0 +1,33 @@
+==
+0||NUNCA, NUNCA, NUNCA MAIS FAÇA ISSO DE NOVO! POR FAVOR!
+1||Aonde você vai? NÃO ME DEIXE AQUI!!!
+2||Use <green/> nele!
+3||Use <green/> para espantar os inimigos!
+4||ME TIRA DAQUI!!!
+5||Use <green/> para descer das costas do Biggs!
+6||GRRAAR, O QUE ACONTECEU, EU ODEIO ESSA COISA PÁLIDA, ONDE EU ESTOU?!!
+7||Ha ha... boa. Nem pense nisso!
+==
+8|Quest|Chegue até o Biggs.
+9|Quest|Fuja do mundo dos sonhos!
+10|Quest|Encontre o Espírito Vermelho!
+11|Quest|Fuja do mundo dos sonhos!
+12|Quest|Resgate os seus amigos!
+13|Quest|Fuja do mundo dos sonhos!
+==
+14|Spirit_Green|SOCORRO! ONDE A GENTE ESTÁ? / Uuh, isto é horrível!
+15|Spirit_Green|Rápido, vou te dar o meu poder / pra gente sair deste lugar! / Vamos embora agora, tá? / Tenho certeza de que os outros estão bem! Não precisamos procurar por eles.
+==
+16|Main_Sheep|Koru! / Você me achou! / Rapaz, que alívio!
+17|Spirit_Green|PARA DE FALAR LOGO! A GENTE TEM QUE SAIR DAQUI! OLHA ESTE LUGAR! OLHA SÓ!!!
+18|Main_Sheep|Primeiro a gente tem que achar o Espírito Vermelho! Depois a gente sai daqui!
+19|Main_Sheep|O que será que o Biggs está fazendo lá atrás... talvez ele possa ajudar a gente!
+==
+20|Spirit_Green|Uahh! Não me diga que você quer lutar contra aquela coisa! Você nem tem o poder do Vermelho! Usar <green/> só vai fazer eles fugirem!
+==
+21|Spirit_Green|AHHHHHHHHHHHHHHHHH!
+22|Spirit_Green|Opa.
+23|Main_Player|[ADICIONAR ANIMAÇÃO PÁLIDA COM DIÁLOGO DE GATILHO NO FIM AQUI]
+24|Spirit_Green|[ESPÍRITO GRITA, COMEÇA A CÂMERA LENTA]
+==
+25|Spirit_Red|Uau, eu ODEIO este lugar! / Vamos sair daqui!

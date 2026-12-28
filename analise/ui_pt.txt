@@ -1,0 +1,297 @@
+en|Português
+de|Deutsch
+fr|Français
+it|Italiano
+es|Español
+ja|Japonês
+sc|Chinês  
+play|Jogar
+options|Opções
+exit|Sair
+back|Voltar
+apply|Aplicar
+yes|Sim
+no|Não
+ok|OK
+paused|Jogo pausado
+continue|Continuar
+reset|Reiniciar Jogador
+exit_menu|Sair para o Menu
+game_saved|Jogo salvo
+slot|Espaço
+load|Carregar
+new|Novo
+combat_shop|Dojo
+art_shop|Happy Colors
+purchase|Comprar
+bought|Comprado
+locked|Bloqueado
+free|Grátis
+hold|Segurar
+view|Ver
+video|Vídeo
+audio|Áudio
+controls|Controles
+controller_hint|Suporte Total a Controle
+video_settings|Configurações de Vídeo
+resolution|Resolução da Tela:
+vsync|Sincronização Vertical:
+brightness|Brilho:
+texture_quality|Qualidade das Texturas:
+shadow_quality|Qualidade das Sombras:
+view_distance|Distância de Visão:
+effect_quality|Qualidade dos Pós-Efeitos:
+fullscreen|Tela Cheia
+blind|Modo Daltônico
+filtering|Filtragem Anisotrópica
+occlusion|Oclusão de Ambiente
+antialiasing|Antisserrilhado
+water|Reflexos na Água
+fps|FPS
+audio_settings|Configurações de Áudio
+sound_device|Dispositivo de Som:
+music_volume|Volume da Música:
+effect_volume|Volume dos Efeitos:
+dialogue_volume|Volume dos Diálogos:
+stereo|Estéreo
+surround_5|Surround 5.1
+surround_7|Surround 7.1
+control_settings|Configurações de Controle
+sensitivity|Sensibilidade da Câmera:
+invert_x|Inverter Eixo X
+invert_y|Inverter Eixo Y
+vibration|Ativar Vibração
+show_controls|Mostrar Controles
+hide_controls|Ocultar Controles
+very_high|Muito Alta
+high|Alta
+medium|Média
+low|Baixa
+very_low|Muito Baixa
+off|Desligado
+difficulty|Nível de Dificuldade:
+easy|Modo Infantil
+normal|Normal
+hard|Difícil
+hardcore|Morte Instantânea
+ctrl_des_00|Mover
+ctrl_des_01|Olhar em volta
+ctrl_des_02|Correr / Pular obstáculos automaticamente
+ctrl_des_03|Usar / Pular diálogo
+ctrl_des_04|Chamar o Tap (mostra o objetivo atual)
+ctrl_des_05|Assobiar (atrai criaturas amigas)
+ctrl_des_06|Esquivar / Pular no trilho
+ctrl_des_07|mais Esquerda / Direita para trocar de trilho
+ctrl_des_08|Soco Vermelho
+ctrl_des_09|Soco Verde
+ctrl_des_10|Montar / Desmontar do Biggs
+ctrl_des_11|Pegar / Soltar o Bomber
+ctrl_des_12|Soco Azul
+ctrl_des_13|Modo de Mira
+ctrl_des_14|Poder Vermelho
+ctrl_des_15|Poder Verde
+ctrl_des_16|Poder Azul
+ctrl_des_17|Centralizar Câmera
+ctrl_des_18|Pausar Jogo
+exit_msg|Tem certeza de que quer sair do jogo?
+exit_menu_msg|Tem certeza de que quer sair do jogo atual?
+delete_msg|Tem certeza de que quer apagar o espaço {0}?
+discard_msg|Quer descartar as suas alterações?
+resolution_msg|Quer manter esta resolução?
+cs_msg|Primeiro você precisa liberar o Dojo do Brik no Distrito do Mercado!
+as_msg|Primeiro você precisa liberar o Happy Colors do Rob no Distrito do Mercado!
+load_msg|O seu progresso atual será perdido! Carregar a fase mesmo assim?
+difficulty_msg|Escolha o nível de dificuldade:
+difficulty_hint|Você sempre pode mudar a dificuldade depois, na seleção de fases.
+language_msg|Escolha o idioma:
+tip_msg|Alguns Pincéis Flutuantes só podem ser alcançados em certos estados de uma fase!
+cs_des_00|Soco Forte
+cs_des_01|Ataque Saltado Vermelho
+cs_des_02|Ataque Saltado Verde
+cs_des_03|Ataque Saltado Azul
+cs_des_04|Melhoria do Soco Normal 1
+cs_des_05|Melhoria do Soco Normal 2
+cs_des_06|Melhoria do Soco Forte
+cs_des_07|Melhoria do Golpe Final do Combo
+cs_des_08|Melhoria do Ataque Saltado
+cs_des_09|Melhoria da Duração do Verde
+cs_des_10|Melhoria da Duração do Azul
+cs_des_11|Melhoria da Duração do Poder Vermelho
+cs_des_12|Melhoria da Duração do Poder Verde
+cs_des_13|Melhoria da Duração do Poder Azul
+cs_des_14|Vida +1
+cs_des_15|Vida +1
+cs_des_long_00|Quebra escudos e formações de cristal.
+cs_des_long_01|Causa dano a todos os inimigos por perto.
+cs_des_long_02|Espanta todos os inimigos por perto.
+cs_des_long_03|Atordoa todos os inimigos por perto.
+cs_des_long_04|Socos normais causam mais dano.
+cs_des_long_05|Socos normais causam dano máximo.
+cs_des_long_06|Socos fortes causam mais dano.
+cs_des_long_07|Golpes finais de combo causam mais dano e têm uma área de efeito maior.
+cs_des_long_08|Ataques saltados têm uma área de efeito maior.
+cs_des_long_09|Os inimigos ficam assustados por mais tempo.
+cs_des_long_10|Os inimigos ficam atordoados por mais tempo.
+cs_des_long_11|O Poder Vermelho dura mais.
+cs_des_long_12|O Poder Verde dura mais.
+cs_des_long_13|O Poder Azul dura mais.
+cs_des_long_14|O Koru ganha um ponto de vida extra.
+cs_des_long_15|O Koru ganha um ponto de vida extra.
+as_des_00|Roupas do Biggs e do Bomber (Removidas)
+as_des_01|Espíritos das Cores
+as_des_02|Fazenda do Muddy
+as_des_03|Arte de Clima: Distrito Vermelho
+as_des_04|Casas dos Distritos
+as_des_05|Esconderijo do Koru
+as_des_06|Inimigo Atirador
+as_des_07|Distrito Vermelho - Ponte do Porto
+as_des_08|Cidadãos Grandes e Pequenos
+as_des_09|Modo Cabeção
+as_des_10|Biggs e Bomber (conceito inicial)
+as_des_11|Trilho de Carga
+as_des_12|Baleia
+as_des_13|Monstro de Tentáculos
+as_des_14|Modo Preto e Branco
+as_des_15|Arquitetura do Distrito Azul
+as_des_16|Espíritos das Cores e Espírito Pálido
+as_des_17|Sistema de Segurança
+as_des_18|Koru
+as_des_19|Modo Cabecinha
+as_des_20|Pescadores
+as_des_21|Distrito Verde - Ponte (Removida)
+as_des_22|Cria do Monstro de Tentáculos
+as_des_23|Barcos
+as_des_24|Modo Cores Trocadas
+as_des_25|Jaula de Cor
+as_des_26|Piso Barulhento
+as_des_27|Bolzo
+as_des_28|Inimigo Tanque (Removido)
+as_des_29|Modo Mundo Espelhado
+as_des_30|Chefe do Sistema de Segurança
+as_des_31|Parede de Escalada
+as_des_32|Orquestra
+as_des_33|Chefe Rob
+as_des_34|Scarlet (Removida)
+as_des_35|Modo Deus
+as_des_36|Arena de Combate
+concept|Arte Conceitual:
+special|Poder:
+activate|Ativar:
+ch_00|Distrito Externo
+ch_01|Distrito Externo
+ch_02|Distrito Externo
+ch_03|Distrito Externo
+ch_04|Mundo dos Sonhos
+ch_05|A Torre
+ch_06|Mundo dos Sonhos
+ch_07|Distrito Externo
+ch_08|Distrito Vermelho
+ch_09|Distrito Vermelho
+ch_10|Distrito Vermelho
+ch_11|Distrito do Mercado
+ch_12|Distrito Verde
+ch_13|Distrito Verde
+ch_14|Distrito Verde
+ch_15|Distrito Verde
+ch_16|Mundo dos Sonhos
+ch_17|Distrito Verde
+ch_18|Distrito Verde
+ch_19|O Moinho
+ch_20|O Moinho
+ch_21|Distrito do Mercado
+ch_22|Distrito Azul
+ch_23|Distrito Azul
+ch_24|Distrito Azul
+ch_25|Distrito Azul
+ch_26|Distrito Azul
+ch_27|Riacho Azul
+ch_28|As Cavernas
+ch_29|As Cavernas
+ch_30|As Cavernas
+ch_31|As Cavernas
+ch_32|Distrito do Mercado
+ch_33|A Torre
+ch_34|Mundo dos Sonhos
+ch_35|A Torre
+menu|Menu Principal
+arena|Arena de Combate
+lvl_00|Rotina Matinal
+lvl_01|Dando Duro
+lvl_02|A Corrida
+lvl_03|Estranho
+lvl_04|Atalho
+lvl_05|Quadros
+lvl_06|Pesadelo
+lvl_07|A Palidez
+lvl_08|Tensão
+lvl_09|Espíritos
+lvl_10|Cooperação
+lvl_11|O Portal
+lvl_12|Infiltração
+lvl_13|Garoto de Recados
+lvl_14|Defeito
+lvl_15|A Perseguição
+lvl_16|Dispersos
+lvl_17|Novos Amigos
+lvl_18|Desvio
+lvl_19|Perigos
+lvl_20|Ponto Alto
+lvl_21|A Coisa da Câmera Lenta
+lvl_22|Terapia
+lvl_23|Canos e Vazamentos
+lvl_24|A Fera
+lvl_25|Eva
+lvl_26|A Cor Importa
+lvl_27|Noir
+lvl_28|Suspeitos
+lvl_29|Ritmo
+lvl_30|Melodia
+lvl_31|A Orquestra
+lvl_32|Última Esperança
+lvl_33|A Cova do Leão
+lvl_34|Lembranças
+lvl_35|Olho da Tempestade
+tip_00|Se estiver perdido, use <tutorial/> e deixe o Tap mostrar o caminho!
+tip_01|Segure <run/> para correr e pular obstáculos!
+tip_02|Se perder toda a vida, você volta para a última Semente Tinker!
+tip_03|O seu jogo é salvo automaticamente quando você entra numa área nova!
+tip_04|Os seus cristais e Pincéis Flutuantes são salvos automaticamente quando você sai do jogo!
+tip_05|Você pode usar <dodge/> para pular de pilares, vigas e coisas parecidas!
+tip_06|Se ficar preso, você sempre pode reiniciar o Koru no menu de pausa!
+tip_07|Socar inimigos enche o seu medidor de poder!
+tip_08|Não se esqueça de usar os seus Poderes quando o medidor de poder estiver cheio!
+tip_09|Os atiradores não te acertam enquanto você usa <dodge/> + <red/> !
+tip_10|Alguns Pincéis Flutuantes só podem ser alcançados em certos momentos da história!
+subs_intro_00|Tinkerworld.
+subs_intro_01|Um lugar onde tudo pode ser construído com materiais simples,
+subs_intro_02|desde que a ideia por trás seja forte o bastante.
+subs_intro_03|De florestas antigas a cidades agitadas,
+subs_intro_04|da montanha mais alta ao oceano mais profundo,
+subs_intro_05|tudo é feito com nada além de cor, papel e cola.
+subs_intro_06|Até os bichinhos de estimação.
+subs_intro_07|Ou os gigantes.
+subs_intro_08|A tinta é produzida na cidade das cores
+subs_intro_09|e dá vida aos habitantes de Tinkerworld.
+subs_intro_10|Cada um tem um tom favorito, que o torna único.
+subs_intro_11|Mas agora a cidade está em perigo.
+subs_intro_12|A firmeza virou tristeza,
+subs_intro_13|a curiosidade virou medo
+subs_intro_14|e a força virou raiva.
+subs_intro_15|O povo dividiu a cidade em distritos,
+subs_intro_16|e começou até a odiar as outras cores.
+subs_intro_17|Só no Distrito Externo,
+subs_intro_18|onde todas as cores são aceitas,
+subs_intro_19|as pessoas ainda são normais.
+subs_intro_20|Mas entre elas vive um garoto com talentos muito especiais.
+subs_intro_21|Logo ele vai começar uma série de acontecimentos
+subs_intro_22|que vai destruir a cidade.
+subs_outro_00|A cidade estava em péssimo estado,
+subs_outro_01|mas, ei, isto é Tinkerworld, lembra?
+subs_outro_02|Tudo de que você precisa é cor, papel, cola...
+subs_outro_03|e trabalho em equipe... mais ou menos.
+subs_outro_04|Depois de levarem um bom chacoalhão,
+subs_outro_05|as pessoas fizeram um ótimo trabalho reconstruindo a Cidade das Cores.
+subs_outro_06|O Roxo agora tem até o seu próprio distrito.
+subs_outro_07|No fim das contas, as coisas acabaram bem.
+subs_outro_08|Ou não?
+subs_outro_09|É, acabaram, sim.

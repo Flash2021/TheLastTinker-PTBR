@@ -1,0 +1,41 @@
+==
+0||Cadê esse GRANDE COVARDE BRANCO!
+1||Então estamos, literalmente, no olho da tempestade.
+2||Tem um certo mau pressentimento no ar, não acham?
+3||O Espírito Pálido deve estar aqui em algum lugar.
+4||Ei, isto parece uma arena de Chefe!
+==
+==
+5|Spirit_Purple|Espírito Pálido! Vim aqui para te deter!
+6|Spirit_Purple|Devolva o quadro da Cidade das Cores / e deixe a cidade em paz.
+7|Spirit_Bleak|Você sabe que não é tão fácil assim.
+8|Spirit_Purple|Bem, tentar não custa nada.
+9|Main_Sheep|O que está acontecendo, Roxo?
+10|Spirit_Purple|Enquanto ele tiver o quadro da Cidade das Cores, / ele tem poder sobre a cidade. /  Temos que recuperar o quadro e colori-lo. / É o único jeito de salvar a cidade.
+11|Spirit_Bleak|Não vou permitir isso.
+12|Main_Sheep|Afinal, o que é você?
+13|Spirit_Bleak|Eu sou a Palidez. / Eu sou parte de Tinkerworld.
+14|Spirit_Bleak|Eu existo para apagar as ideias quebradas / para que as novas possam tomar o lugar delas.
+15|Spirit_Bleak|Sou chamado por aqueles que caem vítimas das crueldades da vida.
+16|Spirit_Bleak|E nunca vou embora antes de cumprir a minha tarefa.
+17|Spirit_Purple|Não dê ouvidos a ele, Koru. / Juntos somos fortes o bastante para derrotá-lo.
+18|Spirit_Red|Era bem isso que eu queria dizer.
+19|Spirit_Green|Muito bem, pessoal, vamos nessa!
+20|Spirit_Blue|O poder da cor vai prevalecer!
+21|Main_Sheep|Vocês têm um plano? / Da última vez ele engoliu a gente numa mordida só.
+22|Spirit_Purple|Espere uma oportunidade para usar o meu poder. / A sua imaginação vai fazer o resto.
+23|Spirit_Purple|É agora, Koru! / O teste final. / Mostre a ele o que significa ser um Tinker!
+==
+24|Spirit_Bleak|Por que vocês resistem? / São mesmo tão ingênuos a ponto de achar que, / só porque as pessoas estão se ajudando agora, / elas não vão voltar aos velhos hábitos?
+25|Spirit_Bleak|Não vai adiantar! Não vou permitir! / Vou engolir esta cidade quebrada / e arrastar os navios / para o fundo do mar.
+==
+26|Spirit_Bleak|Então vocês querem mesmo salvar a Cidade das Cores...
+27|Spirit_Purple|Sim! Agora mais do que nunca!
+28|Spirit_Bleak|Como quiserem. / Mas quero que todos vocês se lembrem: ...
+29|Spirit_Bleak|Eu sou a Palidez. / Eu sou parte de Tinkerworld. Eu sempre estarei aqui. Vou esperar. Vou escutar.
+30|Spirit_Bleak|E quando os tempos estiverem sombrios o bastante, / alguém vai me chamar de novo.
+31|Spirit_Purple|Talvez. / Mas ninguém mais precisa de você aqui.
+==
+32|Spirit_Bleak|Então este é o poder da criatividade! / Fascinante!
+33|Spirit_Purple|É também o poder da união! / E é tudo de que precisamos para te destruir.
+34|Spirit_Bleak|Sim! Destruir! / Destruir vocês! / Destruir a Cidade das Cores! / Destruir! Destruir!

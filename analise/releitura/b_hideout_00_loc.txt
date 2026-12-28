@@ -1,0 +1,34 @@
+==
+0||*BARULHO*
+1||Não se preocupe. Vai ficar tudo bem.
+2||Pise no portal quando estiver pronto.
+3||Agora, para a Torre! Por favor, pise no portal.
+4||ZZZzzzZZZ
+5||Fique perto do Tap e aperte <use/> para curar ele.
+==
+6|Quest|Volte para o esconderijo
+7|Quest|Volte para o esconderijo
+8|Quest|Investigue o barulho.
+==
+9|Spirit_Purple|Você é amigo dele, não é? / Ele está muito mal.
+10|Spirit_Purple|Não adianta tentar consertar ele assim. / Papel e cola não ajudam / quando a ferida é por dentro.
+11|Spirit_Purple|Eu sou o Espírito Roxo, / um dos Espíritos das Cores deste mundo.
+12|Spirit_Purple|Desculpe ter invadido a sua casa desse jeito.
+13|Spirit_Purple|Mas eu preciso da sua ajuda, / e parece que você precisa da minha.
+14|Spirit_Purple|Tem alguma coisa muito errada com / o povo da Cidade das Cores. / Vocês dois aprenderam isso do jeito difícil hoje. / Mas isso vem piorando há anos.
+15|Spirit_Purple|Existe um jeito de consertar isso...
+16|Spirit_Purple|mas eu não consigo sozinho.
+17|Spirit_Purple|Preciso de alguém com talentos especiais.
+18|Spirit_Purple|Preciso de um Tinker.
+19|Spirit_Purple|Talvez você nem saiba disso, Koru, / mas você é um deles.
+20|Spirit_Purple|Se você vier comigo / até a Torre da Cidade das Cores...
+21|Spirit_Purple|eu te dou o poder / de curar o seu amigo!
+22|Spirit_Purple|Olha, / eu sei que você não tem motivo pra confiar em mim...
+23|Spirit_Purple|mas preciso da sua resposta agora.
+24|Spirit_Purple|Que ótimo! Muito bem, primeiro vamos curar o seu amigo. Vou te emprestar o meu poder. Depois é só ficar perto do Tap e apertar <use/>.
+==
+25|Spirit_Purple|Muito bem! Ele já parece melhor. Agora...
+26|Spirit_Purple|Pronto, está estável. / Fique em cima do portal quando estiver pronto.
+==
+27|NPC_Normal_1|Ei, Koru! Ainda acordado a esta hora?
+28|NPC_Normal_1|E-ei, o que foi aquilo? / A-alguma coisa voou pra dentro da sua árvore!

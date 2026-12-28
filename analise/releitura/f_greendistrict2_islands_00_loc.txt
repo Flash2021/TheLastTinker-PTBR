@@ -1,0 +1,62 @@
+==
+0||Eu devia aprender a fazer isso sozinho!
+1||Cara, como eu senti falta dessa vista...
+2||Uau, faz tipo uma eternidade que eu não venho aqui.
+3||Não foi emocionante, crianças? A gente devia fazer isso de novo algum dia!
+4||Psiu, tem alguém ouvindo.
+5||Ouvi dizer que tem um monte de segredos escondidos nesta ilha.
+6||A gente não pode só se esconder aqui? Eu não quero ir...
+7||Isso foi MUITO mais divertido do que eu esperava!
+8||Acho que tem gente que só quer uma vida mais emocionante.
+9||É tão bom aqui. Por que a gente tem que ir embora de novo?
+10||Acha que estamos seguros aqui?
+11||Acho que eu vou desmaiar!
+12||Finalmente! Agora vamos achar o Doc Brown.
+13||Pra falar a verdade, acho meio chato aqui.
+14||Como você sabe disso?! Eu vou ficar aqui, e ponto final!
+15||Ah, vai levar anos pra levar esses caixotes pra terra.
+16||Não se preocupe, a gente volta quando tudo isso acabar.
+17||A-a Palidez está tão perto.
+18||Subam a bordo. Estamos indo para o moinho.
+19||Parece que eles estão até gostando disso.
+20||Quando aquele tentáculo agarrou a gente, eu quase molhei o casco!
+21||Rapaz, preciso descansar.
+22||Arrumem as coisas! Vamos partir para o Distrito do Mercado.
+23||Ooooh, acho que não quero estar aqui...
+24||Vamos, cara! Você não pode ficar aqui!
+25||Ainda não acredito que a gente conseguiu.
+26||Quem está construindo todas essas coisas? Elas são perigosas!
+27||Não esqueça que agora você pode usar <green/>.
+28||Deixar tudo isso pra trás... até que parece uma aventura!
+29||Opa...
+30||Cara, que viagem. Ah, olá, macaco!
+31||Eu sempre me perco por aqui...
+32||Eu disse que não ia ser tão ruim.
+33||Não se preocupe, a gente não vai deixar aquilo pegar a gente.
+34||O que está acontecendo do outro lado desta ilha?
+35||Ommm, eu me sinto ótimo, ommmm.
+==
+36|Quest|Chegue à Ilha Central!
+37|Quest|Siga o Doc Brown.
+38|Quest|Fale com o Doc Brown!
+39|Quest|Embarque no Aeropapel!
+==
+40|NPC_Father|Olá, Koru. / Que bom ver que você conseguiu. / Achamos que tínhamos te perdido quando / aquela plataforma de salto falhou.
+41|NPC_Son|Viu, pai? Não tem nada que o Koru não resolva!
+42|NPC_Father|Nós também encontramos a Palidez, no mar.
+43|NPC_Son|O pai foi incrível! Um tentáculo tentou me agarrar, e quase me pegou! Mas aí o pai veio e deu uma pancada nele com um leme, e aí...
+44|NPC_Father|Obrigado, filho. Digamos que todos nós já tivemos emoção de sobra por hoje.
+45|NPC_Father|Koru, acho melhor você ir falar com o Doc Brown. Não se preocupe com a gente. / Depois do que acabamos de passar, /  não nos assustamos mais tão fácil.
+==
+46|NPC_DocBrown|Koru! Fico feliz de ver que você está bem.
+47|Spirit_Green|Psiu! Me ajuda! / Esses dois são completamente doidos!
+48|NPC_DocBrown|E você está com o Espírito Verde. / Excelente!
+49|Main_Sheep|Só não pergunta o que a gente teve que fazer / pra tirar ele daquela Cúpula, tá?
+50|NPC_DocBrown|Hum... / Você parece um tantinho aflito, Verde?
+51|Spirit_Green|N-não me toca! NÃO!
+52|Spirit_Red|Ele tem medo de tudo! / Não sei o que aconteceu com ele!
+53|NPC_DocBrown|Não é óbvio?! / Longo isolamento num ambiente controlado. / Ele tem medo de tudo o que não conhece.
+54|Spirit_Green|E-ei! Eu tô bem aqui!
+55|Spirit_Red|Mas ele não é assim! / Ele sempre foi o curioso! / Não tinha medo de perigo nenhum.
+56|Main_Sheep|Ele consegue ajudar a gente desse jeito? / Ele fez aquela coisa da câmera lenta lá atrás...
+57|NPC_DocBrown|Não, não podemos depender de surtos aleatórios. / Mas o que o Vermelho disse me deu uma ideia / de como curar o Verde. / Precisamos chegar ao meu Aeropapel.

@@ -1,0 +1,23 @@
+==
+0||Vai, Bolzo! Ninguém ganha dos Vermelhos!
+1||Koru! Por aqui!
+2||Aperte <dodge/> para pular!
+3||Rápido! Vamos pegar esse trilho de carga!
+==
+4|Quest|Vença a corrida!
+==
+5|NPC_Normal_1|E o vencedor do 295º Campeonato de Corredores de Canal da Cidade das Cores é... / Bolzo!
+6|NPC_Bolzo|É isso aí! Ninguém ganha dos Vermelhos! / Agora passa pra cá o dinheiro do prêmio!
+7|Main_Sheep|Aham!
+8|Main_Sheep|Você não vai querer dar nada pra esse trapaceiro!
+9|NPC_Bolzo|Qual é o problema, saco de lã? Não aguenta saber que eu sou melhor que você?
+10|Main_Sheep|Seu nojento! / Você sabotou a corrida! / Só porque tava com medo / de a gente chutar essa sua bunda escamosa!
+11|Main_Sheep|O que costuma ser bem fácil!
+12|NPC_Bolzo|Seu pestinha... !
+13|NPC_Normal_1|Bolzo, do que ele está falando?
+14|Main_Sheep|Eu tô dizendo que esse cara devia ser desclassificado!
+15|NPC_Bolzo|Chega! / Fiquem com esse prêmio idiota, tô nem aí!
+16|NPC_Bolzo|Mas eu não vou esquecer disso. / Podem contar com isso, vocês dois.
+17|NPC_Normal_1|Não entendo. / Por que essas coisas sempre saem / do controle tão fácil nesta cidade?
+18|NPC_Normal_1|Sinto muito, vocês dois, mas acho que / é melhor cancelar a festa pós-corrida.
+19|Main_Sheep|Bom, adeus bebida de graça e comida gostosa. / Vamos sair daqui, Koru. / Preciso espairecer.

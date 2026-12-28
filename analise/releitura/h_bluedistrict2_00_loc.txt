@@ -1,0 +1,149 @@
+==
+0||Desculpem, rapazes. Não posso deixar vocês passarem por aqui agora.
+1||Bom trabalho, rapazes! Vocês estão perto de resolver tudo!
+2||Tenham uma ótima estadia.
+3||Ei, o que é aquilo ali?
+4||Espero que vocês consigam resolver o caso.
+5||Boa sorte lá dentro...
+6||Assim espero. Não vim até aqui pra ficar esperando!
+7||O nosso honorável Prefeito! Que surpresa!
+8||Desculpem, não posso deixar vocês passarem por aqui agora!
+9||Ora, ora, crianças! Eu disse que não era eu!
+10||Uau, eu não esperava que o culpado fosse ELE!
+11||Desculpem, as cavernas foram fechadas por ordem do Prefeito.
+12||Parece que esses explosivos eram usados na mineração!
+13||Finalmente! Eu quero relaxar naquelas cavernas, e não ficar esperando lá fora.
+14||Que pegadas? Não pisoteiem as minhas flores, rapazes!
+15||Que fofos vocês, brincando de detetive e tudo mais!
+16||Então era o Prefeito o tempo todo! Chocante!
+17||O que será que os novos investigadores vão descobrir?
+18||Esta é a coisa mais emocionante que já aconteceu nesta cidade!
+19||Nem eu! Espero que agora a gente possa entrar nas cavernas.
+20||Hum... temos que descobrir quais destas pegadas são verdes!
+21||O Prefeito! Eu sabia! Que escândalo!
+22||Ouvi dizer que ele é um caçador de homens-urso do Distrito Azul! 
+23||É tudo por dinheiro! Não percam tempo brincando de detetive.
+24||Ouvi dizer que o culpado atacou de novo, lá perto da água!
+25||Esses investigadores parecem bons! Eles acharam o porteiro!
+26||É, o pessoal diz que ele não está bem o mesmo... um zumbi, talvez?
+27||É! Primeiro a Palidez, e agora isso. As minhas férias foram arruinadas!
+28||Vim aqui pra passar as férias, e agora as cavernas estão fechadas!
+29||Ficou sabendo? Tem alguém investigando o caso!
+30||Rá! Coitado. Agora ele tem que voltar pra mulher dele, aquela diaba.
+31||Parece que o culpado deixou umas pegadas verdes pra trás!
+32||Espero logo voltar a me sentir seguro quando saio pra correr.
+33||Ah, surpresa! Desta vez não foi o jardineiro, hein?
+34||Seja água, meu amigo.
+35||Não posso ter isso na minha cidade! Vai pegar mal pra mim!
+36||Eu adoro correr à noite... mesmo que coisas assustadoras possam acontecer!
+37||É! Então ele não pode ser um homem-urso, eles têm medo de água! Hum...
+38||O hotel é bom. Se ao menos o tempo não estivesse tão ruim.
+39||Ouvi dizer que ele era um vampiro, mas agora está curado!
+40||...zZzzzZz...
+41||Acho que eu tinha saído pra correr quando essas coisas aconteceram! Que medo!
+42||Eles acharam o porteiro! Parece que ele é inocente!
+43||Eu estava correndo e de repente ouvi um barulhão!
+44||O PREFEITO? Eu já corri com ele uma vez.
+45||O culpado atacou de novo! Será que isso nunca vai acabar?
+46||Ah, meus fofinhos. Não estou brava com vocês por suspeitarem de mim.
+47||Ouvi dizer que o porteiro sumiu. Eu SABIA que ele era um homem-urso!
+48||Acho que agora os prefeitos são os novos jardineiros, hein?
+==
+49|Quest|Investigue a cena do crime.
+50|Quest|Apresente-se ao Almirante.
+51|Quest|Siga as pegadas.
+52|Quest|Confronte o culpado.
+53|Quest|Fale com todos os suspeitos. (<counter=3>)
+54|Quest|Fale com todos os suspeitos. (<counter=4>)
+55|Quest|Investigue a nova cena do crime.
+56|Quest|Descubra se alguém viu alguma coisa.
+57|Quest|Investigue mais.
+58|Quest|Entre na caverna.
+59|Quest|Siga as pegadas verdes.
+==
+60|NPC_Admiral|Um caso interessante, não é? / E então, o que vocês descobriram, rapazes?
+61|Main_Sheep|Todo mundo aqui me parece meio suspeito...
+62|NPC_Admiral|Hum... digo que está na hora de vocês investigarem a última cena do crime! / O culpado arruinou uma parede delicadamente pintada / pichando palavras feias nela! / Peguem este pó especial de investigador e espalhem / na cena do crime apertando <use/>. Pode ajudar a encontrar pistas importantes!
+63|Bubble After Dialogue|Investigue a cena do crime usando o pó especial!
+==
+64|NPC_Big_1|Rá! Cheiro de rosas, vocês dizem? / Bom, de jeito nenhum eu cheiro a rosas, rapazes.
+65|Bubble After Dialogue|Eu disse, não tenho nada a ver com isso.
+==
+66|NPC_Big_1|Muito obrigado por me salvarem! Vocês são heróis!
+67|Main_Sheep|Imagina! E como você veio parar aqui, afinal?
+68|NPC_Big_1|Fui emboscado! Vi alguém mexendo em alguma coisa na entrada da caverna à noite! / Então perguntei o que ele estava fazendo ali. / Ele se virou tão rápido / que nem deu pra ver o rosto dele. / Ele deve ter me deixado inconsciente. / A próxima coisa de que me lembro / é vocês me acordando!
+69|Main_Sheep|E você não lembra mesmo de nada sobre a pessoa que viu?
+70|NPC_Big_1|Hummm... agora que vocês falaram... / na verdade, TINHA uma coisa! / Não deu pra ver muito, mas o cheiro... / a pessoa tinha um cheiro forte de rosas... / cheirava um pouco como o perfume da minha mulher.
+71|Bubble After Dialogue|Eu lembro que a pessoa cheirava a rosas.
+==
+72|NPC_Admiral|Rapazes, rapazes! / O culpado atacou de novo enquanto vocês estavam fora!
+73|Main_Sheep|O que aconteceu?
+74|NPC_Admiral|Ele derrubou a placa de boas-vindas do porto! / Mas me digam, o que descobriram até agora?
+75|Main_Sheep|A gente achou o porteiro! / Ele é inocente, mas deu umas pistas novas! / Parece que o chapeleiro também é inocente!
+76|NPC_Admiral|Hummm... interessante! / Eu estava conversando com alguns soldados aqui, / mas até agora descobri pouca coisa! / Vocês deviam ir examinar a nova cena do crime!
+==
+77|NPC_Big_1|Ah, agora por ordem do Almirante? / Tudo bem, podem passar. / Mas não toquem em nada!
+==
+78|NPC_Normal_1|Vocês de novo... eu já disse, / não tenho nada a ver com isso.
+79|Main_Sheep|Bom, a gente achou o porteiro! / Ele não lembrava de muita coisa... / só que o culpado cheirava a rosas!
+80|NPC_Normal_1|Ah, claro que eu cheiro a rosas!
+81|NPC_Normal_1|Eu sou o JARDINEIRO, rapazes! / Eu cuido da terra, toco nelas e de vez em quando como uma... ou duas. / Isso não prova nada!
+82|Bubble After Dialogue|Eu, com cheiro de rosas? Isso não prova nada!
+==
+83|NPC_Normal_1|Vocês acharam o meu marido? / Ah... bom... que ótimo! Muito obrigada!
+84|Main_Sheep|Ele disse que a pessoa / que fez isso com ele cheirava a rosas... / como o seu perfume.
+85|NPC_Normal_1|O quê? / Estão insinuando que eu tive alguma coisa a ver com isso? / Que absurdo!
+86|NPC_Normal_1|Eu NUNCA faria nada para machucar o meu marido... / embora eu tenha que admitir que é meio relaxante / não ter ele por perto...
+87|Bubble After Dialogue|É o meu perfume. Isso não prova nada, rapazes!
+==
+88|NPC_Normal_1|Rá... então vocês devem ser os detetives / que o nosso Prefeito queria chamar. / A primeira coisa que vão fazer é interrogar o jardineiro, né? / Puro preconceito. Ei, aconteceu um crime! / Só pode ser o jardineiro! 
+89|NPC_Normal_1|Agora deixa eu dizer uma coisa, rapazes. / Eu não tenho nada a ver com isso, mas a Phyllis, / a mulher do porteiro desaparecido... / é uma mulher manipuladora e perigosa. / Eu não confiaria nela nem em mil anos.
+90|Bubble After Dialogue|A grama me diz que a Phyllis está aprontando alguma!
+==
+91|NPC_Normal_1|O QUÊ? Vocês OUSAM suspeitar de mim?
+92|Main_Sheep|Bem, senhor... a gente achou o porteiro. / Ele disse que sentiu um cheiro de rosas... / e... bem... o senhor meio que cheira a rosas.
+93|NPC_Normal_1|Claro que cheiro, seus pirralhos! / Eu adoro rosas! / Tenho o jardim mais bonito da cidade. / Acusações assim contra uma pessoa honrada / como eu... francamente, estou chocado!
+94|Main_Sheep|Desculpe, senhor Prefeito! / A gente só está fazendo tudo o que pode / pra descobrir o que está acontecendo! / Posso perguntar o que aconteceu com os seus óculos?
+95|NPC_Normal_1|NÃO, NÃO PODE! / Isso, como dizem, não é da sua conta! / Agora façam o seu trabalho / e parem de acusar gente como EU! / Que piada!
+96|Bubble After Dialogue|Isto é um insulto!
+==
+97|NPC_Admiral|Ei! Vocês resolveram mesmo! Muito bem, rapazes!
+98|Main_Sheep|É, nem foi tão difícil... agora a gente pode entrar nas cavernas.
+99|NPC_Admiral|Sim, vocês precisam ajudar o poderoso Espírito Azul a recuperar a sua antiga força! Como fizeram comigo, hein, rapazes? Não se preocupem. Aqui fora está tudo sob controle.
+==
+100|NPC_Big_1|Ninguém pode entrar nem sair da cidade. / Ordens diretas do Prefeito! / O senhor pode entrar, senhor Almirante, / mas o macaco tem que ficar do lado de fora.
+101|NPC_Admiral|Este garoto é o meu braço direito. Ele vai me acompanhar, e não quero ouvir uma palavra de protesto!
+102|NPC_Big_1|Ah... nesse caso o garoto pode entrar, claro!
+103|NPC_Admiral|Afinal, qual é a razão de todo esse alvoroço?
+104|NPC_Big_1|Andam acontecendo coisas estranhas na cidade. Alguém está aterrorizando este lugar.
+105|NPC_Big_1|Fale com o Prefeito para saber mais!
+==
+106|NPC_Big_1|Olá! Eu sou o chapeleiro daqui! / Procurando um chapéu chique, rapazes? / Todo mundo precisa de um chapéu / agora que as cavernas estão fechadas, he he. / O sol queima de tão quente, e as noites são frias!
+107|Main_Sheep|Não, senhor! A gente veio investigar o que está acontecendo nesta cidade!
+108|NPC_Big_1|Ah, muito bem! Nesse caso, / eu daria uma olhada no jardineiro, se fosse vocês! / Ele sempre foi meio sinistro, na minha opinião. / É só olhar aquele chapéu surrado dele... / quem usaria uma coisa daquelas?! / Enfim, eu sei que ele odeia cuidar da planta / cantora das cavernas... Tenho certeza de que ele / ia adorar ver a caverna fechada.
+109|Bubble After Dialogue|Tenho certeza de que é o jardineiro com aquele chapéu surrado!
+==
+110|Main_Sheep|Hummmm... / parece um pedaço de um par de óculos quebrados! / O culpado deve ter deixado cair aqui / quando pegou os explosivos!
+==
+111|NPC_Normal_1|O quê, de novo?! / Já estou cheio e cansado / das suas investigações sem sentido! / Acho melhor vocês dois saírem do Riacho Azul.
+112|Main_Sheep|É... eu imaginei que o senhor ia gostar disso! / Já que foi o senhor o tempo todo!
+113|NPC_Normal_1|O quê?! Vocês estão loucos?! Como se atrevem?!
+114|Main_Sheep|A gente tem provas, senhor! / O cheiro de rosas que o porteiro descreveu? Confere. / E o senhor quebrou os óculos enquanto destruía a placa de boas-vindas. / Pena que perdeu a outra metade na cena do crime!
+115|NPC_Normal_1|O quê... ? Mas... Tá, tá, vocês me pegaram! / Mas eu não tive escolha! / As cavernas foram DEVASTADAS! Estão ARRUINADAS! / Essa Palidez transformou o nosso belo spa / num desastre total! / Eu não podia arriscar que as pessoas vissem isso! / Ia destruir a reputação desta cidade! / A MINHA reputação! Para sempre!
+116|Main_Sheep|Por que o senhor não pediu ajuda? A gente sabe lutar contra a Palidez, e foi pra entrar nas cavernas que a gente veio aqui, pra começo de conversa!
+117|NPC_Normal_1|V... v... vocês fariam isso? / Depois de tudo o que eu fiz? ... / Tomem, peguem este bilhete! / Os meus soldados vão deixar vocês entrarem na caverna! / Obrigado! Muito obrigado!
+118|Bubble After Dialogue|Muito obrigado! Desculpem pelo que eu fiz!
+==
+119|NPC_Normal_1|Olá, crianças, eu sou a Miss Phyllis. / Parece que vocês são novos na cidade... / Posso mostrar tudo por aqui, se quiserem. / Principalmente pra você, meu macaquinho fofo...
+120|Main_Sheep|Hããã... a gente veio investigar / o desaparecimento do porteiro!
+121|NPC_Normal_1|O quê? Ah...
+122|NPC_Normal_1|É tão horrível! Ele é o meu marido, sabe. / Espero que não tenha acontecido nada de ruim com ele. / Por favor, descubram quem é o responsável.
+123|NPC_Normal_1|Aposto que é o Prefeito! Ele sempre teve uma queda por mim... / talvez ele quisesse o meu marido fora do caminho / pra poder me pedir em casamento!
+124|Bubble After Dialogue|Aposto que o Prefeito está por trás de tudo isso! / Ah, o meu pobre marido.
+==
+125|NPC_Normal_1|Ei! Parem! Quem são vocês? Eu proibi todos os cidadãos de entrar ou sair do Riacho Azul! / Principalmente os turistas!
+126|NPC_Admiral|Eu sou o honorável Almirante Barba Azul, / e estes são os meus amigos Koru e Tap. / Soubemos que vocês estão com problemas na cidade.
+127|NPC_Normal_1|Hum... alguém está aterrorizando esta cidade! O culpado exigiu que fechássemos as cavernas! / Mas sem as cavernas esta cidade não é nada, / e sem esta cidade EU não sou nada!
+128|Main_Sheep|Então as cavernas estão fechadas, né? Mas a gente precisa entrar antes que o Azul derreta numa poçinha triste! Parece que vamos ter que descobrir quem está por trás disso tudo!
+129|NPC_Normal_1|Eu suspeito do porteiro! Ele sumiu / logo depois que toda essa confusão começou!
+130|NPC_Admiral|Interessante! / Koru, Tap, vocês dois conversem com o povo da cidade / para descobrir mais! Eu vou continuar conversando com o Prefeito! Encontrem-me no salão principal quando terminarem!
