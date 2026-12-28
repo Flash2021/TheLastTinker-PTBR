@@ -45,6 +45,7 @@ Tudo o que é preciso para refazer ou corrigir a tradução, menos os arquivos d
 | `docs/` | Notas técnicas do formato e, em `steam/`, o texto e a capa do guia da Steam |
 | `ferramentas/` | Scripts Python (extração, conferência e gravação do texto, placas e bandeira, patches, montagem e teste do instalador) |
 | `instalador/` | Script do Inno Setup, modelo, LEIAME e imagens do instalador |
+| `analise/` | Relatórios de conferência: censura lado a lado, roteiro e interface só em português para releitura, telas do instalador, inventário de texturas (ver `analise/LEIA.md`) |
 
 Encontrou um erro? Abra uma *issue* dizendo onde aparece e como está.
 
