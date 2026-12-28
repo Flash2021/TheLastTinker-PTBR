@@ -1,4 +1,8 @@
 UnityPy==1.25.4
-pillow
-numpy
-imageio-ffmpeg
+pillow==13.0.0
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+etcpak==0.9.15
+texture2ddecoder==1.0.6
+fonttools==4.69.1
+imageio-ffmpeg==0.8.2
