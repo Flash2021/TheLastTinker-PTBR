@@ -1,0 +1,26 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		Enchanting melodies in every corner of this dungeon. Quite uplifting!	Bezaubernde Melodien erfüllen jeden Winkel dieses dunklen Lochs. Wie erhebend!
+1		Help! I got entangled by those plants!	Hilfe! Ich habe mich in diesen Pflanzen verfangen!
+2		A giant vault holding the joy of sound. Life has its moments.	Alles ist erfüllt mit Freudestönen. Es gibt doch schöne Momente im Leben.
+#	Announcers		
+3	Quest	Find the sheets of music.	Finde die Notenblätter.
+4	Quest	Talk to the conductor.	Sprich mit dem Dirigenten.
+5	Quest	Find the final sheet of music.	Finde das letzte Notenblatt.
+6	Normal	Sheets of music: <count/>/3	Notenblätter: <count/>/3
+7	Normal	Sheets of music: <count/>/3	Notenblätter: <count/>/3
+8	Normal	LOSS	LOSS
+9	Quest	Find the sheet of music.	Finde das Notenblatt.
+10	Quest	You already have this sheet of music.	Dieses Notenblatt hast du bereits.
+11	Quest	Find the final sheet of music.	Finde das letzte Notenblatt.
+#	Dialogue 0		
+12	Spirit_Green	Oh wow, look!	Oh wow, sieh mal!
+13	Spirit_Green	Music mushrooms! You can play on them using colors!	Musikpilze! Du kannst mit Farben auf ihnen spielen!
+14	Spirit_Blue	Mhm... please don't hurt my ears.	Ähm … bitte schone meine Ohren.
+15	Spirit_Blue	Take a look at this thing first, if you would be so kind.	Sieh dir bitte erst das hier an.
+#	Dialogue 1		
+16	NPC_DocBrown	Thank you very much for your help!<br/> You're after this sheet of music? Mhhh... I stole it from the orchestra. I couldn't stand their horrible music any more. I see you already have the sheet my whale friend ate. I'll give you this one for setting me free.	Vielen herzlichen Dank für deine Hilfe. Suchst du dieses Notenblatt? Hmm … Ich habe es dem Orchester gestohlen. Ich konnte seine schreckliche Musik nicht länger ertragen. Ich sehe, du hast schon das Blatt, das mein Freund, der Wal, gefressen hat. Ich gebe dir dieses zum Dank für meine Befreiung.
+#	Dialogue 2		
+17	NPC_DocBrown	Who's calling me? Oh! It is you again. As you set me free, I shall be at your command. YOU, little ape, now are the master of birds, the emperor of crows and the governor of griffins! We are all at your command! Lead us to victory or to a certain respawn - we shall follow you for ever. You have freed me, and I am now yours to the end of my days. And with me, all the birds of Colortown. Imagine the great things ahead of us, we could take cities by storm, fly over walls - we will be emperors! I shall be your right hand man, as I am the ALPHA BIRD. Together we shall rule over all Tinkerworld.<br/>Ha  ha. You believed that? Oh boy... so naive. I just came to get something to eat and now I'm off again... simpleton.	Wer ruft da nach mir? Oh! Du bist es wieder. Da du mich befreit hast, stehe ich zu deiner Verfügung. DU, mein kleiner Affe, bist der Meister der Vögel, der Herrscher der Krähen und der Gouverneur der Greife! Wir alle stehen unter deinem Kommando! Führe uns zum Sieg oder zum nächsten Respawn – wir werden dir auf immer folgen. Du hast mich befreit. Nun bin ich dein bis ans Ende meiner Tage. Und mit mir alle Vögel von Farbstadt. Denk nur, was wir alles vollbringen könnten, wir könnten Städte im Sturm erobern, Mauern überfliegen – wir werden Imperatoren sein! Ich werde deine rechte Hand sein, denn ich bin der ALPHA-VOGEL. Gemeinsam werden wir über Tinkerworld herrschen. Harharhar. Hast du das geglaubt? Oh Junge … so was von naiv. Ich wollte mir nur etwas zu essen holen und bin schon wieder weg … Einfaltspinsel.
+#	Dialogue 3		
+18	NPC_DocBrown	Thank you very much for your help!<br/> You're after this sheet of music? Mhhh... I stole it from the orchestra.<br/>I couldn't stand their horrible music any more.<br/>I'll give it to you for setting me free.	Vielen herzlichen Dank für deine Hilfe. Suchst du dieses Notenblatt? Hmm … Ich habe es dem Orchester gestohlen. Ich konnte seine schreckliche Musik nicht länger ertragen. Ich gebe es dir zum Dank für meine Befreiung.

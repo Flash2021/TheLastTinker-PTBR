@@ -1,0 +1,150 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		Sorry, chaps. I can't let you through here right now.	Tut mir leid, Freunde. Ich kann euch im Augenblick nicht durchlassen.
+1		Good job, boys! You are close to solving everything!	Gute Arbeit, Jungs. Ihr habt den Fall fast gelöst!
+2		Have a pleasant stay.	Einen angenehmen Aufenthalt.
+3		Hey, what's that over there?	Hey, was ist das da drüben?
+4		I hope you can solve the case.	Ich hoffe, ihr könnt den Fall lösen.
+5		Good luck in there...	Viel Glück da drin …
+6		I do hope so. I didn't come here to wait!	Ich hoffe es. Ich bin nicht hergekommen, um zu warten!
+7		Our honorable Mayor! What a surprise!	Unser ehrenwerter Bürgermeister! Was für eine Überraschung!
+8		Sorry, I can't let you through here right now!	Tut mir leid, ich kann euch im Augenblick nicht durchlassen!
+9		Well, well kids! I told you it wasn't me!	So, so, Kinder! Ich hab ja gesagt, ich war's nicht!
+10		Wow, I didn't expect HIM to be the culprit!	Wow, ich hätte nie gedacht, dass ER der Täter ist!
+11		Sorry, the caves have been closed on the Mayor's orders.	Tut mir leid, die Höhlen wurden auf Anordnung des Bürgermeisters geschlossen.
+12		It looks like those explosives were used for mining!	Es scheint, dieser Sprengstoff wurde für den Bergbau verwendet!
+13		Finally! I want to relax in those caves and not wait around outside.	Endlich! Ich will mich in den Höhlen entspannen und nicht hier draußen rumstehen.
+14		What footsteps? Don't trample on my flowers boys!	Was für Fußspuren? Tretet nicht auf meine Blumen, Jungs!
+15		How cute you are, playing detectives and all that!	Ach wie niedlich, ihr spielt Detektiv!
+16		So it was the Mayor all along! Shocking!	Es war also der Bürgermeister! Skandalös!
+17		I wonder what the new investigators can find out!	Ich frage mich, was die neuen Ermittler herausfinden können!
+18		This is the most exciting thing that has ever happened in this town!	Das ist das Aufregendste, was je in dieser Stadt passiert ist!
+19		Me neither! I hope we can enter the caves now.	Ich auch nicht! Ich hoffe, wir können jetzt in die Höhlen.
+20		Mmm... we must find out which of these footsteps are green!	Hmm … wir müssen herausfinden, welche dieser Fußspuren grün sind.
+21		The Mayor! I knew it! How scandalous!	Der Bürgermeister! Ich wusste es! Ein Skandal!
+22		I heard he's a werebear hunter from the Blue District! 	Ich habe gehört, er ist ein Werbären-Jäger aus dem Blauen Bezirk! 
+23		It's all about profit! Don't waste your time playing detectives.	Es geht nur ums Geschäft! Verschwendet eure Zeit nicht mit Detektivspielen.
+24		I heard the culprit has struck again, down at the water!	Es heißt, der Täter hat wieder zugeschlagen. Unten am Wasser!
+25		These investigators seem to be good! They found the gatekeeper!	Diese Ermittler scheinen gut zu sein. Sie haben den Torhüter gefunden!
+26		Yeah, people say he isn't quite the same... a zombie perhaps?	Ja, die Leute sagen, er ist irgendwie verändert … vielleicht ein Zombie?
+27		Yeah! First the Bleakness, and now this. My vacation is ruined!	Super! Erst die Bleiche und jetzt das! Mein Urlaub ist ruiniert!
+28		I came here for a vacation, and now the caves are closed!	Ich wollte hier Urlaub machen, und nun sind die Höhlen geschlossen!
+29		Have you heard? Someone is investigating the case!	Habt ihr gehört? Jemand ermittelt in dem fall!
+30		Ha! Poor guy. Now he has to return to his devilish wife.	Ha! Der Arme! Nun muss er zu seiner niederträchtigen Frau zurückkehren.
+31		It looks like the culprit left some green footsteps behind!	Es scheint, der Schuldige hat ein paar grüne Fußspuren hinterlassen!
+32		I hope I can soon feel safe again when I'm out jogging.	Hoffentlich kann ich mich beim Joggen bald wieder sicher fühlen.
+33		Oh, surprise! It wasn't the gardener this time, eh?	Wie überraschend! Diesmal war es wohl nicht der Gärtner, was?
+34		Be water, my friend.	Sei Wasser, mein Freund.
+35		I can't have this in my town! It'll make me look bad!	Ich kann das in meiner Stadt nicht dulden! Dadurch stehe ich schlecht da!
+36		I love to go jogging at night... even though scary things could happen!	Ich liebe es, nachts joggen zu gehen … auch wenn mir grausige Dinge zustoßen könnten!
+37		Yeah! He can't be a werebear then, they're afraid of water! Mhh...	Ja! Er kann also kein Werbär sein. Die haben Angst vor Wasser! Hmm …
+38		The hotel is nice. If only the weather wasn't so bad.	Das Hotel ist schön. Wenn nur das Wetter besser wäre.
+39		I heard he was a vampire, but he's cured now!	Ich habe gehört, er war ein Vampir, wurde aber geheilt!
+40		...zZzzzZz...	… zZzzzZz …
+41		I think I was out jogging while those things happened! Scary!	Ich glaube, ich war gerade joggen, als all das passiert ist! Gruselig!
+42		They found the gatekeeper! It looks like he's innocent!	Der Torhüter wurde gefunden! Er scheint unschuldig zu sein!
+43		I was running, and suddenly heard a loud noise!	Ich war laufen, als ich plötzlich ein lautes Geräusch gehört habe!
+44		THE MAYOR? I've been running with him once.	DER BÜRGERMEISTER? Ich war mal mit ihm laufen.
+45		The culprit has struck again! Will this ever end?	Der Täter hat wieder zugeschlagen! Wird es nie enden?
+46		Ah, my cuties. I'm not angry with you for suspecting me.	Ah, meine Süßen. Ich bin euch nicht böse, weil ihr mich verdächtigt habt.
+47		I heard the gatekeeper has gone missing. I KNEW he was a werebear!	Ich habe gehört, der Torhüter ist verschwun- den. Ich WUSSTE, dass er ein Werbär ist!
+48		I guess the mayors are the new gardeners now, eh?	Ich schätze, Bürgermeister sind die neuen Gärtner, was?
+#	Announcers		
+49	Quest	Investigate the crime scene.	Ermittle am Tatort.
+50	Quest	Report to the Admiral.	Erstatte dem Admiral Bericht.
+51	Quest	Follow the footsteps.	Folge den Fußspuren.
+52	Quest	Confront the culprit.	Stelle den Täter.
+53	Quest	Talk to all the suspects. (<counter=3>)	Sprich mit allen Verdächtigen. (<counter=3>)
+54	Quest	Talk to all the suspects. (<counter=4>)	Sprich mit allen Verdächtigen. (<counter=4>)
+55	Quest	Investigate the new crime scene.	Ermittle am neuen Tatort.
+56	Quest	Find out if anyone saw something.	Finde heraus, ob es Zeugen gibt.
+57	Quest	Investigate further.	Ermittle weiter.
+58	Quest	Enter the cave.	Betrete die Höhle.
+59	Quest	Follow the green footsteps.	Folge den grünen Fußspuren.
+#	Dialogue 0		
+60	NPC_Admiral	An interesting case, isn't it?<br/>So what did you find out, boys?	Ein interessanter Fall, nicht wahr? Also, was habt ihr herausgefunden, Jungs?
+61	Main_Sheep	Everyone here seems a little suspicious to me...	Alle hier erscheinen etwas verdächtig …
+62	NPC_Admiral	Mhm... I say it's time you investigated the latest crime scene!<br/>The culprit ruined a delicately painted wall<br/>by spraying it with ugly words!<br/>Take this special investigator dust, and sprinkle<br/>it over the crime scene by pressing <use/>. It may help you find important clues!	Hmm … Ich denke, es ist Zeit, dass ihr am neusten Tatort ermittelt! Der Täter hat eine aufwendig bemalte Wand ruiniert, indem er hässliche Worte darauf gesprüht hat! Nimm dieses besondere Ermittlerpulver und verstreue es am Tatort, indem du <use/> drückst. Es könnte dir helfen, wichtige Hinweise zu finden!
+63	Bubble After Dialogue	Investigate the crime scene using the special dust!	Ermittle mit dem Spezialpulver am Tatort!
+#	Dialogue 1		
+64	NPC_Big_1	Ha! Smell of roses you say?<br/>Well, no way do I smell of roses, boys.	Ha! Der Duft von Rosen, sagt ihr? Ich dufte nie und nimmer nach Rosen, Jungs.
+65	Bubble After Dialogue	I told you, I have nothing to do with this.	Ich habs ja gesagt: Ich habe damit nichts zu tun.
+#	Dialogue 2		
+66	NPC_Big_1	Thank you so much for rescuing me! You are heroes!	Vielen Dank, dass ihr mich gerettet habt!<br/>Ihr seid Helden!
+67	Main_Sheep	Sure thing! How did you end up here anyway?	Na klar! Wie bist du eigentlich hier gelandet?
+68	NPC_Big_1	I was ambushed! I saw someone fumbling around at the cave entrance at night!<br/>So I asked him what his business was.<br/>He turned around so fast,<br/>I couldn't even see his face.<br/>He must have knocked me unconscious.<br/>The next thing I remember<br/>is you guys waking me up!	Ich wurde überfallen! Ich habe gesehen, wie sich jemand nachts am Höhleneingang herumgedrückt hat! Also habe ich ihn gefragt, was er da tat. Er hat sich so schnell umgedreht, dass ich nicht einmal sein Gesicht sehen konnte. Er muss mich bewusstlos geschlagen haben. Das Nächste, woran ich mich erinnere, ist, dass ihr mich geweckt habt!
+69	Main_Sheep	And you really can't remember anything about that person you saw?	Und du kannst dich wirklich an kein einziges Merkmal dieser Person erinnern?
+70	NPC_Big_1	Mhhh... now you mention it...<br/>there actually WAS something!<br/>I couldn't see much, but the smell...<br/>the person had this strong scent of roses...<br/>they smelled a little like my wife's perfume.	Hmm … jetzt, wo du es sagst … da war DOCH etwas! Ich konnte nicht viel sehen, aber der Duft … die Person hat stark nach Rosen geduftet … es roch ein wenig wie das Parfum meiner Frau.
+71	Bubble After Dialogue	I remember the person smelled of roses.	Ich erinnere mich, dass die Person nach Rosen geduftet hat.
+#	Dialogue 3		
+72	NPC_Admiral	Boys, boys!<br/>The culprit struck again while you were away!	Jungs, Jungs! Während ihr fort wart, hat der Täter wieder zugeschlagen!
+73	Main_Sheep	What happened?	Was ist geschehen?
+74	NPC_Admiral	He knocked over the welcome sign at the port!<br/>But tell me, what have you found out so far?	Er hat das Willkommensschild am Hafen umgestoßen! Aber sagt mir, was habt ihr<br/>bisher herausgefunden?
+75	Main_Sheep	We found the gatekeeper!<br/>He's innocent, but provided some fresh clues!<br/>Looks like the hat maker is innocent as well!	Wir haben den Torhüter gefunden! Er ist unschuldig, konnte uns aber neue Hinweise geben! Der Hutmacher scheint ebenfalls unschuldig zu sein.
+76	NPC_Admiral	Mhhh... interesting!<br/>I was talking to some of the soldiers here,<br/>but have turned up little so far!<br/>You should go and inspect the new crime scene!	Hmmm … interessant! Ich habe mit einigen der Soldaten hier gesprochen, aber bisher nur wenig erfahren! Ihr solltet euch den neuen<br/>Tatort ansehen!
+#	Dialogue 4		
+77	NPC_Big_1	Ah, on the Admiral's orders now?<br/>Alright, you may pass.<br/>But don't touch anything!	Ach, auf Befehl des Admirals? Na gut, ihr dürft passieren. Aber fasst nichts an!
+#	Dialogue 5		
+78	NPC_Normal_1	You again... I've told you already,<br/>I have nothing to do with this.	Ihr schon wieder … Ich habe euch doch schon gesagt, dass ich nichts damit zu tun habe.
+79	Main_Sheep	Well, we found the gatekeeper!<br/>He didn't remember much...<br/>only that the culprit smelled of roses!	Nun, wir haben den Torhüter gefunden! Er kann sich nicht an viel erinnern … nur daran, dass der Täter nach Rosen roch!
+80	NPC_Normal_1	Oh, sure I smell of roses!	Oh, natürlich rieche ich nach Rosen!
+81	NPC_Normal_1	I'm the GARDENER, boys!<br/>I work the soil, touch them and occasionally eat one... or two.<br/>That doesn't prove a thing!	Ich bin der GÄRTNER, Jungs! Ich pflanze sie in die Erde, ich berühre sie, und hin und wieder esse ich eine … oder zwei. Das beweist<br/>gar nichts!
+82	Bubble After Dialogue	Me smelling of roses? That doesn't prove a thing!	Ich rieche nach Rosen? Das beweist gar nichts!
+#	Dialogue 6		
+83	NPC_Normal_1	You've found my husband?<br/>Oh... well... great! Thank you so much!	Ihr habt meinen Mann gefunden? Oh … tja … wie schön! Vielen Dank!
+84	Main_Sheep	He told us the person<br/>who did this to him smelled of roses...<br/>like your perfume.	Er hat uns gesagt, die Person, die ihm das angetan hat, duftete nach Rosen … so wie dein Parfum.
+85	NPC_Normal_1	What?<br/>Are you implying I had something to do with this?<br/>That's absurd!	Was? Wollt ihr andeuten, dass ich etwas damit zu tun habe? Das ist lächerlich!
+86	NPC_Normal_1	I would NEVER do anything to harm my husband...<br/>although I have to admit it's kind of relaxing<br/>not having him around...	Ich würde meinem Mann NIEMALS ein Leid antun … obwohl ich zugebe, dass es ganz nett war, ihn mal los zu sein.
+87	Bubble After Dialogue	It's my perfume. That doesn't prove anything, boys!	Es ist mein Parfum. Das beweist gar nichts, Jungs!
+#	Dialogue 7		
+88	NPC_Normal_1	Ha... so you must be the detectives<br/>our Mayor wanted to call.<br/>The first thing you'll do is question the gardener, eh?<br/>Pure prejudice. Hey, a crime has been committed!<br/>It must be the gardener! 	Ach … ihr seid also die Detektive, die der Bürgermeister holen wollte. Und natürlich verhört ihr als Erstes den Gärtner, was? Alles nur Vorurteile. He, es wurde ein Verbrechen begangen! Bestimmt war es der Gärtner! 
+89	NPC_Normal_1	Now let me tell you something, boys.<br/>I don't have anything to do with this, but Phyllis,<br/>the missing gatekeeper's wife...<br/>is a manipulative and dangerous woman.<br/>I wouldn't trust her in a thousand years.	Ich sage euch eins, Jungs. Ich habe nichts damit zu tun, aber Phyllis, die Frau des Torhüters … sie ist eine berechnende und gefährliche Frau. Ich würde ihr mein Lebtag nicht trauen.
+90	Bubble After Dialogue	The grass tells me Phyllis is up to something!	Das Gras sagt mir, dass Phyllis etwas im Schilde führt!
+#	Dialogue 8		
+91	NPC_Normal_1	WHAT? You DARE suspect me?	WAS? Ihr wagt es MICH zu verdächtigen?
+92	Main_Sheep	Well, Sir... we found the gatekeeper.<br/>He told us he smelled a scent of roses...<br/>and... well... you do kind of smell of roses.	Naja, Herr Bürgermeister … wir haben den Torhüter gefunden. Er sagte uns, der Täter roch nach Rosen … und … nun ja … Sie riechen halt irgendwie nach Rosen.
+93	NPC_Normal_1	Of course I do, you little brats!<br/>I love roses!<br/>I have the most beautiful garden in town.<br/>Accusations like this against an honorable person<br/>like myself... frankly I am shocked!	Natürlich tue ich das, ihr kleinen Rotzlöffel! Ich liebe Rosen! Ich habe den schönsten Garten der ganzen Stadt. Eine ehrenwerte Person wie mich zu verdächtigen … Ich bin schockiert!
+94	Main_Sheep	We are sorry, Mr. Mayor!<br/>We're just doing everything we can<br/>do to find out what's going on!<br/>May I ask what happened to your glasses?	Es tut uns leid, Herr Bürgermeister! Wir tun lediglich unser Bestes, um herauszufinden, was hier geschieht! Darf ich fragen, was mit Ihrer Brille passiert ist?
+95	NPC_Normal_1	NO, YOU MAY NOT!<br/>It is, as they say, none of your business!<br/>Now just do your job<br/>and stop accusing people like ME!<br/>What a joke!	NEIN, DARFST DU NICHT! Wie man so schön sagt: Es geht euch nichts an! Tut jetzt eure Arbeit und hört auf, Leute wie MICH zu beschuldigen! Das ist ein Witz!
+96	Bubble After Dialogue	This is insulting!	Wie beleidigend!
+#	Dialogue 9		
+97	NPC_Admiral	Hey! You really solved it! Well done, boys!	Hey! Ihr habt den Fall wirklich gelöst! Gut gemacht, Jungs!
+98	Main_Sheep	Yeah, wasn't that hard ... now we can enter the caves.	So schwer wars nicht … nun können wir endlich<br/>in die Höhlen.
+99	NPC_Admiral	Yes, you must help the mighty Blue Spirit regain his old strength! Like you did with me, eh boys? Don't worry. I have things under control out here.	Ja, ihr müsst dem großen Blauen Geist helfen, wieder zu Kräften zu kommen! So wie ihr es für mich getan habt, was Jungs? Keine Sorge. Ich habe hier draußen alles unter Kontrolle.
+#	Dialogue 10		
+100	NPC_Big_1	Nobody can enter or leave town.<br/>Direct orders from the Mayor!<br/>You may enter, Admiral Sir,<br/>but the ape has to stay outside.	Niemand darf die Stadt betreten oder verlassen. Das ist ein direkter Befehl des Bürgermeisters! Sie dürfen hereinkommen, Herr Admiral, aber der Affe muss draußen bleiben.
+101	NPC_Admiral	This boy is my right hand man. He will accompany me, and I will not hear a word of protest!	Dieser Junge ist meine rechte Hand. Er wird mich begleiten. Keine Widerrede!
+102	NPC_Big_1	Oh... in that case the boy may enter of course!	Oh … in dem Fall darf der Junge<br/>natürlich hereinkommen!
+103	NPC_Admiral	What's all this fuss about anyway?	Was soll überhaupt die ganze Aufregung?
+104	NPC_Big_1	Weird things have been happening in town lately. Someone has been terrorizing this place.	In der Stadt geschehen neuerdings seltsame Dinge. Irgendjemand versetzt den Ort in Angst und Schrecken.
+105	NPC_Big_1	You should talk to the Mayor for more information!	Ihr solltet mit dem Bürgermeister sprechen, um mehr zu erfahren!
+#	Dialogue 11		
+106	NPC_Big_1	Hey there! I'm the hat maker around here!<br/>Looking for a fancy headpiece, boys?<br/>Everybody needs a hat,<br/>now the caves are closed, he he.<br/>The sun is burning hot, and the nights are cold!	Guten Tag! Ich bin hier der Hutmacher! Sucht ihr vielleicht einen schicken neuen Hut, Jungs? Nun da die Höhlen geschlossen sind, braucht jeder einen Hut, hehe. Die Sonne brennt heiß vom Himmel und die Nächte sind kalt.
+107	Main_Sheep	No, sir! We're here to investigate what's happening in this town!	Nein, danke! Wir sind hier, um zu ermitteln, was in dieser Stadt vor sich geht!
+108	NPC_Big_1	Oh, very well! In that case,<br/>I'd check out the gardener if I were you!<br/>He's always been a little creepy if you ask me.<br/>Just look at his shabby hat...<br/>who would wear something like that?!<br/>Anyway, I know he hates tending to the singing<br/>plant in the caves... I'm sure he would be happy<br/>to have the cave closed down.	Oh, auch gut! In dem Fall solltet ihr euch den Gärtner vornehmen! Er war schon immer ein wenig seltsam, wenn ihr mich fragt. Seht euch nur seinen schäbigen Hut an … Wer trägt denn so etwas?! Und ich weiß, dass er es hasst, sich um die singende Pflanze in der Höhle zu kümmern … Ich bin sicher, er wäre froh, wenn die Höhlen geschlossen würden.
+109	Bubble After Dialogue	I'm sure it's the gardener with his shabby hat!	Ich bin sicher, es war der Gärtner mit dem schäbigen Hut!
+#	Dialogue 12		
+110	Main_Sheep	Hmmmm...<br/>it looks like a piece from a pair of broken glasses!<br/>The culprit must have dropped them here<br/>when he got the explosives!	Hmmmm … das sieht wie ein Stück einer kaputten Brille aus! Der Täter muss es hier verloren haben, als er sich den Sprengstoff geholt hat!
+#	Dialogue 13		
+111	NPC_Normal_1	What, again?!<br/>I'm getting sick and tired<br/>of your senseless investigations!<br/>I think it's best that you both leave Blue Creek.	Was, schon wieder?! Allmählich habe ich von euren sinnlosen Ermittlungen die Nase voll! Ich denke, es wäre besser, wenn ihr beide<br/>Blaubach verlasst.
+112	Main_Sheep	Yeah... I thought you'd like that!<br/>As it was you all along!	Ja … Das hätten Sie wohl gern! Schließlich sind Sie der Täter!
+113	NPC_Normal_1	What?! Are you insane?! How dare you?!	Was?! Seid ihr verrückt?! Wie könnt ihr<br/>es wagen?!
+114	Main_Sheep	We have proof, Sir!<br/>The smell of roses the gatekeeper described? Check.<br/>And you broke your glasses while you were destroying the welcome sign.<br/>Too bad you lost the other half at the crime scene!	Wir haben Beweise, Herr Bürgermeister! Der Duft nach Rosen, den der Torhüter beschrieben hat? Passt genau. Und Sie haben Ihre Brille zerbrochen, als Sie das Willkommensschild zerstört haben. Zu dumm, dass sie die andere Hälfte am Tatort verloren haben!
+115	NPC_Normal_1	What... ? But... OK, OK, you've got me!<br/>But I had no choice!<br/>The caves have been DEVASTATED! They are RUINED!<br/>This Bleakness has turned our beautiful spa<br/>into a total disaster!<br/>I couldn't risk people seeing this!<br/>It would destroy the reputation of this town!<br/>MY reputation! For ever!	Was … ? Aber … Na gut, ihr habt mich erwischt! Aber ich musste es tun! Die Höhlen sind völlig VERWÜSTET! Sie sind RUINIERT! Die Bleiche hat unseren wunderschönen Kurort in eine Katastrophe gestürzt! Die Öffentlichkeit durfte es nicht erfahren! Es hätte den Ruf dieser Stadt zugrunde gerichtet! MEINEN Ruf! Für immer!
+116	Main_Sheep	Why didn't you just ask for help? We know how to fight the Bleakness, and we came here to enter the caves in the first place!	Warum haben Sie nicht einfach um Hilfe gebeten? Wir wissen, wie man gegen die Bleiche kämpft. Und wir wollten sowieso in die Höhlen – nur dafür sind<br/>wir hergekommen!
+117	NPC_Normal_1	Y... y... you would do that?<br/>After all I've done? ...<br/>here, take this bill!<br/>My soldiers will let you into the cave!<br/>Thank you! Thank you so much!	D… d… das würdet ihr tun? Nach allem, was ich getan habe? … hier, nehmt diesen Erlass! Meine Soldaten werden euch in die Höhle lassen! Danke! Habt vielen Dank!
+118	Bubble After Dialogue	Thank you so much! Sorry for what I've done!	Vielen Dank! Bitte verzeiht mir, was ich getan habe!
+#	Dialogue 14		
+119	NPC_Normal_1	Hello there kids, I'm Miss Phyllis.<br/>It looks like you're new in town...<br/>I can show you around if you like.<br/>Especially you, my cute little monkey...	Hallo Jungs, ich bin Phyllis. Ihr scheint neu hier zu sein … Ich kann euch herumführen, wenn ihr möchtet. Besonders dich, mein süßer kleiner Affe …
+120	Main_Sheep	Ehrrr... we're here to investigate<br/>the gatekeeper's disappearance!	Ähem … Wir sind hier, um das Verschwinden des Torhüters zu untersuchen!
+121	NPC_Normal_1	What? Oh...	Was? Oh …
+122	NPC_Normal_1	It's so horrible! He's my husband, you know.<br/>I hope nothing bad has happened to him.<br/>Please find out who is responsible.	Es ist so furchtbar! Er ist mein Mann, wisst ihr. Ich hoffe, ihm ist nichts zugestoßen. Bitte findet heraus, wer dafür verantwortlich ist.
+123	NPC_Normal_1	I bet it's the Mayor! He's always been fond of me...<br/>maybe he wanted my husband out of the way<br/>so he could propose to me!	Ich wette, es ist der Bürgermeister! Er mochte mich schon immer … vielleicht wollte er meinen Mann aus dem Weg räumen, um mir einen Antrag zu machen!
+124	Bubble After Dialogue	I bet the Mayor is behind all this!<br/>Oh my poor husband.	Ich wette, der Bürgermeister steckt hinter allem! Ach, mein armer Mann!
+#	Dialogue 15		
+125	NPC_Normal_1	Hey! Stop! Who are you? I have prohibited all citizens from entering or leaving Blue Creek!<br/>Especially tourists!	Heda! Anhalten! Wer seid ihr? Ich habe allen Bürgern verboten, Blaubach zu betreten oder verlassen! Besonders Touristen!
+126	NPC_Admiral	I am the honorable Admiral Bluebeard,<br/>and these are my friends Koru and Tap.<br/>We heard you had problems in your town.	Ich bin der ehrenwerte Admiral Blaubart und dies sind meine Freunde Koru und Tap. Wir haben gehört, es gibt hier in der Stadt Schwierigkeiten.
+127	NPC_Normal_1	Hmm... someone is terrorizing this town! The culprit has demanded that we close down the caves!<br/>But without the caves, this town is nothing,<br/>and without this town, I AM nothing!	Hmm … irgendjemand terrorisiert unsere Stadt! Der Täter verlangt, dass wir die Höhlen schließen! Doch ohne die Höhlen ist diese Stadt ein Nichts, bin ICH ein Nichts!
+128	Main_Sheep	So the caves are closed, eh? But we need to get inside before Blue melts into a sad little puddle! It looks like we have to find out who's behind all this!	Die Höhlen sind also geschlossen? Aber wir müssen da rein, bevor Blau zu einer jämmerlichen Pfütze Elend zusammenschmilzt! Wir werden wohl herausfinden müssen, wer hinter dieser Sache steckt!
+129	NPC_Normal_1	I suspect the gatekeeper! He disappeared<br/>soon after all this trouble started!	Ich verdächtige den Torhüter! Er ist verschwunden, kurz nachdem dieser Ärger begonnen hat!
+130	NPC_Admiral	Interesting!<br/>Koru, Tap, you two talk to the townsfolk<br/>to find out more! I will discuss things further with the Mayor! Meet me in the main hall when you've finished!	Interessant! Koru, Tap, sprecht ihr mit den Einwohnern. Versucht, etwas herauszufinden! Ich werde noch ein wenig mit dem Bürgermeister sprechen. Trefft mich am Rathaus, wenn ihr<br/>fertig seid.

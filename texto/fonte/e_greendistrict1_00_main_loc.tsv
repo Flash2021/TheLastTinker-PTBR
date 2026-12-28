@@ -1,0 +1,58 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		Our barriers are no use against Bleakness ...	Unsere Barrieren sind nutzlos gegen die Bleiche …
+1		I heard the security system has been fixed?	Ich habe gehört, dass das Sicherheitssystem repariert wurde?
+2		Not by Doc Brown himself! It was that huge monkey monster!	Nicht von Doc Brown selbst! Das war dieses riesige Affenmonster!
+3		Up here, I'm safe!	Hier oben, ich bin in Sicherheit!
+4		That thing up there almost gave me a heart attack!	Wegen dem Ding da oben habe ich fast einen Herzinfarkt bekommen!
+5		I-if you need Doc Brown, he's near the dome bridge!	W-wenn du zu Doc Brown willst, findest du ihn nahe der Tempelbrücke!
+6		I hope Doc Brown will fix the security system soon.	Ich hoffe, Doc Brown repariert das Sicherheitssystem bald.
+7		My house! I can enter it again!	Mein Haus! Ich kann es wieder betreten!
+8		Thank you! What happened?	Vielen Dank! Was ist passiert?
+9		Doc Brown is right over there!	Doc Brown ist gleich da drüben!
+10		Ah! How did you get in here?	Ah! Wie bist du hier hereingekommen?
+11		Yay, Doc Brown has fixed our security system!	Juhu, Doc Brown hat unser Sicherheitssystem repariert!
+12		Me too, but it locked itself inside, so it won't be easy.	Ich auch, aber es hat sich drinnen eingesperrt, also wird das nicht leicht.
+13		It sealed the entrance. He needs to find a way around.	Es hat den Eingang verriegelt. Er muss einen Weg finden, ihn zu umgehen.
+14		Thank you for fixing the security system!	Vielen Dank, dass du das Sicherheitssystem repariert hast!
+15		If only we could get to the emergency switch...	Wenn wir doch nur den Notschalter erreichen könnten …
+16		I-I'm a turtle! I am boring! G-Go away!	I-ich bin eine Schildkröte! Ich bin ganz langweilig! G-geh weg!
+17		Phew! That was even scarier than you! Thanks, I guess.	Puh! Das war sogar noch furchteinflößender als du! Danke, sollte ich wohl sagen.
+18		Thank you, giant ape with cool scarf!	Danke, riesiger Affe mit coolem Schal!
+19		You're not green, but I think you're OK!	Du bist zwar nicht grün, aber du bist schon okay!
+20		You fixed it! Great job!	Du hast es repariert! Tolle Arbeit!
+21		I hope Doc Brown will fix the security system soon.	Ich hoffe, Doc Brown repariert das Sicherheitssystem bald.
+22		T-the Reds and B-blues are so scary!	D-die Roten und die B-Blauen sind so furchteinflößend!
+23		Finally the system can protect us again, as it's supposed to.	Endlich kann uns das System wieder schützen, so wie es sein sollte.
+24		I don't like the other colors. They creep me out.	Ich mag die anderen Farben nicht. Sie machen mir Angst.
+25		We can now enter our homes again!	Jetzt können wir unsere Häuser wieder betreten!
+26		That's the way to the security system... but it locked itself in.	Das ist der Weg zum Sicherheitssystem … aber es hat sich eingesperrt.
+27		Isn't our Dome beautiful?	Ist unser Tempel nicht wunderschön?
+28		Nowhere is safe any more. I don't know what to do...	Nirgendwo ist es mehr sicher. Ich weiß nicht, was ich tun soll …
+29		This is my house, why by all the colors, am I locked out!?	Das ist mein Haus! Wieso in allen Farben bin ich ausgesperrt!?
+30		Hooray! Somebody has fixed the security system!	Hurra! Jemand hat das Sicherheitssystem repariert!
+31		About time!	Wurde auch Zeit!
+32		The Dome! Its gate is open again!	Der Tempel! Sein Tor ist wieder offen!
+#	Announcers		
+33	Quest	Free the security system from Bleakness.	Befreie das Sicherheitssystem von der Bleiche.
+34	Quest	Open the gate to the security system.	Öffne das Tor zum Sicherheitssystem.
+35	Quest	Enter the Green Dome.	Betritt den Grünen Tempel.
+36	Quest	Go to the security system.	Geh zum Sicherheitssystem.
+37	Quest	Find Doc Brown.	Finde Doc Brown.
+#	Dialogue 0		
+38	NPC_DocBrown	Yes, yes!<br/>I'm determined to fix the security system!<br/>Now please, return to your homes<br/>and let me concentrate.	Ja, ja! Ich bin fest entschlossen, das Sicherheitssystem zu reparieren! Geht jetzt bitte wieder nach Hause, ich muss mich konzentrieren.
+39	Main_Sheep	Do we look like we're from around here?<br/>Mr. Mi sent us to find you.	Sehen wir so aus, als kämen wir von hier? Mr. Mi hat uns beauftragt, Sie zu finden.
+40	NPC_DocBrown	Great gears, that's perfect! I need a hand fixing this damn invention of mine.	Zackige Zahnräder, das trifft sich ja! Ich brauche etwas Hilfe bei der Reparatur meiner verflixten Erfindung.
+41	Main_Sheep	Actually, we need your help with the portal in the Market District. We charged it with the Red Spirit's power, but now it's going berserk.	Eigentlich brauchen wir Ihre Hilfe mit dem Portal im Marktbezirk. Wir haben es mit der Macht des Roten Geistes aufgeladen, aber jetzt dreht es durch.
+42	NPC_DocBrown	In that case, you would need the Green Spirit's power to focus the portal.	In diesem Fall werdet ihr die Macht des Grünen Geistes brauchen, um das Portal zu stabilisieren.
+43	NPC_DocBrown	Fortunately the Green Spirit is right behind me, in the Green Dome.	Glücklicherweise ist der Grüne Geist direkt hinter mir, im Grünen Tempel.
+44	NPC_DocBrown	Unfortunately however, the security system has blocked all access to the dome. So, as I was saying...	Unglücklicherweise hat das Sicherheitssystem jedoch den Zugang zum Tempel blockiert. Also, wie ich schon sagte …
+45	Main_Sheep	Hah, here we go...	Hah, jetzt kommt's …
+46	NPC_DocBrown	We need to get into the system's core.<br/>However, the system has sealed off the access to it.	Wir müssen ins Zentrum des Systems gelangen. Jedoch hat das System den Zugang<br/>dazu verriegelt.
+47	NPC_DocBrown	I have installed an emergency switch by the Mayor's house up there.	Ich habe beim Haus des Bürgermeisters dort oben einen Notschalter angebracht.
+48	NPC_DocBrown	Getting there will be difficult as the bridges don't work properly. Oh, and there's the matter of the Bleakness of course.	Da die Brücken nicht richtig funktionieren, wird es schwer werden, dorthin zu gelangen. Oh, und natürlich ist da noch das Problem mit der Bleiche.
+49	NPC_DocBrown	So good luck to you, my furry friends. Science and my personal reputation are depending on you.	Na dann, viel Glück, meine pelzigen Freunde. Die Wissenschaft und mein guter Ruf hängen von euch ab.
+50	Bubble After Dialogue	Find a way to the switch that opens the gate to the security system!	Finde einen Weg zu dem Schalter, der das Tor zum Sicherheitssystem öffnet!
+#	Dialogue 1		
+51	NPC_DocBrown	Your skills are quite remarkable! I don't think I've ever seen a Tinker in action before.<br/>Anyhow, go through the open gate, cross the river and enter the system's core! Find the cause of the malfunction and fix it.<br/>We're all counting on you!	Deine Fähigkeiten sind ziemlich beeindruckend! Ich glaube nicht, einen Tinker schon einmal in Aktion erlebt zu haben. Wie dem auch sei, geh durch das offene Tor, überquere den Fluss und betritt das Zentrum des Systems! Finde den Grund für die Störung und behebe sie. Wir alle zählen<br/>auf dich!
+52	Bubble After Dialogue	Reach the other side of the river and repair the security system!	Erreiche die andere Seite des Flusses und repariere das Sicherheitssystem!

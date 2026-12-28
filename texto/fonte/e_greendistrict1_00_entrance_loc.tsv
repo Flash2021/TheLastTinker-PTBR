@@ -1,0 +1,19 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		G-go away! I'm warning you, I-I know Green Fu!	G-geh weg! Ich warne dich, ich kann Grün-Fu!
+1		Remember you can throw colors by holding <throwmode/>.	Denk daran, dass du mit Farben werfen kannst, indem du <throwmode/> gedrückt hältst.
+2		This used to be the safest district in Colortown!	Das war einst der sicherste Bezirk von ganz Farbstadt!
+3		And now we're locked out and a savage ape has come to eat us.	Und jetzt sind wir ausgesperrt und ein wilder Affe will uns fressen.
+4		Use <red/> on Biggs to make him stomp on this button.	Setze bei Biggs <red/> ein, damit er auf diesen Knopf stampft.
+5		So, let's look for Doc Brown.	Dann wollen wir mal nach Doc Brown suchen.
+6		No no no, go away! Intruder! Help!	Nein, nein, nein! Geh weg! Eindringling! Hilfe!
+7		Look at those cracks in the wall! It looks unstable.	Sieh dir diese Risse in der Mauer an! Sie sieht instabil aus.
+8		Y-you destroyed my hiding place! Now the Bleakies will get me!	D-du hast mein Versteck zerstört! Jetzt werden mich die Bleichies erwischen!
+9		How did you get in here? D-don't come any closer!	Wie seid ihr hier hereingekommen? K-kommt ja nicht näher!
+10		The security system locked us out of our own homes!	Das Sicherheitssystem hat uns aus unseren eigenen Häusern ausgesperrt!
+#	Announcers		
+11	Quest	Find a way into the Green District.	Finde einen Weg in den Grünen Bezirk.
+12	Quest	Find Doc Brown	Finde Doc Brown.
+#	Dialogue 0		
+13	Main_Sheep	Look at these guys...	Sieh dir diese Typen an …
+14	Main_Sheep	They grew a shield...<br/>You should try that hard punch Brik gave you.	Sie haben jetzt Schilde … Du solltest diesen harten Schlag ausprobieren, den Brik dir<br/>gegeben hat.

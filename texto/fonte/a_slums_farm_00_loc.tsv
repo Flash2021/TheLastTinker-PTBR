@@ -1,0 +1,141 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		They look so cool, but what's stopping them from tipping over?	Sie sehen so cool aus. Aber wie kommt es, dass sie nicht umfallen?
+1		The sun's in a good mood today.	Die Sonne hat heute gute Laune.
+2		Sometimes all you have to do is relax.	Manchmal muss man einfach nur entspannen.
+3		Be gone, lowly peasant... ha ha, just kidding.	Hinfort mit dir, ärmliches Bäuerlein … Haha, ich mach nur Spaß.
+4		Y-You did it! You are so cool!	D-du hast es geschafft! Du bist so cool!
+5		The final punch in a combo attack inflicts extra damage.	Der letzte Schlag bei einem Komboangriff fügt zusätzlichen Schaden zu.
+6		Press <use/> to activate switches.	Drücke <use/>, um Schalter zu aktivieren.
+7		Go and join the others so I can start the workshop.	Geh zu den anderen, damit ich mit dem Workshop beginnen kann.
+8		Oh dear... this could take a while, Koru.	Oje … Das könnte eine Weile dauern, Koru.
+9		There he is! Now press <whistle/> to whistle for him.	Da ist er! Drücke jetzt <whistle/>, um nach ihm zu pfeifen.
+10		Place Biggs under the large flower and hit the switch.	Platziere Biggs unter der großen Blume und drücke den Schalter.
+11		You get health from crates and barrels.	Gesundheitskristalle findest du in Kisten und Fässern.
+12		You go and activate the next bunch of beds and I'll take care of these spikes.	Geh du los und aktiviere die nächsten paar Beete. Ich kümmere mich um diese Dornen.
+13		You've done enough dodging, Koru. Good job.	Du bist genug ausgewichen, Koru. Gute Arbeit.
+14		Remember: <run/> and <move/> to jump onto the cargo rail!	Denk daran: <run/> und <move/>, um auf die Transportschiene zu springen!
+15		Hold <run/> and <move/> to jump onto the cargo rail!	Halte <run/> und <move/> gedrückt, um auf die Transportschiene zu springen!
+16		Now let's visit Brik's fighting workshop!	Lass uns jetzt Briks Kampfworkshop besuchen!
+17		Don't forget Biggs. We'll need him.	Vergiss Biggs nicht. Wir werden ihn brauchen.
+18		Step into the center of the ring when you're ready.	Tritt in die Mitte des Ringes, wenn du bereit bist.
+19		Is that you, boy? I'm back here!	Bist du das, Kleiner? Ich bin hier hinten!
+20		Press <whistle/> once to mark a spot.	Drücke <whistle/> ein Mal, um eine Stelle zu markieren.
+21		Dodge towards your target and press <red/>.	Weiche in Richtung deines Ziels aus und drücke sofort <red/>.
+22		Use <whistle/> to make Biggs step on all the mushroom beds.	Bringe Biggs mit <whistle/> dazu, auf alle Pilzbeete zu treten.
+23		You can also hold <whistle/> to make Biggs follow you.	Du kannst <whistle/> auch gedrückt halten, damit Biggs dir folgt.
+24		You know the rules Koru, no fighting without doing some preparation.	Du kennst die Regeln, Koru: Kein Kampf ohne die nötige Vorbereitung.
+25		Lots of people are using the cargo rail today.	Die Transportschiene wird heute von vielen Leuten benutzt.
+26		<run/> or <dodge/> will get you across.	Mit <run/> oder <dodge/> gelangst du auf die andere Seite.
+27		Just a few beds and one more blasted bush left.	Es sind nur noch ein paar Beete und ein verflixter Busch übrig.
+28		Use both <move/> and <dodge/> to dodge in any direction.	Nutze <move/> und <dodge/>, um in eine beliebige Richtung auszuweichen.
+29		Can't you be depressed somewhere else?!	Könnt ihr nicht irgendwo anders niedergeschlagen sein?!
+30		Hit <red/> repeatedly to perform combo attacks.	Drücke wiederholt <red/>, um Komboangriffe auszuführen.
+31		Hit each of them at least once, but never the same one twice in a row!	Triff jede von ihnen mindestens einmal, aber keine zweimal hintereinander!
+32		WHAT?! 15 HITS! ARE YOU KIDDING ME?!	WAS?! 15 TREFFER! MACHST DU WITZE?!
+#	Announcers		
+33	Quest	Exercise and practice (0/3)	Training und Übungen (0/3)
+34	Normal	Round 2	Runde 2
+35	Quest	Learn from Muddy.	Lerne von Muddy.
+36	Quest	Dodge attacks landed (<counter=3>)	Erzielte Ausweichangriffe (<counter=3>)
+37	Quest	Show them what you're made of!	Zeig ihnen, was in dir steckt!
+38	Quest	Exercises completed (<counter=3>)	Abgeschlossene Übungen (<counter=3>)
+39	Quest	Attend the fighting workshop (press <tutorial/> to view the marker).	Nimm am Kampfworkshop teil. (Drücke <tutorial/>, um die Markierung anzuzeigen.)
+40	Normal	Combo training completed.	Komboangrifftraining abgeschlossen.
+41	Quest	Press the switch on an activated mushroom bed.	Drücke den Schalter auf einem aktivierten Pilzbeet.
+42	Normal	Punch bag training completed!	Boxsack-Training abgeschlossen!
+43	Normal	Round 1	Runde 1
+44	Quest	Find Muddy	Finde Muddy.
+45	Quest	Dodges executed (<counter=3>)	(<counter=3>) Male ausgewichen
+46	Quest	Step into the center of the ring.	Tritt in die Mitte des Ringes.
+47	Quest	Mushroom beds activated (<counter=4>)	(<counter=4>) Aktivierte Pilzbeete
+48	Quest	Group combo hits (<counter=5>)	(<counter=5>) Gruppenkombotreffer
+49	Quest	Go to the Mushroom Farm (press <tutorial/> to view the marker).	Geh zum Pilzhof. (Drücke <tutorial/>, um die Markierung anzuzeigen.)
+50	Quest	Earn 500 <colorcrystal/> (press <tutorial/> for the marker).	Verdiene 500 <colorcrystal/>. (Drücke für die Markierung <tutorial/>.)
+51	Quest	Hits (<counter=15>)	(<counter=15>) Treffer
+52	Normal	Tire exercise completed!	Reifenübung abgeschlossen!
+53	Quest	Find Muddy	Finde Muddy.
+54	Normal	Dodge training completed!	Ausweichtraining abgeschlossen!
+55	Quest	Enter the race!	Nimm am Rennen teil!
+56	Normal	Final Round	Letzte Runde
+57	Quest	Press the switch on an activated mushroom bed.	Drücke den Schalter auf einem aktivierten Pilzbeet.
+58	Normal	Punch bag exercise completed!	Boxsack-Übung abgeschlossen!
+59	Quest	Talk to Brik.	Sprich mit Brik.
+60	Quest	Visit the fighting workshop.	Besuche den Kampfworkshop.
+61	Quest	Find Muddy	Finde Muddy.
+62	Normal	Target dummy exercise completed!	Ziel-Übung abgeschlossen!
+63	Quest	Find Muddy	Finde Muddy.
+64	Quest	Talk to Muddy.	Sprich mit Muddy.
+65	Normal	Round 3	Runde 3
+#	Dialogue 0		
+66	NPC_Farmer	Here you go kid: 250 <colorcrystal/>.<br/>You've earned every crystal.	Bitteschön, Kleiner: 250 <colorcrystal/>. Du hast dir jeden einzelnen Kristall verdient.
+67	NPC_Farmer	You can have my old backpack too. It should help you carry all that money around, he he!	Du kannst auch noch meinen alten Rucksack haben. Mit ihm solltest du all das Geld leichter herumtragen können, hehe!
+68	NPC_Farmer	Thanks to you, I can take it<br/>easy harvesting those shrooms.<br/>Anyway, I guess you'll be heading off now, eh?	Dank dir kann ich die Pilzernte ganz in Ruhe angehen. Wie dem auch sei, du wirst jetzt wohl<br/>weiterziehen, was?
+69	Bubble After Dialogue	See you later at the race!	Wir sehen uns später beim Rennen!
+#	Dialogue 1		
+70	NPC_Farmer	Say hello to Bomber!	Sag Hallo zu Bomber!
+71	NPC_Farmer	Don't worry, he's still Biggs,<br/>but a little more compact.	Keine Sorge, das ist immer noch Biggs, nur<br/>etwas kompakter.
+72	NPC_Farmer	Working with the mushroom folk, you have to get used to crazy things like that.	Wenn man mit dem Pilzvolk zusammenarbeitet, muss man sich an solche verrückten Sachen gewöhnen.
+#	Dialogue 2		
+73	NPC_Farmer	Hey kid!<br/>What brings you two here?	Hey Kleiner! Was führt euch beide hierher?
+74	Main_Sheep	We'd like to earn some crystals, old geezer!<br/>Oh, and by the way<br/>the spike plants have grown back.	Wir möchten uns ein paar Kristalle verdienen, Alterchen! Ach, übrigens sind die dornigen Pflanzen wieder gewachsen.
+75	NPC_Farmer	Blast those things!<br/>... but that gives me an idea!<br/>Until now, you've only ever helped me harvesting shrooms. It's time I taught you something new.<br/>Let's see if we can find Biggs somewhere here.	Diese verfluchten Dinger! … Aber das bringt mich auf eine Idee! Bisher habt ihr mir nur dabei geholfen, Pilze zu ernten. Es wird Zeit, dass ich euch etwas Neues beibringe. Mal sehen, ob wir Biggs hier irgendwo finden können.
+#	Dialogue 3		
+76	NPC_CombatTeacher	Try countering incoming blows.<br/>Hit your opponents before they attack.	Versuche, Schläge zu kontern. Triff deine Gegner, bevor sie angreifen.
+#	Dialogue 4		
+77	NPC_Normal_1	Koru! You here to do some dodging?<br/>OK then, show me what you can do.<br/>First, I want to see 3 practice dodges.<br/>Use both <move/> and <dodge/> to dodge in any direction.	Koru! Bist du hier, um Ausweichen zu üben? Na gut, dann zeig mir mal, was du kannst. Zuerst will ich dich dreimal zur Übung ausweichen sehen. Nutze <move/> und <dodge/>, um in eine beliebige<br/>Richtung auszuweichen.
+#	Dialogue 5		
+78	NPC_Farmer	Well, it looks like Biggs was a little too heavy for the old bridge. Whistling won't do any good here, but don't worry.	Sieht so aus, als ob Biggs etwas zu schwer für die alte Brücke war. Pfeifen wird hier nichts nützen, aber keine Sorge.
+79	NPC_Farmer	Biggs has a special connection<br/>to all beds he has activated.<br/>Go and press the switch<br/>on one of the beds we did earlier.	Biggs hat eine besondere Verbindung mit allen Beeten, die er aktiviert hat. Geh und drücke den Schalter auf einem der Beete, die wir vorhin aktiviert haben.
+80	Bubble After Dialogue	 Go and press the switch on one of the beds we did earlier.	 Geh und drücke den Schalter auf einem der Beete, die wir vorhin aktiviert haben.
+#	Dialogue 6		
+81	NPC_Farmer	OK kid, this is where it gets a little tricky.	Okay, Kleiner, hier wird es etwas knifflig.
+82	NPC_Farmer	The problem is that Biggs is too large for those low arches.<br/>The darn things keep sinking in the water.	Das Problem ist, dass Biggs für diese niedrigen Bögen zu groß ist. Die verfluchten Dinger versinken ständig im Wasser.
+83	NPC_Farmer	Anyhow, we need to shrink him a little.	Jedenfalls müssen wir ihn ein wenig schrumpfen.
+#	Dialogue 7		
+84	NPC_Farmer	Good job, kid! You're a natural!<br/>One last batch and we're done.	Gute Arbeit, Kleiner! Du bist ein Naturtalent! Noch eine letzte Fuhre, dann sind wir fertig.
+#	Dialogue 8		
+85	Main_Sheep	Hey Biggs!<br/> Can you show us where Muddy is?	Hey Biggs! Kannst du uns zeigen, wo Muddy ist?
+#	Dialogue 9		
+86	NPC_Farmer	You did it, kid! And boy, you were fast!	Du hast es geschafft, Kleiner! Und du warst wirklich schnell, alle Achtung!
+87	NPC_Farmer	I think you've earned yourself a little bonus today.	Ich glaube, du hast dir heute einen kleinen<br/>Bonus verdient.
+88	NPC_Farmer	Meet me by the patio so I can pay you.	Triff mich bei der Veranda, damit ich dich<br/>bezahlen kann.
+#	Dialogue 10		
+89	NPC_CombatTeacher	You're a real piece of work, kid. I guess there's nothing more I can teach you.	Du bist echt ein beeindruckendes Kerlchen, Kleiner. Ich schätze, es gibt nichts mehr, was ich dir beibringen könnte.
+90	NPC_CombatTeacher	Here's 250 <colorcrystal/> for showing the others what real fighting is. Also, take these!	Hier hast du 250 <colorcrystal/> dafür, dass du den anderen gezeigt hast, was wahre Kampfkunst ist. Und nimm auch noch die hier!
+91	NPC_CombatTeacher	These gloves prove that you've learned your skills from me.	Diese Handschuhe beweisen, dass ich dich<br/>ausgebildet habe.
+92	NPC_CombatTeacher	You're ready to use your skills on the street now. Protect yourself and others. Never lose your temper. Now go and show those bullies a thing or two!	Du bist jetzt bereit, deine Fähigkeiten auf der Straße einzusetzen. Schütze dich und andere. Bewahre stets einen kühlen Kopf. Geh jetzt und zeig diesen fiesen Typen, wo der Hammer hängt!
+#	Dialogue 11		
+93	NPC_CombatTeacher	You're ready to face more opponents. Keep dodging: <dodge/>! Use the dodge punch: <dodge/> then <red/>!	Du bist bereit, es mit mehreren Gegnern aufzunehmen. Weiche aus: <dodge/>! Nutze den Ausweichschlag: <dodge/>, dann <red/>!
+#	Dialogue 12		
+94	NPC_CombatTeacher	Koru! I was hoping you'd come.<br/>The others are waiting inside.	Koru! Ich hatte gehofft, dass du kommst. Die anderen warten drinnen.
+#	Dialogue 13		
+95	NPC_CombatTeacher	All right people, listen up!<br/>We all know Koru is the best fighter here.<br/>Let's give him a bit of a challenge today!<br/>You'll be fighting him in groups.<br/>Koru, show them what you're made of!	Also gut, Leute, hört mal her! Wir alle wissen, dass Koru der beste Kämpfer ist, den wir hier haben. Heute wollen wir ihn mal ein wenig herausfordern! Ihr werdet in Gruppen gegen ihn kämpfen. Koru, zeig ihnen, was in dir steckt!
+#	Dialogue 14		
+96	NPC_Farmer	Good job, kid.	Gute Arbeit, Kleiner.
+97	NPC_Farmer	Now, you see all those mushroom beds around here?	Also, siehst du all diese Pilzbeete hier?
+98	NPC_Farmer	They start glowing when old Biggs here<br/>stands on them.	Sie fangen an zu leuchten, wenn der alte Biggs hier auf ihnen steht.
+99	NPC_Farmer	So this is what we're going to do.<br/>I'm going to cut down those good-for-nothing weeds while you practice with Biggs and activate all those mushroom beds.	Das ist der Plan: Ich werde all das nutzlose Unkraut mähen, während du mit Biggs trainierst und all die Pilzbeete aktivierst.
+#	Dialogue 15		
+100	NPC_Farmer	Not bad for a first try.<br/>We'll leave the beds like that. I'll harvest the shrooms later.<br/>Now, on to the next bunch.	Gar nicht schlecht für einen ersten Versuch. Wir werden die Beete so belassen. Ich werde die Pilze später ernten. Nun weiter zu den nächsten Beeten.
+#	Dialogue 16		
+101	NPC_CombatTeacher	Monitor your health closely.<br/>Collect health crystals <healthpickup/> if you need them.<br/>Final round Koru, so give it all you've got!	Achte gut auf deine Gesundheit. Sammle Gesundheitskristalle <healthpickup/> ein, wenn du welche brauchst. Letzte Runde, Koru, also gib alles!
+#	Dialogue 17		
+102	NPC_CombatTeacher	It looks like you're ready for the fight, Koru! I've something special planned for you this time. Step into the center of the ring when you're ready.	Du scheinst bereit für den Kampf zu sein, Koru! Dieses Mal habe ich etwas Besonderes für dich geplant. Tritt in die Mitte des Ringes, wenn du bereit bist.
+#	Dialogue 18		
+103	NPC_Normal_1	How do you do it, Koru?<br/>I can't even get half that far!	Wie machst du das nur, Koru? Ich komme nicht einmal halb so weit!
+104	NPC_Normal_1	OK, uh, now it's time for dodge punch practice.	Okay, äh, jetzt ist es Zeit, Ausweichschläge<br/>zu üben.
+105	NPC_Normal_1	You know the drill, of course.<br/>Choose a target and show me 3 dodge punches.<br/>Dodge towards your target and press <red/>.	Natürlich weißt du, wie's läuft. Wähle ein Ziel und zeig mir drei Ausweichschläge. Weiche in Richtung deines Ziels aus und drücke sofort <red/>.
+#	Dialogue 19		
+106	NPC_CombatTeacher	Hey Koru!<br/>You're on your way to the farm, I presume.<br/>I'm doing another fighting workshop today.	Hey Koru! Du bist auf dem Weg zum Pilzhof, nehme ich an. Ich halte heute wieder einen<br/>Kampfworkshop ab.
+107	NPC_CombatTeacher	If you'd like to join, it's the same place as usual.<br/>Just use the cargo rail up at the station.	Falls du mitmachen möchtest, findest du ihn am üblichen Ort. Benutze einfach die Transportschiene oben am Bahnhof.
+#	Dialogue 20		
+108	NPC_CombatTeacher	There's more of you every day! It's good to know people are willing to stand up against the bullies from the Red District.	Jeden Tag kommen mehr von euch! Es ist schön zu wissen, dass die Leute bereit sind, den Schlägern des Roten Bezirks zu trotzen.
+109	NPC_CombatTeacher	All right everyone, let's limber up. Make sure you go through all the exercises. No skipping!	Also gut, Leute, wärmen wir uns auf. Geht auch ja alle Übungen durch. Hier wird nichts ausgelassen!
+110	NPC_CombatTeacher	Let's go, people!	Also los, Leute!
+#	Dialogue 21		
+111	NPC_Normal_1	Oh... h-h-h-hello.<br/>I-I'm new here.<br/>You're K-Koru, right?<br/>Can you h-help me figure out this t-test?	Oh … H-h-h-hallo. I-ich bin neu hier. Du bist K-Koru, stimmt's? Kannst du mir h-helfen, diesen T-Test<br/>zu verstehen?
+112	NPC_Normal_1	I-I think Brik said:<br/>Do a five-hit combo, hit every dummy at least once, but never hit one twice in a row.<br/>I'm so confused...<br/>M-Maybe you can do it?	I-ich glaube, Brik sagte: Führe einen Komboangriff mit fünf Schlägen aus. Triff jede Übungspuppe mindestens einmal, aber triff keine zweimal hintereinander. Ich bin so verwirrt … V-vielleicht kannst du es schaffen?
+#	Dialogue 22		
+113	NPC_Normal_1	Koru? Is that you?!<br/>Guess what, I've set up a new record!<br/>14 hits in a row!<br/>Impressed? Good!<br/>I dare you to beat that.	Koru? Bist du das?! Stell dir vor, ich habe einen neuen Rekord aufgestellt! 14 Treffer hintereinander! Beeindruckt dich das? Gut! Ich wette, du kannst meinen Rekord nicht schlagen.
+114	NPC_Normal_1	Now go to your bag.<br/>Hit <red/> repeatedly to perform combos.	Geh jetzt zu deinem Boxsack. Drücke wiederholt <red/>, um Komboangriffe auszuführen.

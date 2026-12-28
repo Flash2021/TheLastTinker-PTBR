@@ -1,0 +1,24 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		Go Bolzo! Nobody beats the Reds!	Los, Bolzo! Niemand schlägt die Roten!
+1		Koru! This way!	Koru! Hier entlang!
+2		Press <dodge/> to jump!	Drücke <dodge/>, um zu springen!
+3		Quick! Let's take this cargo rail!	Schnell! Lass uns diese Transportschiene nehmen!
+#	Announcers		
+4	Quest	Win the race!	Gewinne das Rennen!
+#	Dialogue 0		
+5	NPC_Normal_1	And the winner of the 295th Colortown Canal Runner Championship is...<br/>Bolzo!	Und der Gewinner der 295. Farbstädter Kanalläufer-Meisterschaft ist ... Bolzo!
+6	NPC_Bolzo	Yeah! No one beats the Reds!<br/>Now hand over that prize money!	Jawohl! Niemand schlägt die Roten! Und jetzt her mit dem Preisgeld!
+7	Main_Sheep	Ahem!	Ähem!
+8	Main_Sheep	You really don't want to give that cheat anything!	Diesem Betrüger wollt ihr bestimmt nichts geben!
+9	NPC_Bolzo	What's wrong, wool sack? Can't you handle the fact that I'm better than you?	Was ist los, Wollsack? Kommst du nicht damit klar, dass ich besser bin als ihr?
+10	Main_Sheep	You slimeball!<br/>You sabotaged the race!<br/>Just because you were afraid<br/>we'd kick your scaly butt!	Du widerlicher Kerl! Du hast das Rennen sabotiert! Nur weil du Angst hattest, dass wir dir in deinen schuppigen Hintern treten!
+11	Main_Sheep	Which is usually pretty easy!	Was sonst kein Problem ist!
+12	NPC_Bolzo	You little... !	Du kleiner … !
+13	NPC_Normal_1	Bolzo, what is he talking about?	Bolzo, wovon redet er?
+14	Main_Sheep	I'm saying this guy should be disqualified!	Ich sage, dass dieser Typ disqualifiziert werden sollte!
+15	NPC_Bolzo	That's it!<br/>Take that stupid prize for all I care!	Jetzt reicht's! Nehmt diesen blöden Preis, ist mir doch egal!
+16	NPC_Bolzo	But I won't forget this.<br/>You two can count on that.	Aber das werde ich nicht vergessen. Darauf könnt ihr zwei euch verlassen.
+17	NPC_Normal_1	I don't understand.<br/>Why do these things always get<br/>out of hand so easily in this city?	Ich verstehe das nicht. Warum laufen solche Dinge in dieser Stadt immer so leicht aus<br/>dem Ruder?
+18	NPC_Normal_1	I'm sorry you two, but I think it<br/>would be best to cancel the after-race party.	Tut mir leid, ihr beiden, aber ich denke, es wäre das Beste, die Party nach dem Rennen abzusagen.
+19	Main_Sheep	Well, so much for free drinks and lovely food.<br/>Let's get out of here, Koru.<br/>I must clear my head.	Nun, so viel zu gratis Getränken und leckerem Essen. Lass uns verschwinden, Koru. Ich muss wieder einen klaren Kopf bekommen.

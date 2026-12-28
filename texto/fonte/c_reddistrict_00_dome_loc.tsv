@@ -1,0 +1,79 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		Where am I?	Wo bin ich?
+1		This way!	Hier entlang!
+2		Whoa! These guys can shoot!	Hoppla! Diese Jungs können ja schießen!
+3		Jump down here!	Spring hier herunter!
+4		Let's follow Bolzo and his guys!	Lass uns Bolzo und seinen Jungs folgen!
+5		Show them the power of strength by pressing <red/>.	Zeig ihnen die Macht der Stärke, indem du <red/> drückst.
+6		Why are my pants wet?	Warum ist meine Hose nass?
+7		Did someone punch me in the face?	Hat mich einer ins Gesicht geschlagen?
+8		Down here!	Hier unten!
+9		Go and punch those shooters!	Geh und verpass diesen Schießern eine!
+#	Announcers		
+10	Quest	Talk to Bolzo.	Sprich mit Bolzo.
+11	Quest	Colorize Bolzo's friends.	Färbe Bolzos Freunde ein.
+12	Quest	Reach Bolzo and his gang.	Erreiche Bolzo und seine Bande.
+13	Quest	Defeat the bleak spawner.	Besiege den Bleichspucker.
+14	Quest	Find a way to the Red Spirit.	Finde einen Weg zum Roten Geist.
+15	Quest	Defeat the shooters (<counter=6>).	Besiege die Schießer (<counter=6>).
+16	Quest	Follow the symbols.	Folge den Zeichen.
+17	Quest	Leave the dome.	Verlasse den Tempel.
+#	Dialogue 0		
+18	Main_Sheep	The Red Dome.<br/>Whoever painted these symbols wanted us to come here.<br/>Hey, what's that over there?	Der Rote Tempel. Wer auch immer diese Zeichen gemalt hat, wollte, dass wir hierher kommen. Hey, was ist denn das dort drüben?
+19	Main_Sheep	Bolzo and his gang...<br/>Looks like they're in bad shape.<br/>You think we should meet up with them?<br/>They might be slimeballs, but still...	Bolzo und seine Bande … Sie scheinen in schlechter Verfassung zu sein. Meinst du, wir sollten zu ihnen gehen? Sie sind vielleicht widerliche Kerle,<br/>aber trotzdem …
+20	Main_Sheep	I wonder why they came here anyway.<br/>Let's find out, OK?	Ich frage mich, warum sie überhaupt hierher gekommen sind. Lass es uns herausfinden, ja?
+#	Dialogue 1		
+21	NPC_Bolzo	Not bad, ape face.<br/>A little beating didn't hurt them either.<br/>Now before we can get out of here,<br/>you must deal with<br/>a bunch of those annoying shooters.<br/>They're the reason we got trapped in the first place.<br/>I say you pay them a visit.<br/>And throw in a few punches while you're there!	Nicht schlecht, Affengesicht. Eine kleine Tracht Prügel hat ihnen auch nicht geschadet. Bevor wir von hier verschwinden können, musst du dich um ein paar dieser nervigen Schießern kümmern. Sie sind der eigentliche Grund, warum wir hier gefangen wurden. Ich meine, du solltest ihnen einen Besuch abstatten. Und teil auch ein paar Schläge aus, während du dort bist!
+#	Dialogue 2		
+22	NPC_Bolzo	Whatever you did, that slime sure didn't like it. You just forgot about one thing...	Was auch immer du gemacht hast, dem Schleim hat es nicht gefallen. Du hast nur eine Sache vergessen …
+23	NPC_Bolzo	My buddies are still frozen!<br/>Do something about it!	Meine Kumpel sind immer noch steifgefroren! Tu etwas dagegen!
+24	Bubble After Dialogue	You're not getting through here until my buddies are healed!	Du kommst hier erst durch, wenn meine Kumpel geheilt sind!
+#	Dialogue 3		
+25	NPC_Bolzo	Ape face?<br/>What are you doing here?<br/>No wait, I don't really care.<br/>Did you see what happened to my friends?	Affengesicht? Was machst du denn hier? Nein, warte, das will ich eigentlich gar nicht wissen. Hast du gesehen, was mit meinen Freunden<br/>passiert ist?
+26	NPC_Bolzo	We came here to ask the Red Spirit for help. He doesn't talk to us Red folks any more, but I figured we had to try, you know?	Wir sind hierher gekommen, um den Roten Geist um Hilfe zu bitten. Er spricht nicht mehr mit uns Roten, aber ich dachte, wir müssen es wenigstens versuchen, verstehst du?
+27	NPC_Bolzo	It doesn't matter now, I can't leave my guys like this. Go up to the shrine if you can make it! But if the Red Spirit helps you... Just don't forget about us, OK?	Aber das ist jetzt egal. Ich kann meine Jungs nicht so lassen. Geh zum Schrein hinauf, falls du es schaffst! Aber wenn dir der Rote Geist hilft … Vergiss uns einfach nicht, okay?
+#	Dialogue 4		
+28	Spirit_Red	THERE YOU ARE!!!	DA SEID IHR JA!!!
+29	Spirit_Red	Sorry...<br/>I mean... there you are.<br/> I'm glad you followed my symbols like I said.	Entschuldigung … Ich meine … da seid ihr ja. Ich bin froh, dass ihr meinen Zeichen gefolgt seid, wie ich es euch gesagt habe.
+30	Spirit_Red	VERY GLAD!!	SEHR FROH!!
+31	Spirit_Red	Sorry, it always bursts out of me.<br/> Although I live in this relaxing temple...	Entschuldigung, es geht immer mit mir durch. Obwohl ich in diesem entspannenden Tempel lebe …
+32	Spirit_Red	I'M CURRENTLY THE OPPOSITE OF WELL ADJUSTED!!!	BIN ICH GERADE ALLES ANDERE ALS AUSGEGLICHEN!!!
+33	Main_Sheep	Oookaayy...<br/>Well, can you tell us what's going on?<br/>Or why you led us here?	Oookaayy … Also, kannst du uns sagen, was geschieht? Oder warum du uns hierher<br/>geführt hast?
+34	Spirit_Red	I CAN!!!	DAS KANN ICH!!!
+35	Spirit_Red	Sorry... Well, first of all: the Bleakness is destroying the city.	Entschuldigung … Nun, zunächst einmal Folgendes: Die Bleiche zerstört die Stadt.
+36	Main_Sheep	The Bleakness?<br/>You mean that white stuff?	Die Bleiche? Meinst du dieses weiße Zeug?
+37	Spirit_Red	BOY, YOU'RE SMART!!!	MANN, BIST DU SCHLAU!!!
+38	Spirit_Red	Sorry, but yes. It's the most destructive force in Tinkerworld. If we don't stop it,<br/>Colortown will be destroyed.	Entschuldigung, aber ja, genau. Es ist die zerstörerischste Kraft von Tinkerworld. Wenn wir es nicht aufhalten, wird ganz Farbstadt zerstört werden.
+39	Main_Sheep	And how are we supposed to stop it?<br/>With a big mop?	Und wie sollen wir es aufhalten? Mit einem<br/>riesigen Wischmopp?
+40	Spirit_Red	You really don't know? Your friend there with the fancy hair...	Weißt du das wirklich nicht? Dein Freund hier mit der fetzigen Frisur …
+41	Spirit_Red	He's a Tinker!	Er ist ein Tinker!
+42	Main_Sheep	Huh... that's new. I guess you don't even know what that means, eh Koru?	Oh … das ist mir neu. Ich schätze, du weißt nicht einmal, was das bedeutet, stimmt's, Koru?
+43	Spirit_Red	Explain it later. There's more important stuff to contend with right now!	Erklär es ihm später. Jetzt müssen wir uns um wichtigere Dinge kümmern!
+44	Spirit_Red	Look at the state of my dome...	Seht nur, wie mein Tempel aussieht …
+45	Spirit_Red	And look at my veranda! One of those bleak spawners has made itself comfortable there.	Und seht euch nur meine Veranda an! Einer dieser Bleichspucker hat es sich hier gemütlich gemacht.
+46	Spirit_Red	You're a Tinker.<br/>That makes you capable of wielding my power.<br/>You can use it to fight the Bleakness.	Du bist ein Tinker. Dadurch bist du in der Lage, meine Macht zu nutzen. Du kannst sie dafür einsetzen, die Bleiche zu bekämpfen.
+47	Spirit_Red	THAT'S WHY I CALLED YOU HERE!!!	DESHALB HABE ICH DICH HIERHER GERUFEN!!!
+48	Spirit_Red	Sorry...	Entschuldigung …
+49	Spirit_Red	NAH SCREW IT!<br/> LET'S PUNCH SOME COLOR INTO THEIR FACES!!	ACH VERDAMMT, WAS SOLL'S! PRÜGELN WIR IHNEN ETWAS FARBE INS GESICHT!!!
+#	Dialogue 5		
+50	Spirit_Red	Now THIS is what a dome should look like.	Genau SO sollte ein Tempel aussehen.
+51	Main_Sheep	Amazing! All that color came out of that... thing?!	Unglaublich! Die ganze Farbe ist aus diesem …<br/>Ding gekommen?!
+52	Spirit_Red	OF COURSE IT DID!	NATÜRLICH IST SIE DAS!
+53	Spirit_Red	Sorry... but yes.<br/>All that drained color has to go somewhere.	Entschuldigung … aber ja, so ist es. All die entzogene Farbe muss irgendwo hin.
+54	Spirit_Red	When Koru here defeated that creature, the color it was holding was set free.	Als Koru hier diese Kreatur besiegte, wurde die Farbe freigesetzt, die sie festhielt.
+55	Main_Sheep	We saw a similar thing when the way to the Market District was blocked.	Wir haben etwas Ähnliches gesehen, als der Weg zum Marktbezirk blockiert war.
+56	Spirit_Red	WHAT?! WHY DIDN'T YOU SAY SO?!	WAS?! WARUM HABT IHR DAS NICHT<br/>GLEICH GESAGT?!
+57	Main_Sheep	But I was just...	Aber ich wollte gerade …
+58	Spirit_Red	There's no time to lose! Take that jump pad, it should take us close to the exit.	Wir haben keine Zeit zu verlieren! Benutzt dieses Sprungfeld, es sollte uns in die Nähe des<br/>Ausgangs bringen.
+59	Spirit_Red	MOVE!	NA LOS!
+#	Dialogue 6		
+60	Main_Sheep	The Red Dome.<br/>Whoever painted these symbols wanted us to come here.<br/>And look who's over there!	Der Rote Tempel. Wer auch immer diese Zeichen gemalt hat, wollte, dass wir hierher kommen. Und sieh mal, wer da drüben ist!
+61	Main_Sheep	Bolzo and his gang...<br/>It looks like they're in bad shape.<br/>Do you think we should go and see what's wrong with them?<br/>They may be slimeballs, but still...	Bolzo und seine Bande … Sie scheinen in schlechter Verfassung zu sein. Meinst du, wir sollten hingehen und nachsehen, was ihnen fehlt? Sie sind zwar widerliche Kerle,<br/>aber trotzdem …
+62	Main_Sheep	Let's see if we can get to them, OK?	Lass uns versuchen, sie zu erreichen, ja?
+#	Dialogue 7		
+63	NPC_Bolzo	You really did it, ape face! I guess there's something I have to do now. Listen up, I'll only say this once:<br/>...	Du hast es wirklich geschafft, Affengesicht! Ich schätze, es gibt da eine Sache, die ich jetzt tun muss. Sperr die Lauscher auf, ich sag das nur einmal: …
+64	NPC_Bolzo	Thanks... I owe you one.	Danke … Ich schulde dir was.
+65	NPC_Bolzo	OK guys,<br/>let's bust out of here and head for the Market District!	Okay, Jungs, lasst uns von hier verschwinden und zum Marktbezirk gehen!
+66	Main_Sheep	...	…
+67	Main_Sheep	Did that... Really just happen?	Ist das … gerade wirklich passiert?

@@ -1,0 +1,40 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		Help!	Hilfe!
+1		I-I'm hiding here until it's safe. Please leave.	I-ich verstecke mich hier, bis es sicher ist. Bitte geh weg.
+2		Head down to the canal! Follow the ropes!	Geh runter zum Kanal! Folge den Seilen!
+3		Up here!	Hier oben!
+4		What's happening to the tower?	Was geschieht mit dem Turm?
+5		HELP!	HILFE!
+6		Oh boy, there goes our hideout ...	Auweia, so viel zu unserem Versteck …
+7		What IS this white stuff?	Was ist das bloß für ein weißes Zeug?
+8		The gate is on the other side!	Das Tor ist auf der anderen Seite!
+9		You'll have to jump down!	Du wirst runter springen müssen!
+10		Use the cargo rail! You're almost there!	Benutze die Transportschiene! Du bist fast da!
+11		Look at this place! It's just... gone!	Sieh dir nur diesen Ort an! Er ist einfach ... verschwunden!
+12		This way! Across the ruined houses!	Hier entlang! Durch die zerstörten Häuser!
+13		Hey, this is the old gate to the Red District!	Hey, das ist das alte Tor zum Roten Bezirk!
+#	Announcers		
+14	Quest	Escape from the Outer District.	Entkomme aus dem Außenbezirk.
+15	Quest	Let's get out of here!	Lass uns von hier verschwinden!
+#	Dialogue 0		
+16	NPC_Normal_1	W-what's happening?<br/>Where did all the color go?<br/>Why has everything turned so... bleak?	W-was ist los? Wo ist all die Farbe hin? Warum ist plötzlich alles so … bleich?
+17	Bubble After Dialogue	I... I don't know what to do!	Ich … Ich weiß nicht, was ich tun soll!
+#	Dialogue 1		
+18	Main_Sheep	What's happening? Koru, let's get out of here! NOW!	Was geschieht da? Koru, lass uns von hier verschwinden! SOFORT!
+#	Dialogue 2		
+19	NPC_Normal_1	Be careful in this area.	Nimm dich in dieser Gegend in Acht.
+20	NPC_Normal_1	Those little white monsters over there will attack you on sight, and you can't hurt them.	Diese kleinen weißen Monster dort drüben werden dich angreifen, sobald sie dich sehen, und du kannst ihnen nichts tun.
+21	Bubble After Dialogue	There's more of them further back, so be careful!	Weiter hinten sind noch mehr von ihnen, also sei vorsichtig!
+#	Dialogue 3		
+22	NPC_Normal_1	Koru, you made it! I saw your hideout getting hit by that slime, and I thought...	Koru, du hast es geschafft! Ich sah, wie dein Versteck von diesem Schleim getroffen wurde, und dachte ...
+23	Main_Sheep	It's good to see you too. Have you any idea what's going on?	Es ist auch schön, dich zu sehen. Hast du eine Ahnung, was hier vor sich geht?
+24	NPC_Normal_1	The only thing I know is that it's not safe here. Everyone is heading for the Market District. The whole city will be gathering there.	Ich weiß nur, dass es hier nicht sicher ist. Alle sind auf dem Weg zum Marktbezirk. Die ganze Stadt wird dort zusammenkommen.
+25	NPC_Normal_1	I'll stay behind with some volunteers and show everyone the way to go. Keep a lookout for them and for people who need help.	Ich werde mit ein paar Freiwilligen zurückbleiben und den Leuten den Weg erklären. Haltet die Augen nach ihnen offen und auch nach Leuten, die<br/>Hilfe brauchen.
+26	Main_Sheep	Gotcha!	Alles klar!
+27	NPC_Normal_1	Good luck!	Viel Glück!
+28	Bubble After Dialogue	Now head for the Market District.	Begib dich nun zum Marktbezirk.
+#	Dialogue 4		
+29	NPC_Normal_1	T-Thank you.<br/>We were trapped by these falling crates<br/>and now my friend is...<br/>I have to get out of here.	D-danke. Wir wurden von diesen herabfallenden Kisten eingeschlossen und jetzt ist mein Freund… Ich muss hier weg.
+#	Dialogue 5		
+30	NPC_Normal_1	Thank you! Follow me, I know the way!	Vielen Dank! Folgt mir, ich kenne den Weg!

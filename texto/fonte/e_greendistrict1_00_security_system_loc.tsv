@@ -1,0 +1,17 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		Press <dodge/> and <move/> to jump from one rail to another.	Drücke <dodge/> und <move/>, um von einer Schiene zur anderen zu springen.
+1		This is Snail. Octagon, do you read me?	Hier spricht Snail. Oktagon, bitte kommen.
+#	Announcers		
+2	Quest	Get rid of the Bleakness.	Vertreibe die Bleiche.
+3	Quest	Open the gate to the security system	Öffne das Tor zum Sicherheitssystem.
+4	Quest	Enter the Dome	Betritt den Tempel.
+5	Quest	Go to the security system	Geh zum Sicherheitssystem.
+6	Quest	Find Dr. Brown	Finde Doc Brown.
+#	Dialogue 0		
+7	NPC_DocBrown	Intruder, thank you!<br/>Sorry! I tried to kill you several times.<br/>It's simply what I'm used to doing.<br/>Anyway, I must ask you to leave the<br/>security system immediately!	Eindringling, ich danke dir! Tut mir leid! Ich habe mehrmals versucht, dich umzubringen! Ich bin es einfach gewohnt, so etwas zu tun! Jedenfalls muss ich dich bitten, das Sicherheitssystem umgehend<br/>zu verlassen!
+#	Dialogue 1		
+8	NPC_DocBrown	Sir, you are awesome!<br/>You did the unthinkable!<br/>The Green citizens and I thank you!	Junger Mann, du bist toll! Du hast das Undenkbare geschafft! Die Grünen Bewohner und ich danken dir!
+9	NPC_DocBrown	Now the security system isn't blocking the way to the dome any more.	Jetzt blockiert das Sicherheitssystem nicht länger den Weg zum Tempel.
+10	NPC_DocBrown	Use this jump pad to access the cargo rails.<br/>They will take you to the Dome.<br/>I will now initiate the evacuation of<br/>the Green District and meet you up ahead!	Nutze dieses Sprungfeld, um zu den Transportschienen zu gelangen. Sie werden dich zum Tempel bringen. Ich werde jetzt die Evakuierung des Grünen Bezirks einleiten und dich weiter vorne wieder treffen!
+11	Bubble After Dialogue	Use this jump pad to access the cargo rails.	Nutze dieses Sprungfeld, um zu den Transportschienen zu gelangen.

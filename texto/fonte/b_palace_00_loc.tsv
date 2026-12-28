@@ -1,0 +1,79 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		Blue harbor. Proud of its many cannons.	Der Blaue Hafen. Stolz auf seine vielen Kanonen.
+1		Where's Purple?	Wo ist Lila?
+2		The Tower of Colortown. This is the building we're in.	Der Turm von Farbstadt. In diesem Gebäude befinden wir uns.
+3		In the Green District they grind crystals into colored dust.	Im Grünen Bezirk werden Kristalle zu farbigem Staub zermahlen.
+4		... I don't know what to say.	… Ich weiß nicht, was ich sagen soll.
+5		Market District. Cultural hub of Colortown.	Der Marktbezirk. Das kulturelle Zentrum von Farbstadt.
+6		A study of wild creatures. Nice colors...	Eine Studie wilder Kreaturen. Schöne Farben …
+7		General Bluebeard. His son is head of the Blue District.	General Blaubart. Sein Sohn ist der Leiter des Blauen Bezirks.
+8		We ship colors to everywhere in Tinkerworld!	Wir liefern Farben an alle Orte von Tinkerworld!
+9		A self-portrait of Rob Boss, the greatest painter in Tinkerworld.	Ein Selbstporträt von Rob Boss, dem größten Maler von Tinkerworld.
+10		It's been a long time since we were last gathered here.	Es ist lange her, seit wir zuletzt hier zusammengekommen sind.
+11		Hey, the curtains are slightly open!	Hey, die Vorhänge sind leicht geöffnet!
+12		Well, it's this room! And the curtains are open...	Nun, das ist dieser Raum! Und die Vorhänge sind geöffnet …
+13		Red Dome. The largest color factory in Colortown.	Der Rote Tempel. Die größte Farbfabrik in ganz Farbstadt.
+14		In the Red District, they process dust into different colors.	Im Roten Bezirk wird Staub zu unterschiedlichen Farben verarbeitet.
+15		At least the sun is always having a good time.	Wenigstens die Sonne hat immer ihren Spaß.
+16		There's Blue! Go on, touch the painting!	Da ist Blau! Los, berühre das Gemälde!
+17		Even the sun needs to sleep, you know.	Selbst die Sonne braucht ihren Schlaf.
+18		Maybe he's hiding behind them!	Vielleicht versteckt er sich hinter ihnen!
+19		The caves. They used to play great music there.	Die Höhlen. Dort wurde einst wunderbare Musik gespielt.
+20		Blue District. Here they refine and ship out our colors.	Der Blaue Bezirk. Hier werden unsere Farben verfeinert und versandt.
+21		The Blue citizens really like their cake.	Die Blauen Bürger essen wirklich für ihr Leben gern Kuchen.
+22		So, uh ... THIS is the Colortown Gallery?!	Äh … DAS also ist die Galerie von Farbstadt?!
+23		A dust shop. There are lots of those in the Green District.	Ein Staubladen. Im Grünen Bezirk gibt es sehr viele von ihnen.
+24		That's Red! Come on, touch the painting!	Das ist Rot! Komm schon, berühre das Gemälde!
+25		Green Dome. Green hides from everyone in there.	Der Grüne Tempel. Dort versteckt sich Grün vor allen.
+26		It's Green! Please touch the painting!	Das ist Grün! Bitte berühre das Gemälde!
+27		I bet he's in the gallery!	Ich wette, er ist in der Galerie!
+28		Doc Brown's test lab. I'm not sure whether that still exists.	Das Testlabor von Doc Brown. Ich bin mir nicht sicher, ob es das noch gibt.
+29		Blue Dome. Beautiful for some, depressing for others.	Der Blaue Tempel. Für manche wunderschön, für andere deprimierend.
+#	Announcers		
+30	Normal	GUARD: Who's making that noise?	WACHE: Wer veranstaltet diesen Lärm?
+31	Quest	Examine the huge painting.	Untersuche das riesige Gemälde.
+32	Quest	Find a way to open the curtains.	Finde eine Möglichkeit, die Vorhänge zu öffnen.
+33	Normal	GUARD: I see you!	WACHE: Ich sehe dich!
+34	Quest	Find the Purple Spirit.	Finde den Lila Geist.
+35	Quest	Reach the other side of the hall.	Erreiche die andere Seite der Halle.
+36	Quest	Recolor the painting of Colortown	Färbe das Gemälde von Farbstadt neu ein.
+37	Normal	Wrong Picture! Try again.	Falsches Bild! Versuche es erneut.
+38	Normal	Wrong Order! Start again.	Falsche Reihenfolge! Fang noch mal von vorne an.
+#	Dialogue 0		
+39	Spirit_Purple	We made it!<br/>This is the great gallery of Colortown!	Wir haben es geschafft! Das ist die große Galerie von Farbstadt!
+40	Spirit_Purple	The city's most important paintings<br/>are kept and displayed here.<br/>What we need is behind those big curtains!	Hier werden die wichtigsten Gemälde der Stadt aufbewahrt und ausgestellt. Das, was wir brauchen, befindet sich hinter diesen großen Vorhängen!
+41	Spirit_Purple	There's a trick to opening the curtains.<br/>We need to find the paintings<br/>of my three spirit siblings:	Es gibt einen Trick, mit dem man die Vorhänge öffnen kann. Wir müssen die Gemälde meiner drei Geistergeschwister finden:
+42	Spirit_Purple	The Red Spirit...	der Rote Geist …
+43	Spirit_Purple	... the Green Spirit...	… der Grüne Geist …
+44	Spirit_Purple	... and the Blue Spirit.	… und der Blaue Geist.
+45	Spirit_Purple	We have to touch all three in a particular order. There must be a clue around here that indicates the correct order. Keep your eyes peeled!	Wir müssen alle drei in einer bestimmten Reihenfolge berühren. Hier irgendwo muss es einen Hinweis geben, der die richtige Reihenfolge vorgibt. Halt die Augen offen!
+#	Dialogue 1		
+46	Spirit_Blue	What happened to this once beautiful and magnificent place?	Was ist mit diesem einst so schönen und prachtvollen Ort geschehen?
+47	Spirit_Green	This is exciting! We should explore<br/>each and every corner!	Wie aufregend! Wir sollten jeden Winkel erkunden!
+48	Spirit_Red	No way, no time for that! WE NEED TO FIND PURPLE! GO!	Auf gar keinen Fall, dafür haben wir keine Zeit! WIR MÜSSEN LILA FINDEN! LOS!
+#	Dialogue 2		
+49	Spirit_Bleak	You're back. And you've brought some old friends. That's good.	Du bist zurück. Und du hast auch ein paar alte Freunde mitgebracht. Wie schön.
+50	Spirit_Bleak	I'm going to destroy you all.	Ich werde euch alle vernichten.
+51	Main_Sheep	Purple! You have to stop!	Lila! Du musst damit aufhören!
+52	Spirit_Blue	This is madness!	Das ist doch Wahnsinn!
+53	Spirit_Green	Let's be friends again, OK?	Lass uns wieder Freunde sein, okay?
+54	Spirit_Red	Ready or not, we're coming in!	Wir kommen jetzt rein, ob du bereit bist oder nicht!
+55	Spirit_Bleak	Yes, come in. The last memories of Colortown will disappear for ever, along with you.	Ja, kommt herein. Die letzten Erinnerungen an Farbstadt werden für immer verschwinden, zusammen mit euch.
+#	Dialogue 3		
+56	Spirit_Purple	We're inside the Tower!<br/>Now we must get to the gallery.	Wir sind im Turm! Jetzt müssen wir zur<br/>Galerie gelangen.
+57	Spirit_Purple	It's that brightly lit room up on the balcony. We'll have to cut across the hall to get there.	Es ist der hell erleuchtete Raum oben auf der Empore. Wir werden durch die Halle gehen müssen, um dorthin zu gelangen.
+58	Spirit_Purple	The paintings here are extremely valuable, so the guards will roast any intruder they find.	Die Gemälde hier sind äußerst wertvoll, weshalb sich die Wachen jeden Eindringling vorknöpfen werden, den sie finden.
+59	Spirit_Purple	Don't let them spot you!	Pass auf, dass sie dich nicht entdecken!
+#	Dialogue 4		
+60	Spirit_Purple	Thank you Koru. I can do the rest myself.	Vielen Dank, Koru. Den Rest kann ich selbst erledigen.
+61	Spirit_Purple	I admit it wasn't fair using you like this.<br/>For what it's worth, I'm sorry. Goodbye, Koru.	Ich gebe zu, dass es ungerecht war, dich so auszunutzen. Es ändert wahrscheinlich nichts, aber es tut mir leid. Auf Wiedersehen, Koru.
+62	Spirit_Bleak	Well then, time to go to work. I will erase all Colortown from existence. As for you...	Nun denn, Zeit, an die Arbeit zu gehen. Ich werde ganz Farbstadt auslöschen. Und was dich angeht …
+63	Spirit_Bleak	Farewell, little Tinker. Now, on to the Tower.	Lebewohl, kleiner Tinker. Und jetzt weiter zum Turm.
+#	Dialogue 5		
+64	Spirit_Purple	There it is! The painting of Colortown!	Da ist es! Das Gemälde von Farbstadt!
+65	Spirit_Purple	It was the very first idea<br/>for a city of colors, ever!<br/>It's connected to the very essence of this place.	Es war der allererste Entwurf einer Stadt der Farben, den es jemals gab! Es ist mit der Grundsubstanz dieses Ortes verbunden.
+66	Spirit_Purple	As you can see, my color isn't there.<br/>The sky above the city used to be purple.	Wie du sehen kannst, ist meine Farbe nicht mit darauf. Der Himmel über der Stadt war einst lila.
+67	Spirit_Purple	But I have been forgotten, and now the painting has been separated, just like the inhabitants of Colortown.	Doch wurde ich vergessen, und nun wurde das Gemälde geteilt, genauso wie die Einwohner von Farbstadt.
+68	Spirit_Purple	Go ahead and touch the painting with my power. That way, we can restore my color to the others.	Los, berühre das Gemälde mit meiner Macht. So können wir meine Farbe wieder zu den<br/>anderen hinzufügen.
+69	Spirit_Purple	And make this city whole again!	Und diese Stadt wieder zu einem Ganzen machen!

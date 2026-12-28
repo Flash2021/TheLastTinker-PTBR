@@ -1,0 +1,47 @@
+﻿CRIAR EM: https://steamcommunity.com/sharedfiles/editguide/?appid=260160
+TÍTULO: Tradução PT-BR completa - The Last Tinker: City of Colors
+DESCRIÇÃO: Tradução completa de The Last Tinker: City of Colors para português do Brasil, com instalador. Download, instalação e créditos. Por Flash21.
+CATEGORIA: Modding or Configuration
+IDIOMA: Portuguese - Brazil
+
+======== Sobre a tradução ========
+Tradução completa para português do Brasil, feita a partir do inglês, o idioma original do jogo, sem cortes nem suavizações.
+
+[b]O que está em português[/b]
+[list]
+[*]Todos os diálogos, balões de fala dos moradores, missões e tutoriais
+[*]Dicas das telas de carregamento, menus, opções, controles, Arena de Combate, nomes das fases e créditos
+[*]Legendas da abertura e do final
+[*]Placas e cartazes do cenário refeitos em português no traço de giz do jogo (BEM-VINDO, NÃO ENTRE!, UNAM-SE!, Queremos seu dinheiro!, JUNHO DAS CORES) e a bandeira do Brasil no menu de idiomas
+[/list]
+Versão da tradução: 1.0, para a versão Steam do jogo. Gratuita.
+
+======== Download ========
+A tradução fica na página do projeto no GitHub:
+[url=https://github.com/Flash2021/TheLastTinker-PTBR]https://github.com/Flash2021/TheLastTinker-PTBR[/url]
+
+Lá, siga o link da seção "Baixar" e baixe o arquivo [b]TheLastTinker_Traducao_PTBR_v1.0.exe[/b].
+
+======== Como instalar ========
+[olist]
+[*]Baixe o instalador e feche o jogo.
+[*]Execute o instalador. Ele procura o jogo sozinho; se não achar, selecione o [b]the last tinker.exe[/b] na pasta do jogo.
+[*]Abra o jogo pela Steam. O português ocupa o lugar do inglês: no menu de idiomas, escolha [b]Português[/b], com a bandeira do Brasil (onde antes ficava English). Se você já jogava em inglês, ele já abre em português.
+[/olist]
+O instalador aplica a tradução como um patch: é pequeno, mas precisa de cerca de 250 MB livres no disco do jogo durante a instalação. Continuam no original: o logotipo, as placas decorativas com letras inventadas e o que a Steam mostra fora do jogo.
+
+======== Atualizações e desinstalação ========
+[b]Se o jogo atualizar[/b]
+Se a Steam restaurar os arquivos, o jogo volta para o inglês: execute o instalador de novo.
+
+[b]Para desinstalar[/b]
+Configurações do Windows > Aplicativos > "Tradução PT-BR" do jogo > Desinstalar. Os arquivos originais do jogo são restaurados. Feche o jogo antes de desinstalar.
+
+======== Créditos ========
+[b]Tradução PT-BR:[/b] Flash21
+
+A tradução é gratuita.
+
+Achou um erro? Comente aqui dizendo onde aparece e como está escrito.
+
+Tradução feita por fã, sem vínculo com Mimimi Productions.

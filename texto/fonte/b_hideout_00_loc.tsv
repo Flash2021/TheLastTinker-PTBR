@@ -1,0 +1,35 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		*NOISE*	*GERÄUSCH*
+1		Don't worry. It'll be alright.	Keine Sorge. Alles wird gut.
+2		Step on the portal when you're ready.	Stelle dich auf das Portal, wenn du bereit bist.
+3		Now, to the Tower! Please step on the portal.	Und jetzt zum Turm! Bitte stelle dich auf das Portal.
+4		ZZZzzzZZZ	ZZZzzzZZZ
+5		Stand close to Tap and press <use/> to heal him.	Tritt nahe an Tap heran und drücke <use/>, um ihn zu heilen.
+#	Announcers		
+6	Quest	Return to the hideout	Kehre zum Versteck zurück.
+7	Quest	Return to the hideout	Kehre zum Versteck zurück.
+8	Quest	Investigate the noise.	Finde heraus, woher das Geräusch kommt.
+#	Dialogue 0		
+9	Spirit_Purple	You're his friend, aren't you?<br/>He's in very bad shape.	Du bist sein Freund, nicht wahr? Er ist in sehr schlechter Verfassung.
+10	Spirit_Purple	No use trying to fix him like this.<br/>Paper and glue won't help<br/>when you're hurt on the inside.	So wirst du ihn nicht heilen können. Papier und Klebstoff helfen nicht, wenn man innerlich<br/>verletzt ist.
+11	Spirit_Purple	I'm the Purple Spirit,<br/>one of this world's Color Spirits.	Ich bin der Lila Geist, einer der Farbgeister<br/>dieser Welt.
+12	Spirit_Purple	Sorry I broke into your home like that.	Tut mir leid, dass ich einfach so in dein Zuhause eingebrochen bin.
+13	Spirit_Purple	But I need your help,<br/>and it looks like you need mine.	Aber ich brauche deine Hilfe, und wie es aussieht, brauchst du meine.
+14	Spirit_Purple	Something's very wrong with<br/>the people of Colortown.<br/>You two learned this the hard way today.<br/>But it's been getting worse for years now.	Mit den Einwohnern von Farbstadt stimmt etwas ganz und gar nicht. Ihr beide habt das heute auf die harte Tour erfahren. Aber es wird nun schon seit Jahren immer schlimmer.
+15	Spirit_Purple	There is a way to fix this...	Es gibt eine Möglichkeit, das wieder in Ordnung zu bringen …
+16	Spirit_Purple	but I can't do it alone.	aber das kann ich nicht alleine.
+17	Spirit_Purple	I need someone with special talents.	Ich brauche jemanden mit<br/>besonderen Fähigkeiten.
+18	Spirit_Purple	I need a Tinker.	Ich brauche einen Tinker.
+19	Spirit_Purple	You might not even know this, Koru,<br/>but you are one of them.	Vielleicht weißt du das gar nicht, Koru, aber du bist einer von ihnen.
+20	Spirit_Purple	If you come with me<br/>to the Tower of Colortown...	Wenn du mit mir zum Turm von<br/>Farbstadt kommst …
+21	Spirit_Purple	I will give you the power<br/>to heal your friend!	werde ich dir die Macht verleihen,<br/>deinen Freund zu heilen!
+22	Spirit_Purple	Look,<br/>I know you have no reason to trust me...	Ich weiß, dass du keinen Grund hast,<br/>mir zu vertrauen …
+23	Spirit_Purple	but I need your answer now.	aber ich brauche deine Antwort jetzt gleich.
+24	Spirit_Purple	That's great! All right, let's heal your friend first. I will lend you my power. Then all you have to do is stand close to Tap and press <use/>.	Wunderbar! In Ordnung, lass uns zuerst deinen Freund heilen. Ich werde dir meine Macht leihen. Dann musst du nur nahe an Tap herantreten und <use/> drücken.
+#	Dialogue 1		
+25	Spirit_Purple	Nicely done! He looks better already. Now...	Gut gemacht! Er sieht schon besser aus. Und jetzt …
+26	Spirit_Purple	There, it's stable.<br/>Stand on the portal when you're ready.	Gut, es ist stabil. Stelle dich auf das Portal, wenn du bereit bist.
+#	Dialogue 2		
+27	NPC_Normal_1	Hey Koru! Still up at this late hour?	Hey Koru! So spät noch auf?
+28	NPC_Normal_1	H-hey, what was that?<br/>S-something flew into your tree!	H-hey, was war das? I-irgendetwas ist in deinen<br/>Baum geflogen!

@@ -1,0 +1,42 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		Where is this BIG WHITE COWARD!	Wo ist dieser GROSSE WEISSE FEIGLING!
+1		So, we're literally in the eye of the storm.	Wir sind buchstäblich im Auge des Sturms.
+2		There's a certain sense of foreboding, don't you think?	Man bekommt so gewisse Vorahnungen, nicht wahr?
+3		The Bleak Spirit must be here somewhere.	Der Bleiche Geist muss hier irgendwo sein.
+4		Hey, this looks like a Boss arena!	Hey, das ist die perfekte Umgebung für einen Bossgegner!
+#	Announcers		
+#	Dialogue 0		
+5	Spirit_Purple	Bleak Spirit! I'm here to stop you!	Bleicher Geist! Ich bin hier, um dich aufzuhalten!
+6	Spirit_Purple	Give the Colortown painting back,<br/>and leave the city in peace.	Gib das Gemälde von Farbstadt wieder her und lass die Stadt in Frieden!
+7	Spirit_Bleak	You know it's not that easy.	So einfach ist es nicht, das weißt du.
+8	Spirit_Purple	Well, there's no harm in trying.	Aber den Versuch ist es wert.
+9	Main_Sheep	What's going on, Purple?	Was geht hier vor, Lila?
+10	Spirit_Purple	As long as he has the Colortown painting,<br/>he has power over the city.<br/> We have to get it back and colorize it.<br/>It's the only way to save the city.	Solange er das Gemälde von Farbstadt hat, ist die Stadt in seiner Gewalt. Wir müssen es an uns bringen und einfärben. Nur so können wir die Stadt retten.
+11	Spirit_Bleak	I won't allow that.	Das werde ich nicht zulassen.
+12	Main_Sheep	What are you, anyway?	Was bist du eigentlich?
+13	Spirit_Bleak	I am the Bleakness.<br/>I am part of Tinkerworld.	Ich bin die Bleiche. Ich bin ein Teil von Tinkerworld.
+14	Spirit_Bleak	I exist to erase broken ideas<br/>so the new ones can replace them.	Ich existiere, um missratene Ideen auszulöschen, damit sie durch neue ersetzt werden können.
+15	Spirit_Bleak	I am called by those who fall victim to the cruelties of life.	Mich rufen diejenigen, die den Grausamkeiten des Lebens zum Opfer fallen.
+16	Spirit_Bleak	And I never leave before my task is done.	Und ich gehe niemals, bevor meine Aufgabe erfüllt ist.
+17	Spirit_Purple	Don't listen to him, Koru.<br/>Together we are strong enough to defeat him.	Hör nicht auf ihn, Koru. Gemeinsam sind wir stark genug, ihn zu besiegen.
+18	Spirit_Red	That's just what I wanted to say.	Genau das wollte ich auch sagen.
+19	Spirit_Green	OK guys, let's do this!	Los, Freunde, packen wir's an!
+20	Spirit_Blue	The power of color will prevail!	Die Macht der Farben wird siegen!
+21	Main_Sheep	Do you guys have a plan?<br/>Last time he took us in one bite.	Habt ihr einen Plan? Beim letzten Mal hat er uns mit einem Happs verschlungen.
+22	Spirit_Purple	Wait for an opportunity to use my power.<br/>Your imagination will do the rest.	Warte auf eine Gelegenheit, meine Macht einzusetzen. Deine Fantasie erledigt dann den Rest.
+23	Spirit_Purple	This is it, Koru!<br/>The final test.<br/>Show him what it means to be a Tinker!	Jetzt, Koru! Die letzte Prüfung. Zeig ihm, was es heißt, ein Tinker zu sein!
+#	Dialogue 1		
+24	Spirit_Bleak	Why do you resist?<br/>Are you really so naive to think that<br/>just because people are helping each other now<br/>they won't slide back into their old habits again?	Warum leistet ihr Widerstand? Seid ihr wirklich so naiv zu glauben, nur weil die Leute sich jetzt gegenseitig helfen, werden sie nie in ihre alten Gewohnheiten zurückfallen?
+25	Spirit_Bleak	It won't do! I will not allow it!<br/>I will swallow this broken city<br/>and drag the ships down<br/>to the bottom of the sea.	Das geht so nicht! Das erlaube ich nicht! Ich werde diese missratene Stadt verschlingen und die Schiffe auf den Grund des Meeres ziehen.
+#	Dialogue 2		
+26	Spirit_Bleak	So you really want to save Colortown...	Ihr wollt Farbstadt also wirklich retten …
+27	Spirit_Purple	Yes! Now more than ever!	Ja! Jetzt mehr denn je!
+28	Spirit_Bleak	As you wish.<br/>But I want you all to remember: ...	Wie ihr wollt. Aber denkt immer daran: …
+29	Spirit_Bleak	I am the Bleakness.<br/>I am part of Tinkerworld. I will always be here. I will wait. I will listen.	Ich bin die Bleiche. Ich bin ein Teil von Tinkerworld. Ich werde immer hier sein. Ich werde warten.<br/>Ich werde lauschen.
+30	Spirit_Bleak	And when times are grim enough,<br/>someone will call for me again.	Und wenn die Zeiten nur finster genug sind, wird wieder jemand nach mir rufen.
+31	Spirit_Purple	Maybe.<br/>But no one needs you here any more.	Mag sein. Aber hier braucht dich keiner mehr.
+#	Dialogue 3		
+32	Spirit_Bleak	So, this is the power of creativity!<br/>Fascinating!	Dies ist also die Macht der Kreativität! Faszinierend!
+33	Spirit_Purple	It's also the power of unity!<br/>And it's all we need to destroy you.	Es ist auch die Macht der Einigkeit! Und sie genügt, um dich zu vernichten!
+34	Spirit_Bleak	Yes! Destroy!<br/>Destroy you!<br/>Destroy Colortown!<br/>Destroy! Destroy!	Ja! Vernichten!<br/>Euch vernichten!<br/>Farbstadt vernichten!<br/>Vernichten! Vernichten!

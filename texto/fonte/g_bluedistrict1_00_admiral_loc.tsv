@@ -1,0 +1,116 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		This white stuff makes our sad world even sadder.	Dieses weiße Zeug macht unsere triste Welt noch trister.
+1		I heard he's sad... and who could blame him?	Es heißt, er sei traurig … und wer kann es ihm verdenken?
+2		Mhhh... I haven't been to the Market District in a while.	Mmm … Ich war schon lange nicht mehr im Marktbezirk.
+3		Now THAT was an Admiral... his son though... mmm...	Also, DAS war ein Offizier … sein Sohn dagegen … naja …
+4		In memory of the great General Bluebeard who fought countless beasts.	Im Gedenken an den großen General Blaubart, der zahllose Bestien bezwungen hat.
+5		You saved our harbor! Great job!	Du hast unseren Hafen gerettet! Gute Arbeit!
+6		Hey Koru! The Admiral is really hard to convince.	He Koru! Es ist wirklich schwierig, den Admiral zu überzeugen.
+7		Life is cruel. So cruel.	Das Leben ist ein Jammertal. So finster.
+8		You are very right, Sir. Hopeless.	Jawohl, Herr Admiral. Es ist hoffnungslos.
+9		Evacuation... how sad... I don't want to leave.	Evakuierung … wie traurig … Ich will nicht fortgehen.
+10		Why isn't the Admiral doing anything against this?	Warum tut der Admiral nichts dagegen?
+11		Why is this taking so long?	Warum dauert das so lange?
+12		Only thing wakin' a real soldier up be them cannon shots boy!	Das Einzige, was einen echten Soldaten weckt, sind Kanonenschüsse, mein Junge!
+13		No way am I letting you into the residential area.	Dich lasse ich nie und nimmer ins Wohngebiet.
+14		What the...	Was zum …
+15		The Admiral has ordered everyone to evacuate the district!	Der Admiral hat angeordnet, den Bezirk komplett zu evakuieren!
+16		Huh, what happened? Where am I?	Huch, was ist passiert? Wo bin ich?
+17		He's finally come out of his depression!	Endlich hat er seine Depression überwunden!
+18		Wh... what happened?	Wa… was ist passiert?
+19		Can't open up with that beast running around!	Solange diese Bestie hier herumläuft, kann ich nicht aufmachen!
+20		I saw the monster at the harbor! We're doomed!	Ich habe das Monster am Hafen gesehen! Wir sind verloren!
+21		zzzZZZzzz	zzzZZZzzz
+22		Being evacuated is so stressful.	Eine Evakuierung ist so anstrengend.
+23		This situation seems so hopeless.	Die Situation scheint absolut hoffnungslos.
+24		Careful! There's a horrid creature over there.	Vorsicht! Da drüben lauert eine ekelhafte Kreatur.
+25		What is this? We need to report to the Adm...	Was ist das? Wir müssen dem Admiral Bericht er…
+26		We're trapped in a hopeless situation. As usual.	Wir stecken in einer hoffnungslosen Situation fest … Wie üblich.
+27		There's a huge bleak creature over there...	Da drüben ist ein riesiges Bleichemonster …
+28		Reporting for duty, Admiral, sir!	Ich melde mich zum Dienst, Herr Admiral!
+29		Wow, good job! The Admiral's behind that gate.	Wow, gute Arbeit! Der Admiral ist hinter diesem Tor.
+30		Please, be patient. The next boat is coming soon.	Bitte habt etwas Geduld. Das nächste Boot kommt bald.
+31		Ha ha, see? ... I told you.	Haha, siehst du? … Ich habs ja gesagt!
+32		The Admiral's needs you in the residential area, boys!	Der Admiral braucht euch im Wohngebiet, Jungs!
+33		What's goi...	Was ist lo…
+34		Ah, it's you! Admiral Bluebeard is waiting for you!	Ach, du bists! Admiral Blaubart wartet auf dich!
+#	Announcers		
+35	Quest	Enter the Blue Dome.	Betrete den Blauen Tempel.
+36	Quest	Bring all the soldiers to the Admiral!	Bring alle Soldaten zum Admiral!
+37	Quest	Follow the Admiral to the harbor.	Folge dem Admiral zum Hafen.
+38	Quest	Talk to the Admiral.	Sprich mit dem Admiral.
+39	Quest	Talk to the Admiral.	Sprich mit dem Admiral.
+40	Quest	Find the soldiers (<counter=4>).	Finde die Soldaten. (<counter=4>)
+41	Quest	Find the soldiers.	Finde die Soldaten.
+42	Quest	Bring all the soldiers to the Admiral!	Bring alle Soldaten zum Admiral!
+43	Quest	Enter the boat.	Steige ins Boot ein.
+44	Quest	Find the soldiers.	Finde die Soldaten.
+45	Quest	Bring all the soldiers to the Admiral!	Bring alle Soldaten zum Admiral!
+46	Quest	Find the soldiers.	Finde die Soldaten.
+47	Quest	Bring all the soldiers to the Admiral!	Bring alle Soldaten zum Admiral!
+48	Quest	Find the Admiral.	Finde den Admiral.
+#	Dialogue 0		
+49	NPC_DocBrown	Well friend, good luck getting into the Dome and finding Brik and Bolzo. This district took a lot of damage from the Bleakness attacks. What's more, the people living here have a rather... pessimistic view of things. Be easy on them, will you?	Nun, mein Freund, ich hoffe, du kommst sicher in den Tempel und findest Brik und Bolzo. Dieser Bezirk hat durch Bleichangriffe großen Schaden genommen. Zudem sind die Leute hier ziemlich … pessimistisch. Sei nicht zu hart zu ihnen, ja?
+50	Bubble After Dialogue	Good luck! I'll be heading back to the Market.	Viel Glück! Ich kehre derweil zum Marktbezirk zurück.
+#	Dialogue 1		
+51	NPC_Big_1	Hey! Good job, boys. People are saying you made our Admiral remember he has pride and self-esteem. Good to see he's back to his old strength.	Hey! Gute Arbeit, Jungs. Es heißt, dank euch hat der Admiral seinen Stolz und seine Selbstachtung wiedergewonnen. Tut gut, ihn wieder in alter Stärke zu sehen.
+#	Dialogue 2		
+52	NPC_Admiral	Ah, there you are boys!<br/>I have ordered the evacuation of our district and am once again in need of your assistance!	Ah, da seid ihr ja, Jungs! Ich habe die Evakuierung des Bezirks angeordnet und brauche noch einmal eure Hilfe!
+53	Main_Sheep	I'm sorry Admiral, but we really need to find a...	Tut uns leid, Admiral, aber wir sind auf der Suche nach einer …
+54	Spirit_Blue	... blue flower!<br/>The sister of my beautiful Eva,<br/>may she one day regain her voice and beauty.	… blauen Blume! Die Schwester meiner bezaubernden Eva! Möge sie eines Tages ihre Stimme und ihre Schönheit wiedererlangen!
+55	NPC_Admiral	The great Blue Spirit! You found him! Blue Spirit, I shall help you with anything you need of course.<br/>The island I plan to evacuate is where you will find your flower!	Der Blaue Geist! Ihr habt ihn gefunden! Blauer Geist, du kannst selbstverständlich auf meine uneingeschränkte Hilfe zählen. Auf der Insel, die ich evakuieren möchte, kannst du deine<br/>Blume finden!
+56	Main_Sheep	Wow, what a coincidence!	Wow, was für ein Zufall!
+57	NPC_Admiral	Indeed! You must enter the caves to look for the flower while I bring the population to the safety of the Market District.<br/>Now board my ship when you're ready to leave!	In der Tat! Ihr könnt in den Höhlen nach der Blume suchen, während ich die Bewohner zum Marktbezirk in Sicherheit bringe. Kommt an Bord, wenn ihr bereit seid aufzubrechen!
+58	Bubble After Dialogue	Just hop on the boat if you're ready to leave.	Spring einfach an Bord, wenn du bereit bist aufzubrechen.
+#	Dialogue 3		
+59	NPC_Big_1	What d'you want?	Was wollt ihr?
+60	Main_Sheep	We must enter the Blue Dome! It's important!	Wir müssen in den Blauen Tempel! Es ist wichtig!
+61	NPC_Big_1	Sorry but the Dome is closed down!<br/>We are currently under attack<br/>from a huge monster in the harbor.<br/>In times of crisis, the Dome may only be entered<br/> on direct authority of Admiral Bluebeard!	Tut mir leid, aber der Tempel ist geschlossen! Unser Hafen wird gerade von einem riesigen Monster angegriffen. In Krisenzeiten darf der Tempel nur mit direkter Genehmigung von Admiral Blaubart betreten werden!
+62	Bubble After Dialogue	Entering the Dome only on the direct orders of the Admiral!	Betreten des Tempels nur auf direkten Befehl des Admirals!
+#	Dialogue 4		
+63	NPC_Big_1	Look at what happened to this place!<br/>It only makes you sadder and sadder...<br/>I wish our Admiral would stop being depressed<br/>and do something about this!	Was ist nur aus diesem Ort geworden! Es macht mich so traurig. Ich wünschte, unser Admiral würde seine Depression überwinden und etwas unternehmen!
+#	Dialogue 5		
+64	NPC_Big_1	Uahhh, what was that? Oh my gosh!<br/>Please don't tell the Admiral I was asleep!<br/>It would be too much for him...<br/>I have to report back right now!	Waaa, was war das Ach, du liebe Güte! Bitte sag dem Admiral nicht, dass ich geschlafen habe! Es wäre zu viel für ihn … Ich muss mich<br/>sofort zurückmelden!
+#	Dialogue 6		
+65	NPC_Big_1	Hey there!<br/>The Admiral has been looking for you guys!<br/>He's ordered the evacuation<br/>of the district and needs your help!<br/>But be careful... people have<br/>spotted a ghastly beast on the way there.	Hallo! Der Admiral sucht nach euch! Er hat die Evakuierung des Bezirks angeordnet und braucht eure Hilfe! Aber seid vorsichtig … auf dem Weg wurde eine grausige Bestie gesichtet.
+66	Main_Sheep	Oh man, we don't have time for this! We need to get to the caves to help the Blue Spirit find a new singing flower.	Oh Mann, wir haben dafür keine Zeit! Wir müssen in die Höhlen und eine neue singende Blume für den Blauen Geist finden.
+67	NPC_Big_1	I think he wants to evacuate<br/>the people of Blue Creek.<br/>That's the tourist village near the caves!<br/>Go and talk to him if you can get past the beast.	Ich glaube, er will die Einwohner von Blaubach evakuieren. Das ist der Kurort in der Nähe der Höhlen! Geht und sprecht mit ihm, falls ihr an der Bestie vorbeikommt.
+68	Bubble After Dialogue	The Admiral's waiting for you!	Der Admiral wartet auf euch!
+#	Dialogue 7		
+69	Main_Sheep	You there, soldier!<br/>The Admiral is looking for you!<br/>Hurry and report in!	He, Soldat! Der Admiral sucht dich! Mach besser schnell Meldung!
+70	NPC_Big_1	What? Oh boy... I forgot my cannon in the armory!<br/>AND I forgot the code to get in...<br/>Boy, I'm in trouble.<br/>I can't report to the Admiral<br/>without my weapon!<br/>I know the code is written down here somewhere,<br/>but I only remember it was RED at the end...<br/>if I could just remember<br/>where the rest is written...	Was? Oh Mann … Ich habe meine Kanone in der Waffenkammer vergessen! UND ich habe den Zugangscode vergessen … jetzt sitze ich in der Patsche! Ohne meine Waffe kann ich nicht beim Admiral antreten! Der Code muss hier irgendwo stehen, aber ich erinnere mich nur noch, dass am Ende ROT kam … wenn ich nur wüsste, wo der Rest steht …
+71	Bubble After Dialogue	The code must be written down somewhere here.	Der Code muss hier irgendwo geschrieben stehen.
+#	Dialogue 8		
+72	NPC_Big_1	That was the weirdest dream I ever had.<br/>Uh, guess I'll go and find the Admiral now!	Das war der seltsamste Traum, den ich je hatte. Umm, ich geh dann mal besser den Admiral suchen.
+#	Dialogue 9		
+73	Main_Sheep	We should talk to the Admiral first!	Wir sollten zuerst mit dem Admiral sprechen!
+#	Dialogue 10		
+74	Spirit_Green	Hey, a shrine! You know that thing fills up your power meter, right? Come on, use my slo-mo power again! Just this once! Aaaand maybe once more. It's sooooo AWESOME!	Hey, ein Schrein! Weißt du, dass er deine Machtanzeige auffüllen kann? Los, lass uns noch mal meine Zeitlupenmacht einsetzen! Nur dieses eine Mal! Uuuund dann vielleicht noch mal. Sie ist soooo COOL!
+#	Dialogue 11		
+75	NPC_Admiral	My crew! They have returned to me!	Meine Besatzung! Sie ist zu mir zurückgekehrt!
+76	NPC_Admiral	This is an historic moment. We have gathered our last remaining forces and will strike at the heart of this monstrosity that holds our fleet captive!	Dies ist ein historischer Augenblick. Wir haben unsere letzten Streitkräfte versammelt und werden nun das Herz dieses Ungetüms angreifen, das unsere Flotte gefangen hält!
+77	NPC_CombatTeacher	It looks like old Bluebeard finally grew some backbone again. Still, you'd better go with him, Koru. Bolzo and I will return to the Market District and tell everyone that ships will be arriving.	Sieht so aus, als ob der alte Blaubart endlich wieder Rückgrat zeigt. Aber du solltest lieber mit ihm gehen, Koru. Bolzo und ich kehren zum Marktbezirk zurück und sagen allen, dass die Schiffe bald kommen.
+78	NPC_Admiral	Everybody move out! Big glory awaits us! Son, if you aim to head into battle with us,<br/>meet us at the Blue Harbor!	Alle Mann ausrücken! Großer Ruhm wartet auf uns! Wenn du mit uns in den Kampf ziehen willst, mein Junge, triff uns am Blauen Hafen!
+79	Bubble After Dialogue	Follow the Admiral! We go back to the Market District.	Folge dem Admiral! Wir kehren zum Marktbezirk zurück.
+#	Dialogue 12		
+80	Main_Sheep	We need to enter the dome!	Wir müssen in den Tempel!
+#	Dialogue 13		
+81	NPC_Big_1	Look at what happened to this place!<br/>Only makes you sadder and sadder...<br/>I wish our Admiral would stop being depressed<br/>and do something about this!	Was ist nur aus diesem Ort geworden! Es macht mich so traurig. Ich wünschte, unser Admiral würde seine Depression überwinden und etwas unternehmen!
+#	Dialogue 14		
+82	NPC_Bolzo	Koru, Tap! You made it!	Koru, Tap! Ihr habt es geschafft!
+83	NPC_Admiral	Who are you?<br/>Why won't you leave a broken old bear alone?<br/>What would father think of me...	Wer seid ihr? Warum lasst ihr mich alten, gebrochenen Seebären nicht in Ruhe? Was würde mein Vater von mir denken …
+84	NPC_Admiral	... he slayed great beasts and monsters, he was true hero material. I am a total failure.<br/>A shame to the Bluebeard name.	… Er war ein Bezwinger von Untieren und Monstern, ein echter Held. Ich dagegen bin ein Versager. Eine Schande für den Namen Blaubart.
+85	Main_Sheep	THIS is the Admiral? I always imagined him a little more... fierce.	DAS ist der Admiral? Ich dachte immer, er wäre ein wenig … kämpferischer.
+86	NPC_Admiral	Fierce? Why should I be fierce?<br/>My soldiers abandoned me!<br/>A great beast is attacking the harbor,<br/>and I can't retaliate!<br/>I'm not an Admiral, I'm a wimp!	Kämpferisch? Weshalb sollte ich kämpferisch sein? Meine Soldaten haben mich im Stich gelassen! Ein riesiges Untier greift den Hafen an, und ich kann nicht zurückschlagen! Ich bin kein Admiral, ich bin ein Schwächling!
+87	NPC_Bolzo	Guys, we must help him get back on track! Koru, Tap! Start by finding his soldiers! Having them back could give him the boost he needs.	Jungs, wir müssen ihn wieder auf den richtigen Weg bringen! Koru, Tap! Findet zunächst einmal seine Soldaten! Vielleicht gibt es ihm neuen Antrieb, wenn er sie wieder hat.
+88	Bubble After Dialogue	A monster in my harbor, and my soldiers have abandoned me...	Ein Monster in meinem Hafen, und meine Soldaten sind desertiert …
+#	Dialogue 15		
+89	NPC_Big_1	Wow you found the code! Quick, let me grab my gun and report back to the Admiral!	Wow, du hast den Code gefunden! Schnell meine Waffe! Und dann melde ich mich beim Admiral!
+#	Dialogue 16		
+90	NPC_Big_1	Wow! Where am I? I just had the saddest dream. I wish the Admiral would finally do something about this bleak stuff!	Huch! Wo bin ich? Gerade hatte ich einen tieftraurigen Traum. Ich wünschte, der Admiral würde endlich etwas gegen dieses bleiche Zeug unternehmen!
+#	Dialogue 17		
+91	NPC_Big_1	Uhh... what happened? Everything was so... weird ...<br/>Thank you for rescuing me,<br/>I will go and find the Admiral!	Ääh … was ist passiert? Alles war so … seltsam … Danke für die Rettung. Ich gehe<br/>den Admiral suchen.
+#	Dialogue 18		
+92	NPC_Big_1	I heard the harbor is under attack<br/>from a huge monstrosity!<br/>What good is the Admiral if<br/>he can't protect his people?	Ich habe gehört, der Hafen wird von einem riesigen Ungetüm angegriffen! Was taugt ein Admiral, der seine Leute nicht beschützen kann?
+93	NPC_Big_1	I wonder what he's up to?<br/>He hasn't done a thing until now!<br/>His father, oh he would<br/>have defeated that monster in seconds!	Ich frage mich, was er vorhat. Bislang hat er keinen Finger gerührt! Sein Vater, der hätte dieses Monster innerhalb von Sekunden zur Strecke gebracht!

@@ -1,0 +1,58 @@
+﻿THE LAST TINKER: CITY OF COLORS - TRADUÇÃO PT-BR v1.0
+=========================================================
+
+Tradução PT-BR: Flash21
+Apoie o tradutor (opcional): https://livepix.gg/flash21
+Arquivos da tradução: https://github.com/Flash2021/TheLastTinker-PTBR
+
+Jogo original: The Last Tinker: City of Colors, da Mimimi Productions
+(versão Steam).
+
+O QUE É INSTALADO
+Todos os textos do jogo em português: diálogos, balões de fala dos
+moradores, missões, tutoriais, dicas das telas de carregamento, menus,
+opções, controles, Dojo do Brik, Happy Colors (galeria de arte),
+nomes das fases, legendas da abertura e do final, avisos da Arena de
+Combate e créditos.
+
+Imagens refeitas em português, no mesmo traço de giz do jogo: as
+placas de BEM-VINDO (incluindo as faixas da corrida), "NÃO ENTRE!",
+"UNAM-SE!", o cartaz "Queremos seu dinheiro!" e o cartaz "JUNHO DAS
+CORES". No menu de idiomas, a bandeira do Reino Unido virou a do
+Brasil.
+
+A tradução foi feita a partir do inglês, o idioma original do jogo,
+sem cortes nem suavizações.
+
+Continuam no original: o logotipo, as placas decorativas com letras
+inventadas (que não são texto em nenhuma língua), as teclas desenhadas
+nos ícones de controle e o que a Steam mostra fora do jogo.
+
+As conquistas da Steam e o jogo salvo não são afetados.
+
+COMO ESCOLHER O PORTUGUÊS
+O português entra no lugar do inglês. No menu de idiomas, escolha
+"Português", com a bandeira do Brasil (onde antes ficava "English").
+Se você já jogava em inglês, o jogo já abre em português.
+
+COMO INSTALAR
+1. Feche o jogo.
+2. Execute o instalador. Ele procura o jogo sozinho; confira o caminho
+   do "the last tinker.exe" (ou clique em Procurar e selecione o
+   executável na pasta do jogo) e clique em Avançar.
+3. Abra o jogo pela Steam.
+
+O instalador confere se os arquivos do jogo são da versão esperada
+antes de mexer em qualquer coisa. Ele aplica a tradução como um patch
+nos arquivos do jogo e guarda o patch inverso (cerca de 1 MB) para
+poder desinstalar. Durante a instalação, é preciso ter cerca de 250 MB
+livres no disco do jogo.
+
+COMO DESINSTALAR
+Painel de Controle > Programas > "The Last Tinker - Tradução PT-BR".
+Os arquivos do jogo voltam a ser os originais, byte a byte.
+
+SE A STEAM ATUALIZAR O JOGO
+Se a Steam restaurar os arquivos, basta executar o instalador de novo.
+Se ele disser que um arquivo não é da versão esperada, o jogo recebeu
+uma atualização e a tradução precisa ser ajustada.

@@ -1,0 +1,26 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		OH NOOO! What is that!?	OH NEIIIN! Was ist das!?
+1		Come on, come on! What was the code again?	Komm schon, komm schon! Wie war noch gleich der Code?
+#	Announcers		
+2	Quest	Blow up the Panic Room!	Sprenge den Panikraum!
+3	Quest	Find the Green Spirit.	Finde den Grünen Geist.
+4	Quest	Chase the Green Spirit!	Jage den Grünen Geist!
+5	Quest	Find the Green Spirit in the bushes.	Finde den Grünen Geist im Gebüsch.
+6	Quest	Talk to the Green Spirit.	Sprich mit dem Grünen Geist.
+#	Dialogue 0		
+7	Spirit_Green	Ha ha, you can't get in here and you can't hurt me.	Haha, ihr kommt hier nicht rein und ihr könnt mir nichts tun.
+8	Spirit_Red	Brother, they didn't abduct me! We need your help!	Bruder, sie haben mich nicht entführt! Wir brauchen deine Hilfe!
+9	Spirit_Green	Yeah, right! They made you say that!	Ja, klar! Sie haben dich dazu gezwungen, das<br/>zu sagen!
+10	Spirit_Red	We have to get him out of there...	Wir müssen ihn dort rausbekommen …
+#	Dialogue 1		
+11	Spirit_Green	AAAAHHHH HELP! HELP! I AM BEING SPIRIT NAPPED!	AAAAHHHH, HILFE! HILFE! ICH WERDE GEGEISTNAPPT!
+12	Spirit_Green	You savages! Let me go and I'll...	Ihr Wilden! Lasst mich los und ich …
+13	Spirit_Green	W-w-what's THAT?	W-w-was ist DAS?
+14	Spirit_Red	THAT CHEAP TRICK AGAIN? YOU REALLY...	SCHON WIEDER DIESER BILLIGE TRICK?<br/>DU BIST ECHT …
+#	Dialogue 2		
+15	Main_Sheep	Green has to be hiding somewhere in the bushes!	Grün muss sich irgendwo im<br/>Gebüsch verstecken!
+#	Dialogue 3		
+16	Spirit_Green	Who are you?!<br/>How in the world did you get in here?	Wer seid ihr! Wie in aller Welt seid ihr<br/>hier hereingekommen
+17	Spirit_Red	BROTHER!! We wanted to...	BRUDER!! Wir wollten …
+18	Spirit_Green	Ahhhh! You savages abducted my brother!<br/>Help! Spirit Nappers!	Ahhhh! Ihr Wilden habt meinen Bruder entführt! Hilfe! Geistnapper!

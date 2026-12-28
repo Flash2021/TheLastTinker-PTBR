@@ -1,0 +1,24 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		I don't like the look of this.	Das gefällt mir nicht.
+1		Oh no! Not the cargo rails!	Oh nein! Nicht die Transportschienen!
+2		T-t-they're e-e-e-everywhere!	S-s-sie s-sind ü-ü-überall!
+3		Oh, come on, not again! Please?!	Och nö, nicht schon wieder! Bitte?!
+4		T-thorns... great! Let's go back!	D-Dornen … na toll! Lass uns umkehren!
+5		Oh no, these monsters are here too...	Oh nein, diese Monster sind auch hier …
+6		WAAAAAA!	WAAAAAA!
+7		The gate is closed! Too bad. We should leave.	Das Tor ist verschlossen! Zu dumm. Wir sollten gehen.
+#	Announcers		
+8	Quest	Get inside the Great Windmill!	Gelange ins Innere der Großen Windmühle!
+#	Dialogue 0		
+9	NPC_DocBrown	Here we are, the Great Windmill!<br/>This was the Greens' largest factory<br/>for grinding color dust.<br/>They are much too scared of the place now.	Wir sind da: die Große Windmühle! Hier haben die Grünen früher große Mengen an Farbstaub gemahlen. Jetzt haben sie viel zu viel Angst vor diesem Ort.
+10	NPC_DocBrown	These are my thoughts:<br/>if Green was as adventurous as Red says,<br/>then climbing up the Great Windmill<br/>could just be enough to ignite<br/>that spark of excitement again.	Hier ist meine Idee: Wenn Grün wirklich so wagemutig war, wie Rot behauptet, können wir seine Abenteuerlust mit einer Kletterpartie auf der Großen Windmühle vielleicht neu entfachen.
+11	NPC_DocBrown	It'll be terribly dangerous of course.<br/>But that's kind of the plan.<br/>Now don't let me detain you any longer.	Natürlich wird das überaus gefährlich. Aber das ist sozusagen der Sinn der Sache. Nun denn. Ich will euch nicht länger aufhalten.
+12	Bubble After Dialogue	Good luck, friends. Break a leg!	Viel Glück, meine Freunde. Hals- und Beinbruch!
+#	Dialogue 1		
+13	Spirit_Green	You can't be serious. You want to climb up THERE?!	Das ist doch nicht dein Ernst! Du willst DA<br/>hoch klettern
+14	Main_Sheep	Come on, it's for your own good!	Komm schon, es ist zu deinem Besten!
+15	Spirit_Green	I SERIOUSLY doubt that!<br/>Look at it!	Das bezweifle ich doch SEHR! Sieh sie dir an!
+16	Spirit_Green	It looks like the mother of death traps!	Diese Mühle ist die Mutter aller Todesfallen!
+17	Main_Sheep	It will be an interesting climb, that's for sure.	Die Kletterpartie wird interessant, soviel ist sicher.
+18	Spirit_Green	This can't be happening!<br/>I must be dreaming! I MUST!	Das darf doch nicht wahr sein! Das muss ein Albtraum sein. ES MUSS!

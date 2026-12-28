@@ -1,0 +1,21 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		Moving to the music, like a dancing, sad and lonely couple.	Sie bewegen sich zur Musik, wie traurige und einsame Tanzpartner.
+1		It is quite nice here, I must admit. Harmony tickles my listless soul.	Ich muss zugeben, es ist schön hier. Die Harmonien kitzeln meine teilnahmslose Seele.
+2		Yo dude. I've been listening to that water's tune for years now.	Hey, Kumpel. Ich höre diesem Wassergeplätscher schon seit Jahren zu.
+3		Up and up we hike, reaching the pinnacle of sound - or plain disappointment.	Immer höher wandern wir, zum Höhepunkt des Klanges – oder zur blanken Enttäuschung.
+#	Announcers		
+4	Quest	Find the final sheet of music.	Finde das letzte Notenblatt.
+5	Normal	Sheets of music: <count/>/3	Notenblätter: <count/>/3
+6	Quest	Find the sheet of music.	Finde das Notenblatt.
+7	Quest	Find the final sheet of music.	Finde das letzte Notenblatt.
+8	Quest	You already have this sheet of music.	Dieses Notenblatt hast du bereits.
+9	Quest	Find the final sheet of music.	Finde das letzte Notenblatt.
+10	Quest	Find the sheet of music.	Finde das Notenblatt.
+11	Normal	Sheets of music: <count/>/3	Notenblätter: <count/>/3
+#	Dialogue 0		
+12	NPC_Scarlett	Sheets of music? Oh man!<br/>One of the guys in the orchestra lost it here,<br/>and I swallowed it.<br/>I just couldn't take their horrible music any longer.<br/>I'll let you have it, but promise me you'll beat some skill into those people. Here!	Notenblätter? Oh Mann! Einer der Musiker hat hier eins verloren und ich habe es verschluckt. Ich konnte diese schreckliche Musik nicht länger ertragen. Du darfst es haben, aber versprich mir, dass du diesen Leute ein bisschen<br/>Können eintrichterst.<br/>Hier!
+#	Dialogue 1		
+13	NPC_Scarlett	Hey dude! I already gave you the sheet. But if you like, we can talk about the circle of life as a whale in a small puddle of water in a cave. It is very sad you know, I mean what shall I do? First of all, it's hard to find enough plankton in this little puddleﾅ but even when I do have enough to eat, it's always the same type of plankton. Sooooo boring! That's the real reason why I ate the sheet of music, you know? Variety! Who can survive without variety?! Now the second thing: I once tried to get to the pool down there and talk to the turtles. But man, those turtles are arrogant! They wouldn't even help me down. I almost had to take a respawn to get down there, as it's hard for me to move on land, you know? So I had to turn around and come back here. It's sad really... I am a sad little whale, but I look funny, so it's cool!	Hey Kumpel! Ich habe dir das Notenblatt schon gegeben. Aber wenn du möchtest, können wir gern über den Lebenskreislauf eines Wals in einer kleinen Pfütze in einer Höhle sprechen. Es ist echt traurig, weiß du? Ich meine, was soll ich denn tun? Zum einen ist es schwierig, in dieser Pfütze genug Plankton zum Überleben zu finden, und selbst wenn ich satt werde, so ist es doch immer die gleiche Art von Plankton. Sooooo öde! Das ist der wahre Grund, warum ich das Notenblatt gegessen habe, weißt du? Abwechslung! Wer kann ohne Abwechslung überleben? Und zum anderen: Ich hab mal versucht, den Teich da unten zu erreichen und mit den Schildkröten zu reden. Aber, Mann, die sind ja so was von eingebildet! Sie wollten mir nicht mal nach unten helfen. Ich musste fast respawnen, um es zu schaffen, weil ich mich nur schwer auf Land bewegen kann, weißt du? Und so musste ich umdrehen und hierher zurückkehren. Es ist echt traurig … Ich bin ein trauriger kleiner Wal, aber ich seh witzig aus, also was solls?!
+#	Dialogue 2		
+14	NPC_Scarlett	Sheets of music? Oh man.<br/>One of the guys in the orchestra lost it here,<br/>and I swallowed it.<br/>I just couldn't take their horrible music any longer.<br/>I'll let you have it, but promise me you'll beat some skill into those people. Here!	Notenblätter? Oh Mann! Einer der Musiker hat hier eins verloren und ich habe es verschluckt. Ich konnte diese schreckliche Musik nicht länger ertragen. Du darfst es haben, aber versprich mir, dass du diesen Leute ein bisschen Können eintrichterst. Hier!

@@ -1,0 +1,71 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		I was on one of the boats you saved. It was horrible!	Ich war auf einem der Boote, die du gerettet hast. Es war grauenhaft!
+1		Finally the Admiral is a real hero!	Endlich ist der Admiral ein echter Held!
+2		What a beast! A real challenge at last!	Welch eine Bestie! Endlich eine echte Herausforderung!
+3		We made it!	Wir haben es geschafft!
+4		Finally we have a real Admiral again! Hooray!	Endlich haben wir wieder einen richtigen Admiral! Hurra!
+5		I can soon drive over to attack the tentacles!	Ich kann bald hinüberfahren, um die Tentakel anzugreifen!
+6		Cruel times in a cruel world... why do we even bother?	Finstere Zeiten in einer finsteren Welt … warum bemühen wir uns überhaupt?
+7		What a horrid creature!	Welch abscheuliche Kreatur!
+8		What an exciting battle!	Welch aufregende Schlacht!
+9		Thank you for rescuing our ships!	Danke, dass du unsere Schiffe gerettet hast!
+10		What a magnificent fight!	Welch imponierender Kampf!
+11		Hooray Koru! Hooray Admiral Bluebeard!	Ein Hoch auf Koru! Ein Hoch auf Admiral Blaubart!
+12		I knew it! Quick, destroy this thing!	Ich wusste es! Schnell, vernichte sie!
+13		The Admiral is waiting for you down the road.	Der Admiral wartet am Ende der Straße auf dich.
+14		Excellent work!	Großartige Arbeit!
+15		We made it!	Wir haben es geschafft!
+16		So, the beast was defeated! Hooray!	Das Untier wurde also besiegt! Hurra!
+17		Trust me, I know beasts. This isn't over yet!	Glaub mir, ich kenne mich mit Bestien aus. Diese ist noch nicht geschlagen.
+18		If only I could remember which box contains ammunition.	Wenn ich mich nur erinnern könnte, in welcher Kiste die Munition ist.
+19		This shall be celebrated! Hooray!	Das müssen wir feiern! Hurra!
+20		Good job! Now start the machine!	Gute Arbeit! Starte jetzt die Maschine!
+21		No power. We have to fix the pipes first.	Es tut sich nichts. Wir müssen erst die Rohre reparieren.
+22		Great job! This is what we were trained for!	Gute Arbeit! Genau hierfür wurden wir ausgebildet!
+#	Announcers		
+23	Normal	you have problem center	you have problem center
+24	Quest	Load the cannon!	Lade die Kanone!
+25	Quest	Destroy the tentacles!	Zerstöre die Tentakel!
+26	Normal	Boss defeated!	Bossgegner besiegt!
+27	Quest	Activate the generator!	Aktiviere den Generator!
+28	Quest	Defeat the tentacles.	Besiege die Tentakel.
+29	Normal	Pipe fixed!	Rohr repariert!
+30	Quest	Talk to the Admiral!	Sprich mit dem Admiral!
+31	Quest	Repair the sluice.	Repariere das Wehr.
+32	Normal	Cannon loaded!	Kanone geladen!
+33	Quest	Talk to the Admiral!	Sprich mit dem Admiral!
+34	Quest	Repair the sluice.	Repariere das Wehr.
+35	Normal	All the pipes fixed!	Alle Rohre repariert!
+36	Quest	Repair the sluice.	Repariere das Wehr.
+37	Quest	Defeat the monstrosity!	Besiege das Ungetüm!
+38	Quest	Load the cannon using Bombers!	Lade die Kanone mit Bombern!
+39	Quest	Fix the pipes. (<counter=4>)	Repariere die Rohre. (<counter=4>)
+#	Dialogue 0		
+40	NPC_Admiral	... 'Tis all over!<br/>My miserable life is turning even more miserable.<br/>How could I be so naive to think... oh, I'm not suited<br/>to being an Admiral like my father!	… Das ist das Ende! Mein elendes Leben wird noch elender. Wie konnte ich so naiv sein zu denken … Oh, ich bin nicht zum Offizier geschaffen wie mein Vater!
+41	Main_Sheep	What? Calm down. What's wrong now?	Was? Beruhigen Sie sich. Was ist jetzt wieder los?
+42	NPC_Admiral	To enter the harbor,<br/>we need to get through this sluice.<br/>But lo and behold: it's broken!<br/>The pipes are leaking!<br/>The mechanism is useless.<br/>Thus my glorious quest comes to an end,<br/>and I lie defeated. Defeated by a sluice...<br/>I am useless...<br/>A dishonor to the Bluebeard legacy...	Um in den Hafen zu gelangen, müssen wir das Stauwehr passieren. Doch, wie sollte es auch anders sein, es ist kaputt! Die Rohre sind undicht! Der Mechanismus funktioniert nicht mehr. Und so findet mein glorreicher Feldzug ein Ende, und ich liege besiegt danieder. Besiegt von einem Stauwehr … Ich bin zu nichts zu gebrauchen … Ein Schandfleck auf dem Erbe der Blaubarts …
+43	Bubble After Dialogue	There are holes in the pipes powering the sluice...	Die Rohre, die das Wehr antreiben, sind löchrig.
+#	Dialogue 1		
+44	NPC_Admiral	The beast is destroying my fleet!<br/>Quickly, man the cannons! Call the Bombers!<br/>Everyone to his post. TO BATTLE!!	Die Bestie zerstört meine Flotte! Schnell, alle Mann an die Kanonen! Ruft die Bomber! Jeder an seinen Posten! AUF IN DEN KAMPF!!
+#	Dialogue 2		
+45	NPC_Admiral	The beast is slain!<br/>Finally, I have proven<br/>worthy of my father's legacy!	Das Untier ist erschlagen! Endlich habe ich mich meines Vaters Erbe würdig erwiesen!
+46	NPC_Admiral	I am a hero! I shall now claim...	Ich bin ein Held! Nun werde ich …
+47	Main_Sheep	Errr, Admiral? BEHIND YOU!!!	Äää, Admiral? HINTER IHNEN!!!
+48	NPC_Admiral	What? Oh my! We be doomed! ... but no, there's no turning back now! We stand or we fall!<br/>Great billows bear a mighty whiteness.	Was? Du liebe Güte! Wir sind verloren! … gleichwohl, es gibt kein Zurück mehr! Wir werden obsiegen oder untergehen! Die Wogen tragen mich nun dir entgegen, bleiches Ungeheuer.
+49	NPC_Admiral	My soldiers shall man the boats and position themselves near the monstrosity.	Meine Soldaten sollen die Boote bemannen und nahe der Bestie in Stellung gehen.
+50	NPC_Admiral	Three to three ye stand! Command the mighty smoke to signal them and they'll throw our mighty mines at the white demon!	Und jetzt, ihr drei, zu den dreien! Befehligt den Rauch, gebt das Signal, auf dass sie unsere Minen auf den weißen Dämon schleudern!
+51	NPC_Admiral	It might stun the creature long enough to expose a weak spot. Now go, soldier!	Das mag das Untier lange genug betäuben, um eine Schwachstelle ausfindig zu machen.<br/>Geh jetzt, Soldat!
+#	Dialogue 3		
+52	Main_Sheep	What's that?	Wozu ist das?
+53	NPC_Big_1	It's blue light.	Das ist blaues Licht.
+54	Main_Sheep	What does it do?	Und was macht es?
+55	NPC_Big_1	It	Es
+56	NPC_Big_1	Turns	leuchtet
+57	NPC_Big_1	BLUE!	BLAU!
+#	Dialogue 4		
+58	NPC_Admiral	It can't be! You fixed the sluice?! Oh thank you so much, my little friend! Now the route to the battle is clear! MOVE ON, SOLDIERS!	Unmöglich! Du hast das Wehr repariert? Oh, hab vielen Dank, mein kleiner Freund! Nun ist der Weg in die Schlacht frei! VORWÄRTS, SOLDATEN!
+#	Dialogue 5		
+59	NPC_Admiral	Incredible! We have defeated the monster!<br/>The wretched white phantom of the sea lies dead.<br/>I am a real Admiral now! I FEEL like an Admiral too.<br/>Thank you so much, Koru! Without you, I would still be crying at the bar.	Unglaublich! Wir haben das Monster besiegt! Das teuflische weiße Phantom des Meeres ist erschlagen. Ich bin nun ein echter Admiral! Ich FÜHLE mich auch wie ein Admiral! Vielen Dank, Koru! Ohne dich säße ich noch immer weinend an der Bar.
+60	Main_Sheep	Yeah, that was a good fight! Now we really need your permission to enter the Blue Dome, Admiral!	Ja, das war ein guter Kampf! Nun brauchen wir dringend Ihre Erlaubnis, den Blauen Tempel zu betreten, Admiral!
+61	NPC_Admiral	Of course! From this day on, you are honorable members of the Admiral's crew! Boys, escort Koru and Tap to the dome! I beg your pardon, but there are pressing matters that require my immediate attention.<br/>Best of luck in the dome.	Natürlich! Ab heute seid ihr Ehrenmitglieder der Besatzung des Admirals! Jungs, eskortiert Koru und Tap zum Tempel! Bitte entschuldigt mich nun, ich habe einige dringende Angelegenheit zu regeln. Viel Glück im Tempel!

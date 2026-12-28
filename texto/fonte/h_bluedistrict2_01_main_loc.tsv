@@ -1,0 +1,81 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		Press <bluebuff/> to activate a shield that allows us to get past Bleakness!	Drücke <bluebuff/>, um einen Schild zu aktivieren, mit dem du an der Bleiche vorbeikommst!
+1		Thanks for defeating the scary monsters! Now I can get out of here.	Danke, dass ihr die Monster besiegt habt! Jetzt kann ich hier weg.
+2		That was scary! Horrible sounds used to come from that cave!	Das war gruselig! Fürchterliche Geräusche drangen aus dieser Höhle!
+3		Those... disturbing... disgusting... sounds...	Diese … verstörenden … ekelhaften … Geräusche …
+4		Look at this place... an abyss of broken dreams!	Sieh dir diesen Ort an … ein Abgrund gescheiterter Träume!
+5		The flower is in there, yes, but I wouldn't want to enter...	Ja, die Blume ist da drin … aber ich würde da nicht reingehen wollen …
+6		I tried to go in there... but those sounds...	Ich habe versucht, hineinzugehen … aber diese Geräusche …
+7		And I thought in here I could get away from all the horrors outside...	Und ich dachte, ich könnte hier drin all den Schrecken da draußen entfliehen …
+#	Announcers		
+8	Quest	Search for the remaining sheets!	Suche die übrigen Notenblätter!
+9	Normal	Sheets of music: <count/>/3	Notenblätter: <count/>/3
+10	Quest	Talk to the leader of the orchestra!	Sprich mit dem Leiter des Orchesters!
+11	Quest	Destroy the Colorcage.	Zerstöre den Farbenkäfig.
+12	Quest	Leave through the bleak tunnel!	Geh durch den Bleichetunnel!
+13	Quest	Find the rest of the pages!	Finde die übrigen Seiten!
+14	Quest	Explore the caves!	Erkunde die Höhlen!
+15	Quest	Escape from the crumbling caves!	Entkomme aus den einstürzenden Höhlen!
+16	Normal	Sheets of music: <count/>/3	Notenblätter: <count/>/3
+17	Quest	Talk to the conductor.	Sprich mit dem Dirigenten.
+18	Quest	Find a blue flower!	Finde eine blaue Blume!
+#	Dialogue 0		
+19	Spirit_Blue	Oh, wow. This is HORRIBLE!<br/>How can you do this to me?!<br/>She will never sing like this!	Oh, nein. Das ist ja FURCHTBAR! Wie könnt ihr mir das antun?! So wird sie niemals singen!
+20	NPC_Normal_1	Yes, indeed. I'm very sorry,<br/>and more than a little embarrassed.<br/>It looks like we've lost our sheets of music!<br/>If you help us retrieve them,<br/>we'll play for you in a way the Great Colortown Orchestra is famous for,<br/>and we'll play a proper introduction<br/>for the great Marla!	Ja, wirklich. Es tut mir sehr leid und es ist mir auch sehr peinlich! Anscheinend haben wir unsere Notenblätter verloren! Helft uns, sie wiederzufinden. Dann zeigen wir euch, wie gut das Große Farbstädter Orchester in Wahrheit spielen kann. Und wir spielen eine würdige Einleitung für die großartige Marla!
+21	Bubble After Dialogue	Find our 3 sheets of music!	Findet unsere 3 Notenblätter!
+#	Dialogue 1		
+22	Spirit_Blue	The way out is blocked! But now I've regained my inner peace and fortitude,<br/>I can help by shielding you!	Der Weg nach draußen ist versperrt! Aber nun, da ich meinen inneren Frieden und meine Tapferkeit wiedergewonnen habe, kann ich helfen, indem ich einen Schild forme!
+23	Spirit_Blue	Then we can pass through Bleakness for a short period of time and take this way out!	So können wir für eine kurze Zeit Bleiche passieren und auf diesem Weg nach draußen gelangen!
+#	Dialogue 2		
+24	NPC_Normal_1	Excellent work! Get ready for the greatest musical experience of your life.<br/>Fellow musicians! Take up your instruments!	Großartige Arbeit! Macht euch bereit für das größte Musikerlebnis eures Lebens. Musiker! Greift zu euren Instrumenten!
+#	Dialogue 3		
+25	NPC_Normal_1	Hello there! I assume you've come to hear the great Marla sing?	Guten Tag! Ich nehme an, ihr seid hier, um die großartige Marla singen zu hören!
+26	Spirit_Blue	Marla... yes that's why we've come to this dark and dismal place. Please, make her sing!	Marla … ja, sie ist der Grund, weshalb wir an diesen düsteren, trostlosen Ort gekommen sind. Bitte lass sie singen!
+27	NPC_Normal_1	I'd love to! But this bleak stuff has frozen every single one of my musicians ... Marla is the greatest singing plant in Tinkerworld, but boy is she a diva! She'll only indulge us with a song if my orchestra plays a proper introduction for her.	Das täte ich liebend gern. Doch dieses bleiche Zeug hat alle meine Musiker erstarren lassen … Marla ist die beste singende Pflanze in ganz Tinkerworld, aber sie ist so eine Diva! Sie ist nur dann bereit, uns ein Lied zu schenken, wenn mein Orchester eine passende Einleitung für<br/>sie spielt.
+28	Spirit_Blue	Then let us unbleak these musical geniuses! For I am in dire need of distraction<br/>from this cruel and unhealthy world in which we have to dwell.	Dann lasst uns diese musikalischen Wunderkinder entbleichen! Ich benötige dringend eine Ablenkung von dieser grausamen und kranken Welt, in der wir leben.
+29	Bubble After Dialogue	Please make the Bleakness go away!	Bitte beseitige die Bleiche!
+#	Dialogue 4		
+30	Spirit_Blue	Huh?! What was that?	Huch?! Was war das?
+31	Spirit_Red	The ground is shaking!<br/>It sounds like an earthquake!	Der Untergrund erzittert! Es klingt wie<br/>ein Erdbeben!
+32	Spirit_Red	We must get out of here! Come on everyone!	Wir müssen hier raus! Lasst uns alle schnell gehen!
+33	NPC_Normal_1	...	…
+34	Spirit_Red	Come on!	Kommt!
+35	Spirit_Blue	We've got to go!	Wir müssen gehen!
+36	NPC_Normal_1	...<br/>No.	… Nein.
+37	NPC_Normal_1	We are the Great Colortown Orchestra...	Wir sind das Große Farbstädter Orchester …
+38	NPC_Normal_1	It's our job to make beautiful music...	Unsere Aufgabe ist es, herrliche Musik zu machen …
+39	NPC_Normal_1	So we will play on...	Und so spielen wir weiter …
+40	NPC_Normal_1	... until the end.	… bis zum Ende.
+41	Spirit_Red	...	…
+42	Spirit_Blue	... but... 	… aber … 
+43	NPC_Normal_1	Everybody...	Alle zusammen …
+44	NPC_Normal_1	... PLAY!	… SPIELT!
+45	Bubble After Dialogue	We will play on until the end! Good luck, Koru!	Wir spielen weiter bis zum Ende! Viel Glück, Koru!
+#	Dialogue 5		
+46	NPC_Normal_1	So we shall begin!<br/>The conductors will demand colors from you!<br/> Use <move/> to select a target.<br/>Then press <red/>, <green/> or <blue/> to dish out the color.	Fangen wir an! Die Dirigenten werden Farben von dir anfordern! Benutze <move/>, um ein Ziel auszuwählen. Dann drücke <red/>, <green/> oder <blue/>, um die Farbe auszuteilen.
+#	Dialogue 6		
+47	Spirit_Blue	So we've finally arrived<br/>inside the gloomy caves of Blue Creek! What a sad and depressing place...<br/>no sunlight caressing my delicate skin.<br/>Damp, moist air fills my lungs... hah,<br/>let us find this sister of my Eva,<br/>because it might bring me some joy,<br/>if only for a few seconds.	Endlich sind wir in den düsteren Höhlen Blaubachs angekommen! Welch ein trister und deprimierender Ort … kein Sonnenlicht liebkost meine zarte Haut. Modrig-feuchte Luft füllt meine Lungen … ha, lasst uns die Schwester meiner Eva finden. Sie mag mir etwas Freude verschaffen, wenn auch nur für wenige Sekunden.
+#	Dialogue 7		
+48	NPC_Admiral	Koru, Tap! You made it! I admit I was beginning to get a little worried! Bleakness has flooded the whole of Blue Creek! Fortunately I managed to evacuate all the citizens on to my ship. We were hoping to meet you here,<br/>as the main entrance has caved in.	Koru, Tap! Ihr habt es geschafft! Ich gebe zu, allmählich habe ich mir Sorgen gemacht! Die Bleiche hat ganz Blaubach überflutet! Zum Glück konnte ich alle Einwohner auf mein Schiff evakuieren. Wir haben gehofft, ihr würdet es hierher schaffen, nachdem der Haupteingang eingestürzt war.
+49	Main_Sheep	We just made it thanks to Blue here!	Dass wir es geschafft haben, haben wir Blau<br/>zu verdanken!
+50	Spirit_Blue	Indeed! Enough of this sadness! From now on we shall confront life's challenges with the fortitude of a white knight in shining, golden armor!<br/>We'll quickly go back to the Market District!	In der Tat! Genug der Trauer! Von nun an werden wir uns den Widrigkeiten des Lebens mit der Tapferkeit eines weißen Ritters in goldglänzender Rüstung entgegentreten! Wir sollten schnell zum Marktbezirk zurückkehren!
+51	NPC_Admiral	Ha! That's the spirit! Alright, jump on board my boat and we'll return to the city!	Ha! So ist es recht! Alles klar, kommt an Bord meines Schiffes, dann kehren wir zur Stadt zurück!
+52	Bubble After Dialogue	Jump on board the boat so we can sail to the Market!	Spring an Bord, damit wir zum Marktbezirk segeln können!
+#	Dialogue 8		
+53	Spirit_Blue	Here are the ragged pages we found deep inside the womb of these vast caverns.<br/>Now please, make me feel again what I've longed to feel for so long.<br/>Let your music lead in to her beautiful singing.	Hier habt ihr die abgegriffenen Seiten, die wir tief im Innersten dieser unermesslichen Höhlen gefunden haben. Bitte lasst mich nun wieder fühlen, was ich mir so lange Zeit ersehnt habe. Lasst eure Musik der Auftakt ihres bezaubernden Gesanges sein.
+54	NPC_Normal_1	It'll be my pleasure! I'll need your help though, my monkey friend. You shall take my spot, so the Great Colortown Orchestra will follow your moves as the conductor! Let me know when you're ready!	Es wird mir ein Vergnügen sein! Allerdings brauche ich deine Hilfe, Freund Koru. Du sollst meinen Platz einnehmen und das Große Farbstädter Orchester dirigieren! Sag Bescheid, wenn du so weit bist!
+#	Dialogue 9		
+55	NPC_Normal_1	Great! Grab the rest and we'll blow you away with our grand performance!	Großartig! Hol noch den Rest, dann kann unser imponierender Auftritt beginnen!
+56	Bubble After Dialogue	Great! Now find the rest as well!	Großartig! Nun finde auch den Rest!
+#	Dialogue 10		
+57	Spirit_Blue	Oh my... it's still abysmal.<br/>You should try harder if you want<br/>to make them sound even vaguely acceptable.	Gute Güte … das ist noch immer miserabel. Du musst dich schon ein wenig anstrengen, wenn das auch nur halbwegs akzeptabel klingen soll.
+#	Dialogue 11		
+58	Spirit_Blue	Oh, wow! That was beautiful! I feel... kind of... refreshed in a way that I couldn't even imagine before! I'm ready for great deeds, for challenges and opportunities!	Oh, wow! Das war wunderbar! Ich fühle mich … irgendwie … erfrischt auf eine Art, die nie für möglich gehalten hätte! Ich bin bereit für große Taten, für Herausforderungen und Chancen!
+59	Spirit_Red	Finally! If I'd have had to listen to your whining a minute longer I would have SNAPPED!	Endlich! Noch eine Minute länger von deinem Gejammer und ich wäre DURCHGEDREHT!
+60	Spirit_Blue	I am so sorry, brother! Goodbye sadness, welcome the bittersweet embrace of melancholy!	Tut mir wirklich leid, Bruder! Leb wohl, Trauer – willkommen sei die bittersüße Umarmung<br/>der Melancholie!
+61	Spirit_Red	Oh my gosh!	Ach, du liebe Güte!
+62	Spirit_Red	Huh?	Häh?
+63	Bubble After Dialogue	Glad the Great Orchestra of Colortown could help!	Ich freue mich, dass das Große Farbstädter Orchester helfen konnte!
+#	Dialogue 12		
+64	NPC_Big_1	Are you looking for Marla, the singing flower? She's further inside the cave, but those horrible sounds that were coming out from there...<br/>I wouldn't go in there if I were you.	Sucht ihr nach Marla, der singenden Blume? Sie ist tiefer im Inneren der Höhle. Aber von da kamen diese fürchterlichen Geräusche … An eurer Stelle würde ich da nicht reingehen.

@@ -1,0 +1,120 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		I can't leave now! I've got to fix these pipes!	Ich kann jetzt nicht gehen! Ich muss diese Rohre reparieren!
+1		Stay out of our neighborhood!	Haltet euch von unserer Nachbarschaft fern!
+2		I... didn't expect that.	Das … hatte ich nicht erwartet.
+3		Oohh... I hope nobody stole my stuff while I couldn't move.	Oohh … Ich hoffe, niemand hat mein Zeug gestohlen, während ich steif gefroren war.
+4		Thanks man, my neck was killing me.	Danke, Mann, mein Genick hat mich fast umgebracht.
+5		Get lost ape face! This is OUR treasure!	Hau ab, Affengesicht! Dieser Schatz gehört UNS!
+6		Is it just me or are these symbols guiding us?	Kommt es mir nur so vor oder führen diese Zeichen uns irgendwo hin?
+7		Thanks, man!	Danke, Mann!
+8		Clear the path with Bomber!	Räume den Weg mit Bomber!
+9		The Red Gang is at the dome right now. Be careful.	Die Rote Bande ist gerade beim Tempel. Sei vorsichtig.
+10		If you were one of us, it would cost half. But you're not.	Wenn du einer von uns wärst, würde es nur halb so viel kosten. Aber das bist du nicht.
+11		I won't let you use the switch!	Ich werde nicht zulassen, dass du den Schalter betätigst!
+12		There's Bomber! Can you bring him down?	Da ist Bomber! Kannst du ihn runter holen?
+13		Hey ape face! This is between me and Brik!	Hey Affengesicht! Das ist eine Sache zwischen mir und Brik!
+14		Are you kidding me? Way too expensive!	Machst du Witze? Das ist viel zu teuer!
+15		Don't you get it?! We have to leave here!	Kapierst du das nicht?! Wir müssen hier weg!
+16		I HATE GREEN WEEDS!!!	ICH HASSE GRÜNES UNKRAUT!!!
+17		Stay out of this, kid!	Halt dich da raus, Kleiner!
+18		Back off. I'm standing here!	Weg da. Ich stehe hier!
+19		Use <throwmode/> and <red/> to throw color at Bomber.	Schleudere mit <throwmode/> und <red/> Farbe auf Bomber.
+20		Y-you didn't forget about me! Awesome!	D-du hast mich nicht vergessen! Klasse!
+21		Nice, your fists spray a red color!	Cool, deine Fäuste versprühen rote Farbe!
+22		Defeat those Bleakies so we can move through.	Besiege diese Bleichies, damit wir dort hindurch können.
+23		You wimpy Outers could never do our job.	Ihr schwächlichen Außies könntet unsere Arbeit niemals machen.
+24		This is it, people! Give it all you've got!	Jetzt gilt's, Leute! Legt euch voll ins Zeug!
+25		This is it, people! Give it all you've got!	Jetzt gilt's, Leute! Legt euch voll ins Zeug!
+26		Now be careful! The color red makes him explode!	Sei jetzt vorsichtig! Die Farbe Rot lässt ihn explodieren!
+27		Hah, finally breathing again!	Hah, endlich wieder atmen!
+28		Mum! Don't patronize me!	Mama! Hör auf, mich zu bevormunden!
+29		Colored parrots like you are not allowed into our dome!	Bunte Vögel wie du dürfen nicht in unseren Tempel!
+30		We'll show that ugly slime not to mess with the Reds!	Wir werden diesem Schleim zeigen, dass er sich nicht mit Roten anlegen sollte!
+31		Thanks! Where is everyone?	Danke! Wo sind denn alle?
+32		Hey look, it's Koru!	Hey, seht mal, da ist Koru!
+33		Thanks man! I thought I was done for.	Danke, Mann! Ich dachte schon, mit mir wäre es aus.
+34		The symbols... they're leading us to the Red Dome!	Die Zeichen … sie führen uns zum Roten Tempel!
+35		We use color to stop the white stuff.	Wir halten das weiße Zeug mit Farbe auf.
+36		All the others have hightailed it already. Cowards!	Alle anderen haben sich schon aus dem Staub gemacht. Diese Feiglinge!
+37		I'm sure one of you Outers is responsible for this.	Ich bin mir sicher, dass einer von euch Außies dafür verantwortlich ist.
+38		T-the way to the Market District... it's blocked!	D-der Weg zum Marktbezirk … Er ist blockiert!
+39		W-what are we supposed to do now?	W-was sollen wir jetzt machen?
+40		This is my home! I have enough color to fight off that slime!	Das hier ist mein Zuhause! Ich habe genügend Farbe, um diesen Schleim abzuwehren!
+41		Do you have everything? Don't forget your scale brush!	Hast du auch alles? Vergiss deine Schuppenbürste nicht!
+42		Thanks, man! I don't remember anything...	Danke, Mann! Ich kann mich an nichts erinnern …
+43		Hold <throwmode/> and press <red/> to throw color. Use <move_camera/> to aim.	Halte <throwmode/> gedrückt und drücke <red/>, um mit Farbe zu werfen. Ziele mit <move_camera/>.
+44		Man, this is bad...	Oh Mann, das ist übel …
+45		This way to the Market District!	Hier geht's zum Marktbezirk!
+46		Come on Koru, move it!	Komm schon, Koru, beweg dich!
+47		Come on guys, faster!	Kommt, Leute, schneller!
+48		Place Bomber here, and then make him explode.	Platziere Bomber hier und lass ihn dann explodieren.
+#	Announcers		
+49	Quest	Fight the Bleakies on the bridge.	Bekämpfe die Bleichies auf der Brücke.
+50	Quest	Use Bomber to clear the way.	Räume den Weg mit Bomber.
+51	Quest	Follow the red symbols.	Folge den roten Zeichen.
+52	Quest	Escort Muddy's group to the docks.	Eskortiere Muddys Gruppe zu den Docks.
+53	Quest	Find Bomber.	Finde Bomber.
+54	Normal	Marker updated!	Markierung aktualisiert!
+55	Quest	Free the color.	Setz die Farbe frei.
+56	Quest	Head for the Market District.	Geh zum Marktbezirk.
+57	Quest	Head for the Market District.	Geh zum Marktbezirk.
+#	Dialogue 0		
+58	Main_Sheep	What's taking you guys so...	Warum braucht ihr Jungs so …
+59	Main_Sheep	... hey, where did they go?!	… Hey, wo sind sie hin?!
+60	Main_Sheep	D-don't tell me they left us behind!	S-sag bloß, sie haben uns zurückgelassen!
+61	NPC_Bolzo	Hey Koru! Wool sack! Down here!	Hey Koru! Wollsack! Hier unten!
+62	NPC_Bolzo	Are you two having fun up there?<br/>Come on, jump!	Habt ihr zwei euren Spaß da oben? Kommt schon, springt!
+#	Dialogue 1		
+63	NPC_Normal_1	Are you from the Outer District too?	Kommt ihr auch aus dem Außenbezirk?
+64	Main_Sheep	Yes, and we really need you to open that gate.	Ja, und wir müssen dich dringend bitten, das Tor<br/>zu öffnen.
+65	NPC_Normal_1	I'll give you the same advice I gave the others.<br/>This is the Red District.<br/>We process colored dust into high quality color.<br/>We love our work and hate to be disturbed.<br/>Especially by people who don't share our color.	Ich gebe euch denselben Rat, den ich den anderen gegeben habe. Das ist der Rote Bezirk. Wir verarbeiten farbigen Staub zu Farbe von höchster Qualität. Wir lieben unsere Arbeit und hassen es, gestört zu werden. Besonders von Leuten, die nicht dieselbe Farbe haben wie wir.
+66	NPC_Normal_1	You can imagine how edgy we are right now.<br/>Stay away from everyone who's bright red. Understood?	Ihr könnt euch vorstellen, wie angespannt wir momentan sind. Haltet euch von jedem fern, der knallrot ist. Verstanden?
+67	Main_Sheep	Oh, this is going to be fun. OK, understood!	Oh, das kann ja heiter werden. Alles klar, verstanden!
+68	NPC_Normal_1	Good. Open the gate and go through.<br/>I'll close it behind you.	Gut. Öffnet das Tor und geht hindurch. Ich werde es hinter euch schließen.
+#	Dialogue 2		
+69	Spirit_Red	THERE'S SO MANY OF THEM!	ES SIND SO VIELE!
+70	Spirit_Red	Hah... I bet we're not done yet! But seeing how you fight against them...<br/>Your courage is inspiring!	Hah … Ich wette, wir sind noch nicht fertig! Aber wenn ich sehe, wie du gegen sie kämpfst … Dein Mut ist eine Inspiration!
+71	Spirit_Red	I ...	Ich …
+72	Spirit_Red	I HAVEN'T FELT LIKE THIS FOR AGES!!!	ICH HABE MICH SCHON EINE EWIGKEIT NICHT MEHR SO GEFÜHLT!!!
+73	Spirit_Red	You have unlocked my true power!<br/>It'll make you much stronger and this is just what we need right now!	Du hast meine wahre Macht freigesetzt! Sie wird dich viel stärker machen - genau, was wir jetzt brauchen!
+74	Spirit_Red	See that gauge below your health bar? You can fill it by punching enemies<br/>or collecting power drops.	Siehst du die Leiste unter deiner Gesundheitsanzeige? Du kannst sie füllen, indem du Feinde schlägst oder Machtkugeln einsammelst.
+75	Spirit_Red	When it's full, you can use my power. It will stay active until the meter is depleted.	Wenn sie voll ist, kannst du meine Macht nutzen. Sie bleibt aktiviert, bis die Anzeige wieder leer ist.
+76	Spirit_Red	NOW! Press <redbuff/> to trigger my RAGE POWER!	Drücke <redbuff/> und aktiviere meine RASEREI!
+#	Dialogue 3		
+77	NPC_Farmer	Koru! Boy, am I glad to see that you made it!	Koru! Junge, bin ich froh zu sehen, dass ihr es geschafft habt!
+78	Main_Sheep	Good to see you too, gramps.<br/>What are you all doing here?<br/>I thought everyone was heading for the Market District.	Es ist auch schön, dich zu sehen, Alterchen. Was macht ihr alle denn hier? Ich dachte, dass sich alle zum Marktbezirk begeben wollten.
+79	NPC_Farmer	Well there's a problem! As all the streets are blocked we'll have to use the canals. There are no boats left, so we came here to fetch some materials to tinker new ones. 	Nun, es gibt da ein Problem! Da alle Straßen blockiert sind, werden wir die Kanäle nutzen müssen. Es sind keine Boote mehr übrig, deshalb sind wir hierher gekommen, um etwas Material zu besorgen, damit wir neue basteln können. 
+80	NPC_Farmer	We were about to head back when some buildings collapsed and are now blocking the way back.	Wir waren gerade auf dem Rückweg, als ein paar Gebäude einstürzten. Jetzt versperren sie den Weg zurück.
+81	Spirit_Red	DON'T SAY ANY MORE!!	SPRICH NICHT WEITER!
+82	Spirit_Red	Sorry, I mean... don't say any more! I have the solution to our problems!	Entschuldigung, ich meine … Sprich nicht weiter! Ich habe die Lösung für unsere Probleme!
+83	NPC_Farmer	Ho ho, Red Spirit!<br/>How did you get him out of<br/>that cozy dome of his, Koru?	Hoho, Roter Geist! Wie hast du ihn aus seinem kuschligen Tempel rausgekriegt, Koru?
+84	Spirit_Red	He's a Tinker, old man!<br/>And since he's the only one in Colortown,<br/>he's probably the last chance this city has.	Er ist ein Tinker, alter Mann! Und da er der einzige in Farbstadt ist, ist er wahrscheinlich die letzte Hoffnung, die der Stadt noch bleibt.
+85	NPC_Farmer	A Tinker!<br/>I knew there was something about that boy.	Ein Tinker! Ich wusste, dass dieser Junge etwas Besonderes ist.
+86	Main_Sheep	Uhm, focusing on getting out of here...	Ähm, kommen wir wieder zu dem Problem, wie<br/>wir hier raus kommen …
+87	Spirit_Red	Right, right!<br/>So, my power can do more than punching Bleakies. If we can find one of those small mushroom creatures, we can get past that rubble.	Richtig, richtig! Also, meine Macht vermag mehr, als nur Bleichies zu verprügeln. Wenn es uns gelingt, eins dieser kleinen Pilzwesen zu finden, kommen wir an den Trümmern vorbei.
+88	NPC_Farmer	You mean like Bomber?<br/>He was around here somewhere.<br/>Try that path to your right.	Du meinst so eines wie Bomber? Er war hier irgendwo. Sieh mal auf dem Weg zu deiner Rechten nach.
+89	Bubble After Dialogue	Bomber should be up that path to your right.	Bomber sollte am Ende des Wegs zu deiner Rechten sein.
+#	Dialogue 4		
+90	NPC_Farmer	What's going on here?	Was ist denn hier los?
+91	NPC_Bolzo	Nothing important! Just hand over the materials so we can get to work.	Nichts wichtiges! Gebt uns einfach das Material, damit wir loslegen können.
+92	NPC_CombatTeacher	Don't listen to him. All he and his friends can do is break things! I bet they don't even know what a tool looks like!	Hör nicht auf ihn. Er und seine Freunde können nichts anderes, als Sachen kaputt machen! Ich wette, sie wissen nicht einmal, wie<br/>Werkzeug aussieht!
+93	NPC_Farmer	Stop it, both of you! The last thing we need now is you two fighting.	Schluss damit, alle beide! Das Letzte, was wir jetzt gebrauchen können, ist ein Kampf<br/>zwischen euch.
+94	NPC_CombatTeacher	Who's fighting? All I'm saying is I won't trust these brats with our last chance to escape.	Wer kämpft denn hier? Ich sage doch nur, dass ich unsere letzte Fluchtmöglichkeit nicht diesen Lümmeln überlassen würde.
+95	NPC_Bolzo	And what about you, old man? I can build 10 boats before you even lift the hammer.	Und was ist mit dir, alter Mann? Bis du den Hammer hochgehoben hast, hab ich schon zehn Boote gebaut.
+96	NPC_Bolzo	Big words aren't enough when you have to be fast...	Große Sprüche reichen nicht, wenn man schnell sein muss …
+97	NPC_Bolzo	... wait, what's that noise?!	… Moment mal, was ist das für ein Lärm?!
+98	Main_Player	 	 
+99	NPC_CombatTeacher	What are we doing?! We have to build those boats, and fast.	Was machen wir denn?! Wir müssen diese Boote bauen, und zwar schnell.
+100	NPC_Bolzo	Just what I thought. What are the odds, huh? OK, everyone to the hammers!	Ich hab genau dasselbe gedacht. Kaum zu glauben, was? Okay, alle Mann an die Hämmer!
+101	NPC_Farmer	Finally! I thought they'd never stop. Koru, you can leave the boatbuilding to us.	Endlich! Ich dachte schon, sie würden niemals aufhören! Koru, du kannst das Bauen der Boote<br/>uns überlassen.
+102	NPC_Farmer	I really don't like seeing<br/>those Bleakies on the bridge.<br/>You'd better head up there<br/>and make sure they don't get to us.	Die Bleichies auf der Brücke gefallen mir ganz und gar nicht. Du solltest dorthin gehen und sicherstellen, dass sie uns nicht erreichen.
+#	Dialogue 5		
+103	NPC_Normal_1	What's monkey brain doing here?<br/>Boys, we can't let him into the Red Dome.<br/>Bolzo has enough problems as it is.<br/>Protect the switch!	Was macht denn Affenhirn hier? Jungs, wir dürfen ihn nicht in den Roten Tempel lassen. Bolzo hat so schon genug Probleme.<br/>Beschützt den Schalter!
+#	Dialogue 6		
+104	NPC_Normal_1	Man, you really pack a punch, you know that?	Mann, du kannst ganz schön austeilen, weißt du das?
+105	Main_Sheep	Are you guys serious?! Have you got nothing better to do right now than pick a fight with us?	Meint ihr Jungs das ernst?! Habt ihr gerade nichts Besseres zu tun, als einen Streit mit uns vom Zaun zu brechen?
+106	NPC_Normal_1	It's not that, man. A few of us were drained by that white stuff.<br/>The boss is looking for a way to fix them.	Das ist es nicht, Mann. Ein paar von uns wurden von dem weißen Zeug entfärbt. Der Boss sucht nach einem Mittel, sie zu heilen.
+107	Main_Sheep	And we'll help him if that's what it takes. But people back at the square need help right now.	Und wir werden ihm helfen, wenn es sein muss. Aber die Leute auf dem Platz brauchen jetzt Hilfe.
+108	Main_Sheep	So quit lazing around and get your scaly butts over there!	Also hört auf zu faulenzen und bewegt eure schuppigen Hintern dorthin!
+109	NPC_Normal_1	OK, fine! But if anything happens to the boss, we'll grind you to bits, understand?! Let's go Red Gang!	Na schön! Aber wenn dem Boss irgendetwas passiert, zermahlen wir euch zu Staub, kapiert?! Auf geht's, Rote Bande!

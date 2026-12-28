@@ -1,0 +1,41 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		Colortown is broken, its people are divided.	Farbstadt ist kaputt, seine Einwohner entzweit.
+1		The solution to this problem is hidden inside the tower.	Die Lösung für dieses Problem verbirgt sich im Turm.
+2		This is the dreamscape, where ideas and thoughts come from.	Dies ist die Traumlandschaft, wo Ideen und Gedanken entstehen.
+3		I think that was a memory. Colortown used to be like this.	Ich glaube, das war eine Erinnerung. So war Farbstadt einst.
+4		I think you've seen what we're up against.	Ich denke, du hast gesehen, womit wir es zu tun haben.
+5		And I think we're almost there!	Und ich glaube, wir sind fast da!
+6		Your friend Tap is over there! Let's see how he's doing.	Dein Freund Tap ist da drüben! Lass uns nachsehen, wie es ihm geht.
+7		Let's move on.	Lass uns weitergehen.
+8		Look, over there. That must be Muddy's dream.	Sieh mal, da drüben. Das muss Muddys Traum sein.
+9		Maybe we'll even see dreams of your friends.	Vielleicht sehen wir sogar Träume deiner Freunde.
+10		Let's go. I'll explain everything on the way.	Lass uns gehen. Unterwegs werde ich alles erklären.
+11		Huh, what's on this next platform?	Hä, was ist auf der nächsten Plattform?
+12		We'll use it as a shortcut to the tower.	Wir werden sie als Abkürzung zum Turm verwenden.
+#	Announcers		
+13	Quest	Find the way to the tower.	Finde den Weg zum Turm.
+#	Dialogue 0		
+14	Spirit_Purple	Here it is: the gate to the tower.<br/>Phew, that was quite a journey.<br/>I like being here though.<br/>The other Color Spirits used to, as well...	Hier ist es: das Tor zum Turm. Puh, das war eine ganz schöne Reise. Aber ich bin gerne hier. Und die anderen Farbgeister waren es einst auch …
+15	Spirit_Purple	Never mind.<br/>Let's enter the tower.<br/>Be careful! There could be guards on the other side.	Aber egal. Lass uns den Turm betreten. Sei vorsichtig! Auf der anderen Seite könnten<br/>Wachen sein.
+#	Dialogue 1		
+16	NPC_Farmer	Hey Koru. No work today.	Hey Koru. Heute gibt es nichts zu tun.
+17	NPC_Farmer	Why not visit the other districts?<br/>I bet the Red citizens would love to see your combat moves.	Warum besuchst du nicht mal die anderen Bezirke? Ich wette, die Roten Bürger würden sehr gerne mal deine Kampftechniken sehen.
+18	NPC_Farmer	Or climb around the great green windmill?<br/>You could also show off your tinkering skills to the inhabitants of the Blue District!	Oder warum kletterst du nicht die große grüne Windmühle hoch? Du könntest den Einwohnern des Blauen Bezirks auch deine<br/>Bastelkünste zeigen!
+19	NPC_Farmer	Don't be shy.<br/>We're all friends here in Colortown.	Du musst nicht schüchtern sein. Hier in Farbstadt sind wir alle Freunde.
+#	Dialogue 2		
+20	Main_Sheep	And that is why you should never, ever show pictures of bugs to Koru.	Und deshalb sollte man Koru niemals im Leben Bilder von Käfern zeigen.
+21	NPC_Normal_1	You're so smart, Tap. No one in Colortown knows more than you!	Du bist so schlau, Tap. Niemand in Farbstadt weiß mehr als du!
+22	NPC_Small_1	You're the coolest person ever!<br/>I wish I could be like you!	Du bist der Coolste, den es gibt! Ich wünschte, ich könnte so sein wie du!
+23	NPC_Big_1	Why, I propose that everyone should be like you!	Also, ich schlage vor, dass jeder so sein sollte wie du!
+24	NPC_Bolzo	Tap, I'm very sorry I hurt you. Only I could be so incredibly stupid! Please, let's be friends.	Tap, es tut mir sehr leid, dass ich dir wehgetan habe. Nur ich konnte so unglaublich dumm sein! Bitte lass uns Freunde sein.
+25	Spirit_Purple	Wow, your little friend has quite an ego.<br/>But he's looking much better now.	Wow, dein kleiner Freund hat ein ziemlich großes Ego. Aber er sieht jetzt schon viel besser aus.
+26	Spirit_Purple	That dream was exactly what he needed.<br/>I'm sure he'll be alright again soon.	Dieser Traum war genau das, was er gebraucht hat. Ich bin mir sicher, dass es ihm bald wieder gut<br/>gehen wird.
+#	Dialogue 3		
+27	Spirit_Purple	Now, this looks more like present day. Let's see how colorful this city has become.	Das sieht doch mehr nach der Gegenwart aus. Mal sehen, wie bunt diese Stadt geworden ist.
+28	NPC_Normal_1	You're both stupid! Red is the best color of all! Green and Blue stink!	Ihr seid beide blöd! Rot ist die beste Farbe von allen! Grün und Blau sind doof!
+29	NPC_Big_1	Why do you say things like that?!	Warum sagst du so etwas?!
+30	NPC_Small_1	I'm not listening! I'M NOT LISTENING!	Ich hör gar nicht zu! ICH HÖR GAR NICHT ZU!
+31	NPC_Normal_1	Eh, who needs you! I'm going back to the Red District where only Red citizens are allowed.	Pah, wer braucht euch schon! Ich gehe wieder in den Roten Bezirk, wo nur Rote Bürger erlaubt sind.
+32	NPC_Small_1	S-so?! The Green District is the only place I'm safe from people like you!	A-ach ja?! Der Grüne Bezirk ist der einzige, in dem ich vor Leuten wie dir sicher bin!
+33	NPC_Big_1	I must get away from you. Back to the Blue District!	Ich muss weg von euch. Zurück zum Blauen Bezirk!

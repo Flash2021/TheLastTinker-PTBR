@@ -1,0 +1,65 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		I don't want to go back to that singing flower that is so bad!	Ich will nicht zu dieser schief singenden Blume zurück!
+1		The code is: <red/>, <blue/>, <green/>, <blue/>, <red/>.	Der Code lautet: <red/>, <blue/>, <green/>, <blue/>, <red/>.
+#	Announcers		
+2	Quest	Make the tulip blue again.	Mach die Tulpe wieder blau.
+3	Quest	Open the gate.	Öffne das Tor.
+4	Quest	Defeat all the enemies.	Besiege alle Feinde.
+5	Quest	Find a way to the blue tulip.	Finde einen Weg zu der blauen Tulpe.
+6	Quest	Return to the tulip.	Kehre zu der Tulpe zurück.
+7	Quest	Defeat all the blue enemies to open the gate. (<counter=10>)	Besiege alle blauen Gegner, um das Tor zu öffnen. (<counter=10>)
+8	Quest	Find Biggs to colorize the tulip.	Finde Biggs, um die Tulpe einzufärben.
+9	Quest	Leave the dome and help the Admiral!	Verlasse den Tempel und hilf dem Admiral!
+10	Quest	Find the Blue Spirit!	Finde den Blauen Geist!
+#	Dialogue 0		
+11	Spirit_Blue	Oh my.<br/>The Bleakness must have ruined her voice!<br/>How horrible!	Oh nein. Die Bleiche muss ihre Stimme ruiniert haben! Wie furchtbar!
+12	Spirit_Blue	Her beautiful singing has faded.<br/>What did I do wrong?<br/>Why couldn't I take care of her?	Ihr bezaubernder Gesang ist verstummt. Was habe ich falsch gemacht? Warum konnte ich nicht für sie sorgen?
+13	Main_Sheep	But it is not your fault.<br/>You can't take the blame for the actions of others.<br/>If you had another flower to take care of...<br/>I'm sure you'd do admirably.	Das ist doch nicht deine Schuld. Du bist nicht für die Handlungen anderer verantwortlich. Wenn du eine andere Blume in deiner Obhut hättest …würdest du es sicher prima machen.
+14	Spirit_Blue	She has a sister who lives in the cave nearby.<br/>I hope she sings as well as Eva used to.	Sie hat eine Schwester, die hier in der Nähe in einer Höhle lebt. Ich hoffe, sie singt genauso gut, wie Eva es einst konnte.
+15	Main_Sheep	Perfect. You just tag along and we'll take you to her.	Perfekt. Komm einfach mit, dann bringen wir dich zu ihr.
+16	Spirit_Blue	I guess.	Na gut.
+#	Dialogue 1		
+17	NPC_Big_1	There are creatures outside attacking us!<br/>The Admiral has sent for you!<br/>Please, hurry!	Da draußen sind Monster, die uns angreifen! Der Admiral verlangt nach dir! Bitte beeil dich!
+18	Bubble After Dialogue	It's horrible outside! Please go and help the Admiral!!	Draußen ist es scheußlich! Bitte geh dem Admiral helfen!!
+#	Dialogue 2		
+19	Main_Sheep	OK, let's find Blue, get his power and return to the Market District.<br/>Then we should be able to<br/>go through the portal. At last!	Okay, lass uns Blau finden, seine Macht gewinnen und zum Marktbezirk zurückkehren. Dann sollten wir durch das Portal gehen können. Endlich!
+#	Dialogue 3		
+20	Spirit_Blue	Eva... quick, colorize her,<br/>I must hear her beautiful voice!	Eva … schnell, färbe sie ein! Ich muss ihre wundervolle Stimme hören!
+21	Bubble After Dialogue	Colorize her to make her sing for me!	Färbe sie ein, damit sie für mich singt!
+#	Dialogue 4		
+22	Spirit_Blue	Bleak switches don't work. Maybe there is a way of colorizing them?	Bleiche Schalter funktionieren nicht. Vielleicht können wir sie irgendwie färben?
+#	Dialogue 5		
+23	Spirit_Blue	Look!	Sieh nur!
+24	Spirit_Blue	These mean creatures have walked over my beloved flowerbeds!	Diese fiesen Kreaturen sind über meine geliebten Blumenbeete getrampelt!
+25	Spirit_Blue	It made me so sad, and my sadness spilled over to them and paralyzed them. You can use <blue/> to stun those who are still mobile.<br/>A stunned enemy is especially vulnerable from behind. Now save my beloved flowerbeds.	Es hat mich so traurig gemacht, meine Traurigkeit ist übergeschwappt und hat sie erstarren lassen. Du kannst <blue/> einsetzen, um die zu betäuben, die noch laufen können. Ein betäubter Feind ist von hinten besonders verwundbar. Jetzt rette meine<br/>geliebten Blumenbeete.
+26	Spirit_Blue	When I know my garden is out of danger, I'll open the gate that leads to Eva.	Wenn ich weiß, dass mein Garten außer Gefahr ist, öffne ich das Tor zu Eva.
+27	Spirit_Blue	Oh... and mind the flowers while you're at it.	Oh … und pass auf die Blumen auf.
+#	Dialogue 6		
+28	Spirit_Blue	Use <blue/> on Biggs to make him weep a seed.	Setze <blue/> bei Biggs ein, um ihn einen Samen weinen zu lassen.
+29	Spirit_Blue	Its radiant aura will colorize bleak areas, remove Bleakness and recolorize bleak objects.	Seine leuchtende Aura wird gebleichte Bereiche einfärben, Bleiche entfernen und bleichen Objekten ihre Farbe wiedergeben.
+30	Spirit_Blue	If you plant a new one, the old one will disappear. The sad, sad cycle of life.	Wenn du einen neuen pflanzt, verschwindet der alte. Der traurige, traurige Kreislauf des Lebens.
+#	Dialogue 7		
+31	Spirit_Blue	Eva<br/>...<br/>What happened to you?	Eva … Was ist mit dir geschehen?
+32	Spirit_Blue	We need to find one of the mushroom folk.<br/>I saw one in the Chinese garden!<br/>It's right over there, let's make haste!	Wir müssen einen vom Pilzvolk finden. Ich habe einen im chinesischen Garten gesehen! Er ist gleich da drüben, Beeilung!
+#	Dialogue 8		
+33	Spirit_Blue	Use <blue/> on Biggs to make him weep a seed.	Setze <blue/> bei Biggs ein, um ihn einen Samen weinen zu lassen.
+34	Spirit_Blue	Its radiant aura will colorize bleak areas, remove Bleakness and recolorize bleak objects.	Seine leuchtende Aura wird gebleichte Bereiche einfärben, Bleiche entfernen und bleichen Objekten ihre Farbe wiedergeben.
+35	Spirit_Blue	If you plant a new one, the old one will disappear. The sad, sad cycle of life.	Wenn du einen neuen pflanzt, verschwindet der alte. Der traurige, traurige Kreislauf des Lebens.
+#	Dialogue 9		
+36	Spirit_Blue	Thanks for getting rid of<br/>these troublemakers.	Danke, dass du diese Unholde besiegt hast.
+37	Spirit_Blue	Don't think I didn't see you walk<br/>on my flowerbeds though...	Aber glaub nicht, ich hätte nicht gesehen, wie du auf meine Blumenbeete getreten bist …
+38	Spirit_Blue	Anyway, I will tell you the code now.	Egal, ich werde dir jetzt den Code sagen.
+#	Dialogue 10		
+39	Spirit_Blue	You see that blue tulip over there?	Siehst du die blaue Tulpe da drüben?
+40	Spirit_Blue	No?<br/>Me neither.<br/> Only that ugly white plant, where once my beautiful Eva, the bluest flower on this planet stood...	Nein? Ich auch nicht. Nur diese hässliche weiße Pflanze, die den Platz meiner wunderschönen Eva, der blausten Blume der Welt,<br/>eingenommen hat …
+41	Spirit_Blue	Every time something made me sad<br/>I looked at her...<br/>listened to her voice...<br/>and I was fine again.	Immer wenn ich traurig war, habe ich sie angesehen … und ihr zugehört … und schon ging es<br/>mir besser.
+42	Spirit_Blue	She was the bringer of happiness, the goddess of flowers... and now she is nothing.	Sie war die Überbringerin der Freude, die Göttin der Blumen … und jetzt ist sie nichts.
+43	Main_Sheep	Oh boy ... <br>What if we can make her sing again?	Oh Mann … Was, wenn wir sie wieder zum Singen bringen können?
+44	Spirit_Blue	Then I'll stay on your side<br/>and do my best to help you.	Dann bleibe ich bei euch und tue mein Bestes, euch<br/>zu helfen.
+#	Dialogue 11		
+45	Spirit_Blue	Look!	Sieh nur!
+46	Spirit_Blue	At least some of my precious flowerbeds survived the assault of these bleak tramplers!	Wenigstens sind einige meiner Blumenbeete sind diesen bleichen Trampeltieren entgangen!
+47	Spirit_Blue	Still Bomber is sad, crying out his deepest sorrows...	Doch Bomber ist traurig, er weint sich die Seele aus dem Leib …
+48	Spirit_Blue	Oh no! More tramplers! This can't be true! Not again!	Oh nein! Noch mehr Trampeltiere! Das darf nicht wahr sein! Nicht noch einmal!
+49	Spirit_Blue	Marvelous! Hurray to Bomber! Sadness hurray! You know if you use <blue/> on him you can make him do this, and it won't even hurt you!	Fabelhaft! Ein Hoch auf Bomber! Ein Hoch auf die Trauer! Wenn du <blue/> bei ihm einsetzt, wird er das wieder tun. Du tust dir nicht mal damit weh!

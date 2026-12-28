@@ -1,0 +1,63 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		I should learn how to do this myself!	Das will ich auch lernen!
+1		Man, how I missed that view...	Junge, wie ich diesen Anblick vermisst habe …
+2		Wow, I haven't been here like for ever.	Wow, ich war schon ewig nicht mehr hier.
+3		Wasn't that exciting, kids? We should do this again some day!	War das nicht aufregend, Kinder? Das sollten wir bald wieder machen!
+4		Psst, somebody's listening.	Psst, jemand hört uns zu.
+5		I've heard there are a lot of secrets hidden on this island.	Es heißt, auf dieser Insel seien viele Geheimnisse verborgen.
+6		Can't we just hide here? I don't wanna go...	Können wir uns nicht einfach hier verstecken? Ich will nicht gehen …
+7		That was MUCH more fun than I expected!	Das hat VIEL mehr Spaß gemacht als erwartet!
+8		Some people just want life to be more exciting, I guess.	Ich schätze, manche Leute brauchen einfach mehr Aufregung im Leben.
+9		It's so nice here. Why do we have to leave again?	Es ist so schön hier. Warum müssen wir wieder weggehen?
+10		You think we are safe here?	Meinst du, wir sind hier in Sicherheit?
+11		I think I am going to faint!	Ich glaube, ich werde ohnmächtig!
+12		Finally! Now let's find Doc Brown.	Endlich! Lass uns jetzt Doc Brown suchen.
+13		I think it's kind of boring here, really.	Eigentlich ist es hier ziemlich öde, finde ich.
+14		How do you know that?! I'll stay here, end of story!	Woher weißt du das?! Ich bleibe hier – basta!
+15		Hah, it'll take years to get those crates onto land.	Es wird Jahre dauern, diese Kisten an Land zu bringen.
+16		Don't worry, we'll come back when all this is over.	Keine Sorge, wir kommen wieder, wenn alles vorbei ist.
+17		T-the Bleakness is so close.	D-die Bleiche ist so nah!
+18		Get on board. We're heading for the windmill.	Komm an Bord! Wir nehmen Kurs auf die Windmühle.
+19		It looks like they're actually enjoying this.	Nanu? Es scheint ihnen sogar Spaß zu machen.
+20		When that tentacle grabbed us, I almost wet my shell!	Als dieser Tentakel uns geschnappt hat, hätte ich mir fast in den Panzer gemacht!
+21		Boy, I need some rest.	Junge, ich brauche eine Pause.
+22		Pack your things! We're leaving for the Market District.	Packt eure Sachen! Wir brechen zum Marktbezirk auf.
+23		Ooooh, I don't think I want to be here...	Ooooh, ich glaube, ich wäre lieber nicht hier …
+24		Come on, man! You can't stay here!	Na los, Mann! Du kannst nicht hierbleiben!
+25		I still can't believe we made it.	Ich kann kaum glauben, dass wir es geschafft haben.
+26		Who's building all these things? They're dangerous!	Wer bastelt diese Dinger? Die sind gefährlich!
+27		Don't forget you can use <green/> now.	Denk daran, dass du jetzt <green/> einsetzen kannst.
+28		Leaving all this behind... actually sounds like an adventure!	All dies zurückzulassen … klingt nach einem Abenteuer!
+29		Whoops...	Uuuupsi …
+30		Man, what a trip. Oh, hello monkey!	Was für eine Fahrt! Oh, hallo Affe!
+31		I always get lost around here ...	Hier verirre ich mich immer …
+32		I told you it wouldn't be too bad.	Ich habs ja gesagt: So schlimm wird es schon nicht.
+33		Don't worry, we won't let it catch us.	Keine Sorge, sie wird uns nicht einholen.
+34		What's happening on the other side of this island?	Was geht auf der anderen Seite dieser Insel vor sich?
+35		Ommm, I feel great, ommmm.	Ommm, mir geht es gut, ommmm.
+#	Announcers		
+36	Quest	Get to Central Island!	Gelange zur Mittelinsel!
+37	Quest	Follow Doc Brown.	Folge Doc Brown!
+38	Quest	Talk to Doc Brown!	Sprich mit Doc Brown!
+39	Quest	Board the Papercraft!	Geh an Bord des Papierkissenboots!
+#	Dialogue 0		
+40	NPC_Father	Hello, Koru.<br/>Glad to see you made it.<br/>We thought we'd lost you when<br/>that jump pad malfunctioned.	Hallo, Koru. Schön, dass du es hierher geschafft hast. Wir haben uns wegen der Panne mit dem Sprungfeld schon Sorgen um dich gemacht.
+41	NPC_Son	You see, Dad? There's nothing Koru can't handle!	Siehst du, Papa? Koru wird mit allem fertig!
+42	NPC_Father	We too encountered the Bleakness, at sea.	Auch wir sind der Bleiche draußen auf See begegnet.
+43	NPC_Son	Dad was amazing! A tentacle tried to grab me, and it almost got me! But then Dad came and whacked it with a rudder, and then...	Papa war großartig! Ein Tentakel hat nach mir gegriffen und hätte mich fast erwischt! Aber dann kam Papa und hat ihm eins mit dem Ruder übergezogen, und dann …
+44	NPC_Father	Thank you, son. Let's say we've all had our fair share of excitement today.	Danke, mein Sohn. Für uns alle war der heutige Tag ziemlich aufregend.
+45	NPC_Father	Koru, I think it's best you go and see Doc Brown. Don't worry about us.<br/>After what we've just been through,<br/> we're not so easily scared any more.	Koru, ich denke, du solltest nun zu Doc Brown gehen. Mach dir keine Sorgen um uns. Nach dem, was wir gerade durchgestanden haben, wird uns so schnell nichts mehr Angst einjagen.
+#	Dialogue 1		
+46	NPC_DocBrown	Koru! I am glad to see you're well.	Koru! Ich freue mich, dass es dir gut geht.
+47	Spirit_Green	Psst! Help me!<br/>These two are totally crazy!	Psst! Helfen Sie mir! Diese beiden sind<br/>total verrückt!
+48	NPC_DocBrown	And you have the Green Spirit with you.<br/>Excellent!	Und der Grüne Geist ist bei euch. Ausgezeichnet!
+49	Main_Sheep	Just don't ask what we had to do<br/>to get him out of that Dome, OK?	Aber fragen Sie nicht, was wir tun mussten, um ihn aus diesem Tempel zu kriegen!
+50	NPC_DocBrown	Hmm...<br/>You seem a tad distressed, Green?	Hmm… Du wirkst ein wenig verstört, Grün.
+51	Spirit_Green	D-Don't touch me! DON'T!	N-Nicht anfassen! NICHT!
+52	Spirit_Red	He's scared of everything!<br/>I don't know what's happened to him!	Alles macht ihm Angst! Ich weiß nicht, was mit ihm los ist!
+53	NPC_DocBrown	Isn't it obvious!<br/>Long isolation in a controlled environment.<br/>He's afraid of everything he doesn't know.	Das ist doch offensichtlich! Längerfristige Isolierung in einer kontrollierten Umgebung. Er fürchtet sich vor allem, was ihm nicht vertraut ist.
+54	Spirit_Green	H-hey! I'm right here!	H-he! Ich kann Sie hören!
+55	Spirit_Red	But this isn't like him!<br/>He was always the curious one!<br/>He wasn't frightened of any danger.	Aber das sieht ihm nicht ähnlich! Er war immer so neugierig! Nie hatte er vor etwas Angst!
+56	Main_Sheep	Can he help us like this?<br/>He did that slo-mo thing back there...	Kann er uns so helfen? Er hat vorhin dieses Zeitlupen-Ding gemacht …
+57	NPC_DocBrown	No, we cannot depend on random outbursts.<br/>But what Red said gave me an idea<br/>about how to heal Green.<br/>We must get to my Papercraft.	Nein, wir können uns nicht auf unkontrollierte Ausbrüche verlassen. Aber Rot hat mich auf eine Idee gebracht, die Grün helfen könnte. Wir müssen zu meinem Papierkissenboot.

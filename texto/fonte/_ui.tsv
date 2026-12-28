@@ -1,0 +1,298 @@
+id	en	de
+en	English	English
+de	Deutsch	Deutsch
+fr	Français	Français
+it	Italiano	Italiano
+es	Español	Español
+ja	Japanese	Japanese
+sc	Chinese  	Chinese  
+play	Play	Spielen
+options	Options	Optionen
+exit	Exit	Verlassen
+back	Back	Zurück
+apply	Apply	Anwenden
+yes	Yes	Ja
+no	No	Nein
+ok	OK	OK
+paused	Game paused	Pausiert
+continue	Continue	Weiter
+reset	Reset Player	Spieler zurücksetzen
+exit_menu	Exit To Menu	Zum Menü
+game_saved	Game saved	Spiel gespeichert
+slot	Slot	Spielstand
+load	Load	Laden
+new	New	Neu
+combat_shop	Dojo	Dojo
+art_shop	Happy Colors	Fröhliche Farben
+purchase	Purchase	Kaufen
+bought	Bought	Gekauft
+locked	Locked	Gesperrt
+free	Free	Gratis
+hold	Hold	Gedrückt halten
+view	View	Anzeigen
+video	Video	Grafik
+audio	Audio	Ton
+controls	Controls	Steuerung
+controller_hint	Full Controller Support	Volle Controller-Unterstützung
+video_settings	Video Settings	Grafikeinstellungen
+resolution	Screen Resolution:	Bildschirmauflösung:
+vsync	Vertical Synchronization:	Vertikale Synchronisation:
+brightness	Brightness:	Helligkeit:
+texture_quality	Texture Quality:	Texturqualität:
+shadow_quality	Shadow Quality:	Schattenqualität:
+view_distance	View Distance:	Sichtweite:
+effect_quality	Post Effect Quality:	Posteffekte:
+fullscreen	Full Screen	Vollbild
+blind	Color Blind Mode	Farbenblindheitsmodus
+filtering	Anisotropic Filtering	Anisotrope Filterung
+occlusion	Ambient Occlusion	Umgebungsverdeckung
+antialiasing	Antialiasing	Antialiasing
+water	Water Reflections	Wasserspiegelungen
+fps	FPS	FPS
+audio_settings	Audio Settings	Toneinstellungen
+sound_device	Sound Device:	Audiogerät:
+music_volume	Music Volume:	Musiklautstärke:
+effect_volume	Effect Volume:	Effektlautstärke:
+dialogue_volume	Dialog Volume:	Dialoglautstärke:
+stereo	Stereo	Stereo
+surround_5	5.1 Surround	5.1 Surround
+surround_7	7.1 Surround	7.1 Surround
+control_settings	Control Settings	Steuerungseinstellungen
+sensitivity	Camera Sensitivity:	Kameraempfindlichkeit:
+invert_x	Invert X-Axis	X-Achse invertieren
+invert_y	Invert Y-Axis	Y-Achse invertieren
+vibration	Enable Vibration	Vibration aktivieren
+show_controls	Show Controls	Steuerung anzeigen
+hide_controls	Hide Controls	Steuerung verbergen
+very_high	Very High	Sehr hoch
+high	High	Hoch
+medium	Medium	Mittel
+low	Low	Niedrig
+very_low	Very Low	Sehr niedrig
+off	Off	Aus
+difficulty	Difficulty Level:	Schwierigkeitsgrad:
+easy	Kid's Mode	Für Kinder
+normal	Normal	Normal
+hard	Hard	Schwierig
+hardcore	Instant Death	Soforttod
+ctrl_des_00	Move	Bewegen
+ctrl_des_01	Look Around	Umsehen
+ctrl_des_02	Run / Auto jump over obstacles	Rennen / Hindernisse automatisch überspringen
+ctrl_des_03	Use / Skip dialogue	Benutzen / Dialog überspringen
+ctrl_des_04	Call Tap (shows your current target)	Tap rufen (zeigt dein aktuelles Ziel)
+ctrl_des_05	Whistle (attract friendly creatures)	Pfeifen (ruft freundliche Kreaturen herbei)
+ctrl_des_06	Dodge / Jump on rail	Ausweichen / Auf Schiene springen
+ctrl_des_07	plus Left / Right to switch rails	plus Links / Rechts, um Schiene zu wechseln
+ctrl_des_08	Red Punch	Roter Schlag
+ctrl_des_09	Green Punch	Grüner Schlag
+ctrl_des_10	Mount / Dismount Biggs	Auf Biggs auf- / Von Biggs absitzen
+ctrl_des_11	Grab / Release Bomber	Bomber aufheben / loslassen
+ctrl_des_12	Blue Punch	Blauer Schlag
+ctrl_des_13	Aim Mode	Zielmodus
+ctrl_des_14	Red Power	Rote Macht
+ctrl_des_15	Green Power	Grüne Macht
+ctrl_des_16	Blue Power	Blaue Macht
+ctrl_des_17	Center Camera	Kamera zentrieren
+ctrl_des_18	Pause Game	Spiel pausieren
+exit_msg	Are you sure you want to exit the game?	Möchtest du wirklich das Spiel verlassen?
+exit_menu_msg	Are you sure you want to quit the current game?	Möchtest du wirklich das aktuelle Spiel verlassen?
+delete_msg	Are you sure you want to delete slot {0}?	Möchtest du wirklich Spielstand {0} löschen?
+discard_msg	Do you want to discard your changes?	Möchtest du deine Änderungen verwerfen?
+resolution_msg	Do you want to retain this resolution?	Möchtest du diese Auflösung beibehalten?
+cs_msg	You have to unlock Brik's Dojo in the Market District first!	Du musst Briks Dojo zunächst im Marktbezirk freischalten!
+as_msg	You have to unlock Rob's Happy Colors in the Market District first!	Du musst Robs Fröhliche Farben zunächst im Marktbezirk freischalten!
+load_msg	Your current progress will be lost! Load level anyway?	Dein aktueller Fortschritt geht verloren! Level trotzdem laden?
+difficulty_msg	Choose your difficulty level:	Wähle einen Schwierigkeitsgrad:
+difficulty_hint	You can always change the difficulty in the level selection later on.	Du kannst den Schwierigkeitsgrad später jederzeit in der Levelauswahl ändern.
+language_msg	Select your language:	Wähle eine Sprache:
+tip_msg	Some Floaty Brushes may be only accessible in certain states of a level!	Einige Schwebepinsel sind möglicherweise nur in bestimmten Abschnitten eines Levels verfügbar!
+cs_des_00	Hard Punch	Harter Schlag
+cs_des_01	Jump Attack Red	Sprungangriff Rot
+cs_des_02	Jump Attack Green	Sprungangriff Grün
+cs_des_03	Jump Attack Blue	Sprungangriff Blau
+cs_des_04	Normal Punch Upgrade 1	Normaler Schlag Upgrade 1
+cs_des_05	Normal Punch Upgrade 2	Normaler Schlag Upgrade 2
+cs_des_06	Hard Punch Upgrade	Harter Schlag Upgrade
+cs_des_07	Combo Finisher Upgrade	Combo-Finisher Upgrade
+cs_des_08	Jump Attack Upgrade	Sprungangriff Upgrade
+cs_des_09	Green Duration Upgrade	Grüne Dauer Upgrade
+cs_des_10	Blue Duration Upgrade	Blaue Dauer Upgrade
+cs_des_11	Red Power Duration Upgrade	Rote Spezialmacht Dauer Upgrade
+cs_des_12	Green Power Duration Upgrade	Grüne Spezialmacht Dauer Upgrade
+cs_des_13	Blue Power Duration Upgrade	Blaue Spezialmacht Dauer Upgrade
+cs_des_14	Health +1	Gesundheit +1
+cs_des_15	Health +1	Gesundheit +1
+cs_des_long_00	Breaks shields and crystal formations.	Durchbreche Schilde und Kristallgebilde.
+cs_des_long_01	Deal damage to all foes nearby.	Füge allen Feinden in deiner Nähe Schaden zu.
+cs_des_long_02	Scare away all foes nearby.	Schlage alle Feinde in deiner Nähe in die Flucht.
+cs_des_long_03	Stun all foes nearby.	Betäube alle Feinde in deiner Nähe.
+cs_des_long_04	Normal punches deal more damage.	Normale Schläge fügen mehr Schaden zu.
+cs_des_long_05	Normal punches deal maximum damage.	Normale Schläge fügen maximalen Schaden zu.
+cs_des_long_06	Hard punches deal more damage.	Harte Schläge fügen mehr Schaden zu.
+cs_des_long_07	Combo finishers deal more damage and have a larger area of effect.	Combo-Finisher fügen mehr Schaden zu und haben einen größeren Wirkungsbereich.
+cs_des_long_08	Jump attacks have a larger area of effect.	Sprungangriffe haben einen größeren Wirkungsbereich.
+cs_des_long_09	Enemies stay scared for longer.	Feinde werden länger in die Flucht geschlagen.
+cs_des_long_10	Enemies stay stunned for longer.	Feinde bleiben länger betäubt.
+cs_des_long_11	Red Power lasts longer.	Rote Spezialmacht dauert länger an.
+cs_des_long_12	Green Power lasts longer.	Grüne Spezialmacht dauert länger an.
+cs_des_long_13	Blue Power lasts longer.	Blaue Spezialmacht dauert länger an.
+cs_des_long_14	Koru gains an additional health point.	Koru erhält einen zusätzlichen Gesundheitspunkt.
+cs_des_long_15	Koru gains an additional health point.	Koru erhält einen zusätzlichen Gesundheitspunkt.
+as_des_00	Biggs & Bomber Outfits (Removed)	Biggs & Bomber Outfits (entfernt)
+as_des_01	Color Spirits	Farbgeister
+as_des_02	Muddy's Farm	Muddys Bauernhof
+as_des_03	Mood Art: Red District	Mood Art: Roter Bezirk
+as_des_04	District Houses	Häuser im Bezirk
+as_des_05	Koru's Hideout	Korus Versteck
+as_des_06	Shooting Enemy	Schütze
+as_des_07	Red District - Harbor Bridge	Roter Bezirk – Hafenbrücke
+as_des_08	Big & Small Citizens	Große & kleine Bürger
+as_des_09	Big Head Mode	Großkopfmodus
+as_des_10	Biggs & Bomber (early concept)	Biggs & Bomber (frühes Konzept)
+as_des_11	Cargo Rail	Transportschienen
+as_des_12	Whale	Wal
+as_des_13	Tentacle Monster	Tentakelmonster
+as_des_14	Black & White Mode	Schwarz-Weiß-Modus
+as_des_15	Blue District Architecture	Blauer Bezirk: Architektur
+as_des_16	Color Spirits & Bleak Spirit	Farbgeister & Bleicher Geist
+as_des_17	Security System	Sicherheitssystem
+as_des_18	Koru	Koru
+as_des_19	Small Head Mode	Kleinkopfmodus
+as_des_20	Fishermen	Fischer
+as_des_21	Green District - Bridge (Removed)	Grüner Bezirk – Brücke (entfernt)
+as_des_22	Tentacle Monster Spawn	Tentakelmonster Spawn
+as_des_23	Boats	Boote
+as_des_24	Switched Color Mode	Farbentauschmodus
+as_des_25	Colorcage	Farbenkäfig
+as_des_26	Loud Floor	Lauter Boden
+as_des_27	Bolzo	Bolzo
+as_des_28	Tank Enemy (Removed)	Gepanzerter Feind (entfernt)
+as_des_29	Mirrored World Mode	Spiegelweltmodus
+as_des_30	Security System Boss	Sicherheitssystem-Boss
+as_des_31	Climb Wall	Kletterwand
+as_des_32	Orchestra	Orchester
+as_des_33	Rob Boss	Rob Boss
+as_des_34	Scarlet (Removed)	Scarlet (entfernt)
+as_des_35	God Mode	Unverwundbarkeit
+as_des_36	Combat Arena	Kampfarena
+concept	Concept Art:	Concept Art:
+special	Power:	Spezialmacht:
+activate	Activate:	Aktivieren:
+ch_00	Outer District	Außenbezirk
+ch_01	Outer District	Außenbezirk
+ch_02	Outer District	Außenbezirk
+ch_03	Outer District	Außenbezirk
+ch_04	Dream World	Traumwelt
+ch_05	The Tower	Der Turm
+ch_06	Dream World	Traumwelt
+ch_07	Outer District	Außenbezirk
+ch_08	Red District	Roter Bezirk
+ch_09	Red District	Roter Bezirk
+ch_10	Red District	Roter Bezirk
+ch_11	Market District	Marktbezirk
+ch_12	Green District	Grüner Bezirk
+ch_13	Green District	Grüner Bezirk
+ch_14	Green District	Grüner Bezirk
+ch_15	Green District	Grüner Bezirk
+ch_16	Dream World	Traumwelt
+ch_17	Green District	Grüner Bezirk
+ch_18	Green District	Grüner Bezirk
+ch_19	The Windmill	Die Windmühle
+ch_20	The Windmill	Die Windmühle
+ch_21	Market District	Marktbezirk
+ch_22	Blue District	Blauer Bezirk
+ch_23	Blue District	Blauer Bezirk
+ch_24	Blue District	Blauer Bezirk
+ch_25	Blue District	Blauer Bezirk
+ch_26	Blue District	Blauer Bezirk
+ch_27	Blue Creek	Blaubach
+ch_28	The Caves	Die Höhlen
+ch_29	The Caves	Die Höhlen
+ch_30	The Caves	Die Höhlen
+ch_31	The Caves	Die Höhlen
+ch_32	Market District	Marktbezirk
+ch_33	The Tower	Der Turm
+ch_34	Dream World	Traumwelt
+ch_35	The Tower	Der Turm
+menu	Main Menu	Hauptmenü
+arena	Combat Arena	Kampfarena
+lvl_00	Morning Routine	Morgenroutine
+lvl_01	Working Hard	Harte Arbeit
+lvl_02	The Race	Das Rennen
+lvl_03	Stranger	Der Fremde
+lvl_04	Shortcut	Abkürzung
+lvl_05	Pictures	Bilder
+lvl_06	Nightmare	Albtraum
+lvl_07	The Bleakness	Die Bleiche
+lvl_08	Tension	Spannungen
+lvl_09	Spirits	Geister
+lvl_10	Cooperation	Zusammenarbeit
+lvl_11	The Portal	Das Portal
+lvl_12	Infiltration	Infiltration
+lvl_13	Errand Boy	Laufbursche
+lvl_14	Malfunction	Fehlfunktion
+lvl_15	The Chase	Die Jagd
+lvl_16	Scattered	Verstreut
+lvl_17	New Friends	Neue Freunde
+lvl_18	Detour	Umweg
+lvl_19	Hazards	Gefahren
+lvl_20	High Point	Höhepunkt
+lvl_21	The Slo-mo Thing	Die Zeitlupen-Nummer
+lvl_22	Therapy	Therapie
+lvl_23	Pipes and Leaks	Löchrige Rohre
+lvl_24	The Beast	Die Bestie
+lvl_25	Eva	Eva
+lvl_26	Color Matters	Eine Frage der Farbe
+lvl_27	Noir	Noir
+lvl_28	Line-up	Besetzung
+lvl_29	Rhythm	Rhythmus
+lvl_30	Melody	Melodie
+lvl_31	The Orchestra	Das Orchester
+lvl_32	Last Hope	Letzte Hoffnung
+lvl_33	Lion's Den	Die Höhle des Löwen
+lvl_34	Memories	Erinnerungen
+lvl_35	Eye of the Storm	Im Auge des Sturms
+tip_00	If you get lost, use <tutorial/> and let Tap show you the way!	Wenn du dich verirrst, nutze <tutorial/> und lass dir von Tap den Weg zeigen!
+tip_01	Hold <run/> to run and jump over obstacles!	Halte <run/> gedrückt, um zu rennen und Hindernisse zu überspringen!
+tip_02	If you lose all your health, you will start back at the last Tinker Seed!	Wenn du alle Gesundheitspunkte verlierst, musst du wieder vom letzten Tinkersamen anfangen!
+tip_03	Your game will be saved automatically when you enter a new area!	Wenn du ein neues Level betrittst, wird dein Spielstand automatisch gespeichert!
+tip_04	Your crystals and Floaty Brushes will be saved automatically when you exit the game!	Deine Kristalle und Schwebepinsel werden beim Verlassen des Spiels automatisch gespeichert!
+tip_05	You can use <dodge/> to jump off pillars, beams and similar elements!	Mit <dodge/> kannst du von Säulen, Balken und ähnlichen Strukturen herunterspringen!
+tip_06	If you get stuck, you can always reset Koru in the pause menu!	Wenn du irgendwo stecken bleibst, kannst du Koru im Pausemenü zurücksetzen!
+tip_07	Punching enemies will fill your power meter!	Wenn du Feinde schlägst, füllt sich deine Machtanzeige!
+tip_08	Don't forget to use your Powers when your power meter is full!	Denke daran, deine Spezialmächte einzusetzen, wenn die Machtanzeige voll ist!
+tip_09	You can't get hit by shooters while using <dodge/> + <red/> !	Während du <dodge/> + <red/> einsetzt, kannst du von Schießern nicht getroffen werden!
+tip_10	Some Floaty Brushes can only be reached at certain points in the story!	Einige Schwebepinsel können nur zu bestimmten Zeitpunkten in der Geschichte eingesammelt werden!
+subs_intro_00	Tinkerworld.	Tinkerworld.
+subs_intro_01	A place where everything can be built from basic materials,	Eine Welt, in der man alles aus einfachen Materialien zusammenbasteln kann,
+subs_intro_02	as long as the idea behind it is strong enough.	solange man nur fest genug daran glaubt.
+subs_intro_03	From ancient forests to bustling cities,	Von altehrwürdigen Wäldern bis hin zu geschäftigen Städten,
+subs_intro_04	from the tallest mountain to the deepest ocean,	vom höchsten Berg bis zum tiefsten Ozean,
+subs_intro_05	all is crafted with nothing more than color, paper and glue.	alles wird handgefertigt aus Farbe, Papier und Klebstoff.
+subs_intro_06	Even small pets.	Selbst kleine Tiere.
+subs_intro_07	Or giant ones.	Oder auch riesige.
+subs_intro_08	Paint is produced in the city of colors	In der Stadt der Farben werden die Färbemittel hergestellt,
+subs_intro_09	and brings life to the inhabitants of Tinkerworld.	die die Bewohner von Tinkerworld mit Leben erfüllen.
+subs_intro_10	Everybody has a favorite shade which makes them individual.	Jeder von ihnen hat einen Lieblingsfarbton, der ihn einzigartig macht.
+subs_intro_11	But now, the city is in danger.	Doch nun schwebt die Stadt in Gefahr.
+subs_intro_12	Fortitude has turned to sadness,	Tapferkeit hat sich in Trauer verwandelt,
+subs_intro_13	curiosity to fear	Neugierde in Furcht
+subs_intro_14	and strength to anger.	und Stärke in Wut.
+subs_intro_15	People have divided the city into districts,	Die Einwohner haben ihre Stadt in Bezirke eingeteilt
+subs_intro_16	even starting to hate other colors.	und sogar angefangen andere Farben zu hassen.
+subs_intro_17	Only in the Outer District,	Nur im Außenbezirk,
+subs_intro_18	where all colors are accepted,	in dem alle Farben willkommen sind,
+subs_intro_19	are people still normal.	sind die Leute noch normal.
+subs_intro_20	But among them lives a boy with very special talents.	Doch unter ihnen lebt ein Junge mit ganz besonderen Gaben.
+subs_intro_21	Soon he will start a chain of events	Schon bald wird er eine Kette von Ereignissen in Gang setzen,
+subs_intro_22	that will destroy the city.	die die Stadt zerstören wird.
+subs_outro_00	The city was in bad shape,	Es stand schlimm um die Stadt,
+subs_outro_01	but hey, it's Tinkerworld, remember?	aber das hier ist schließlich Tinkerworld, weißt du noch?
+subs_outro_02	All you need is color, paper, glue...	Man braucht nur Farbe, Papier, Klebstoff …
+subs_outro_03	and teamwork... sort of.	und Teamwork … sozusagen.
+subs_outro_04	After they got some sense knocked into them,	Nachdem die Einwohner zur Vernunft gebracht wurden,
+subs_outro_05	people did a great job rebuilding Colortown.	haben sie beim Wiederaufbau von Farbstadt ganze Arbeit geleistet.
+subs_outro_06	Purple even has his own district now.	Lila hat jetzt sogar seinen eigenen Bezirk.
+subs_outro_07	All in all, things turned out pretty well.	Am Ende ist alles gut ausgegangen.
+subs_outro_08	Or did they?	Oder etwa nicht?
+subs_outro_09	Yeah, they did.	Doch, in der Tat.

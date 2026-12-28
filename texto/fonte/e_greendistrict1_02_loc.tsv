@@ -1,0 +1,34 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		NEVER, NEVER, NEVER EVER DO THIS AGAIN! PLEASE!	MACH DAS NIE, NIE, NIE WIEDER! BITTE!
+1		Where are you going? DON'T LEAVE ME HERE!!!	Wohin gehst du? LASS MICH NICHT HIER!!!
+2		Use <green/> on him!	Setze bei ihm <green/> ein!
+3		Use <green/> to scare enemies away from you!	Setze <green/> ein, um Feinde in die Flucht zu schlagen!
+4		GET ME OUT OF HERE!!!	HOL MICH HIER RAUS!!!
+5		Use <green/> to get off Biggs's back!	Setze <green/> ein, um von Biggs Rücken zu steigen!
+6		GROAR, WHAT HAPPENED, I HATE THIS BLEAK STUFF, WHERE AM I?!!	GRAA, WAS IST PASSIERT, ICH HASSE DIESES BLEICHE ZEUG, WO BIN ICH?!?
+7		Ha ha... nice one. Don't even think about it!	Haha … das ist gut. Denk nicht mal dran!
+#	Announcers		
+8	Quest	Get to Biggs.	Gelange zu Biggs.
+9	Quest	Escape from the dreamscape!	Entkomme aus der Traumlandschaft!
+10	Quest	Find the Red Spirit!	Finde den Roten Geist!
+11	Quest	Escape from the dreamscape!	Entkomme aus der Traumlandschaft!
+12	Quest	Rescue your friends!	Rette deine Freunde!
+13	Quest	Escape from the dreamscape!	Entkomme aus der Traumlandschaft!
+#	Dialogue 0		
+14	Spirit_Green	HELP! WHERE ARE WE?<br/>Uuh, this is horrible!	HILFE! WO SIND WIR? Uah, das ist furchtbar!
+15	Spirit_Green	Quick, I'll grant you my power<br/>so we can leave this place!<br/>Let's leave now, OK?<br/>I'm sure the others are fine! We don't need to look for them.	Schnell, ich verleihe dir meine Macht, damit wir hier abhauen können! Lass uns gehen, okay? Ich bin sicher, den anderen geht es gut! Wir müssen sie nicht suchen.
+#	Dialogue 1		
+16	Main_Sheep	Koru!<br/>You found me!<br/>Boy, I'm glad!	Koru! Du hast mich gefunden! Ich bin so froh!
+17	Spirit_Green	STOP TALKING ALREADY! WE NEED TO GET OUT OF HERE! LOOK AT THIS PLACE! LOOK AT IT!!!	HALT ENDLICH DIE KLAPPE! WIR MÜSSEN HIER RAUS! SIEH DICH DOCH MAL HIER UM! SIEH DOCH!!!
+18	Main_Sheep	First we need to find the Red Spirit! Then we can get out of here!	Erst müssen wir den Roten Geist finden! Dann können wir von hier verschwinden!
+19	Main_Sheep	I wonder what Biggs is doing back there... maybe he can help us!	Ich frage mich, was Biggs da hinten macht … Vielleicht kann er uns helfen!
+#	Dialogue 2		
+20	Spirit_Green	Uahh! Don't tell me you want to fight that thing! You don't even have Red's power! Using <green/> will only make them run away!	Aah! Sag nicht, du willst gegen dieses Ding kämpfen! Du hast ja nicht mal die Rote Macht! Mit <green/> wirst du sie nur in die Flucht schlagen!
+#	Dialogue 3		
+21	Spirit_Green	AHHHHHHHHHHHHHHHHH!	AHHHHHHHHHHHHHHHHH!
+22	Spirit_Green	Oops.	Uups.
+23	Main_Player	[ADD BLEAK ANI WITH TRIGGER DIALOGUE AT END HERE]	[ADD BLEAK ANI WITH TRIGGER DIALOGUE AT END HERE]
+24	Spirit_Green	[SPIRIT SCREAMS STARTS SLOW-MO]	[SPIRIT SCREAMS STARTS SLOW-MO]
+#	Dialogue 4		
+25	Spirit_Red	Wow, I HATE this place!<br/>Let's get out of here!	Boa, ich HASSE diesen Ort! Lass uns<br/>hier verschwinden!

@@ -1,0 +1,108 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		Give me a break...	Mach mal halblang …
+1		Why don't you shut up?!	Warum hältst du nicht endlich die Klappe?!
+2		Sweet! Why didn't I think of that?	Klasse! Warum ist mir das nicht eingefallen?
+3		AHHH! INTRUDER! INTRUDER!	AHHH! EINDRINGLING! EINDRINGLING!
+4		Oh dear, he's close!	Oh nein, er ist gleich da!
+5		Don't worry, children. I'm just as scared as you are.	Keine Sorge, Kinder. Ich hab genauso viel Angst wie ihr.
+6		Ommmm, I am not afraid, ommmm...	Ommmm, ich fürchte mich nicht, ommmm …
+7		Punch Bomber with <green/> to pick him up. Release him with <green/>.	Schlage Bomber mit <green/>, um ihn aufzuheben. Lass ihn los mit <green/>.
+8		Well, it's not like we've never done this before.	Na, es wäre ja nicht das erste Mal …
+9		Deep breath... I can do this... I can do this...	Tief durchatmen … Ich kann das … Ich kann das …
+10		Uh... hello! I'm not hiding anything. Honestly.	Äm … hallo! Ich verberge nichts. Ehrlich.
+11		How am I going to get all this stuff on board?	Wie kriege ich dieses ganze Zeug an Bord?
+12		G-g-g-o away you scary boy. Locals only in here!	G-g-geh weg, du gruseliger Junge. Wir wollen hier keine Fremden!
+13		Yes, the scarf isn't all that scary.	Stimmt, der Schal ist nicht besonders gruselig.
+14		We'll leave soon. I hope we'll make it in time.	Wir brechen bald auf. Ich hoffe, es ist nicht zu spät.
+15		Ouch! What was THAT?!	Autsch! Was war DAS?!
+16		Uhm, this gate won't open. Y-you can leave now.	Ähm, dieses Tor geht nicht auf. D-du kannst gehen.
+17		OK, OK, giant monkey approaching. Just play dead...	Achtung, Achtung, riesiger Affe im Anmarsch. Einfach tot stellen …
+18		The water! We're going to drown! I know it!	Das Wasser! Wir werden ertrinken! Ich weiß es!
+19		You ready for a harrowing adventure, son?	Bist du bereit für ein haarsträubendes Abenteuer, mein Sohn?
+20		No no nooo! You're going to fall, you're going to fall!!	Nein, nein, neeiiin! Du fällst gleich, du fällst gleich!
+21		Some of your scary friends are down at the harbor.	Ein paar von deinen gruseligen Freunden sind unten beim Hafen.
+22		Uh-huh! I want to be brave like Koru!	Mm-hmm! Ich will auch so mutig sein wie Koru!
+23		D-Don't come any closer! I know Green Fu!	K-komm nicht näher! Ich kann Grün-Fu!
+24		No no no! Somebody will rob our shop while we're gone.	Nein, nein, nein! Jemand könnte unseren Laden ausrauben, während wir weg sind.
+25		C-could you just... go away? Please?	K-kannst du nicht einfach … verschwinden? Bitte?
+26		There's a huge tentacle monster out there! You'll protect us, won't you?	Da draußen ist ein riesiges Monster mit Tentakeln! Du beschützt uns doch, oder?
+27		Are you crazy?! Bridges are dangerous!	Bist du verrückt?! Brücken sind gefährlich!
+28		N-No! Bad, uh, ape person! Stay away!	N-Nein! Böser, äh, Affenjunge! Bleib weg!
+29		The tension is unbearable...	Die Spannung ist unerträglich …
+30		Make Bomber run through tunnels using <green/>.	Lass Bomber durch die Tunnel laufen, indem du <green/> einsetzt.
+31		Uh, can you send Bomby ahead again?	Ähm, könntest du Bombi wieder vorausschicken?
+32		I kinda like his scarf...	Sein Schal gefällt mir irgendwie …
+33		Yeah. Why weren't we scared back then?	Ja. Warum hatten wir damals keine Angst?
+34		Boy, do you guys ever run out of excuses.	Immer diese Ausreden …
+35		Look at them. I haven't seen them this excited in years.	Sieh sie dir an. So aufgeregt waren sie lange nicht mehr.
+#	Announcers		
+36	Quest	Ask for Doc Brown.	Frag nach Doc Brown.
+37	Quest	Get to Central Island!	Gelange zur Mittelinsel!
+38	Quest	Find the kid!	Finde den Jungen!
+39	Quest	Explore the harbor.	Erkunde den Hafen.
+40	Quest	Talk to Tap.	Sprich mit Tap.
+41	Quest	Take the kid back to his dad!	Bring den Jungen zurück zu seinem Vater!
+#	Dialogue 0		
+42	NPC_Son	Thanks, man. I'll go through here and try to find my dad.	Danke. Ich geh mal hier durch und suche nach<br/>meinen Vater.
+43	NPC_Son	You know... you look scary, but you're actually really nice!<br/>See you in a minute, OK?	Weißt du … du siehst gruselig aus, aber eigentlich bist du sehr nett! Bis gleich, okay?
+#	Dialogue 1		
+44	NPC_Father	W-Who are you? Have you kidnapped my son?	W-wer seid ihr? Habt ihr meinen Sohn entführt?
+45	Main_Sheep	What? No!<br/>We're just looking for Doc Brown.	Was? Nein! Wir suchen nur Doc Brown.
+46	NPC_Father	Oh. O-OK. M-my son went missing when the scary stuff started.<br/> I tried searching for him, but...	Oh. O-okay. M-mein Sohn ist verschwunden, als diese fürchterliche Sache anfing. Ich wollte ihn suchen, aber …
+47	Main_Sheep	... but you're too afraid to leave, right?	… aber du hattest zu viel Angst, um loszugehen, richtig?
+48	Spirit_Green	And so would I be... wait, we're not going to look for his son, are we?!	Hätte ich auch … Moment mal, wir gehen doch wohl nicht seinen Sohn suchen, oder?
+49	NPC_Father	Y-You're with the Green Spirit?<br/>Then maybe I can trust you...<br/>If you find my son<br/>I'll help you find Doc Brown.	D-der Grüne Geist ist bei euch? Dann kann ich euch vielleicht trauen … Wenn ihr meinen Sohn findet, helfe ich euch, Doc Brown zu finden.
+50	Bubble After Dialogue	Oh, I hope you can find him.	Ich hoffe, ihr findet ihn!
+#	Dialogue 2		
+51	NPC_Son	I think I crawled through there. It was nasty!	Ich glaube, ich bin da durchgekrochen. Es war ekelhaft!
+52	Main_Sheep	You want our bomb friend here to go with you?	Möchtest du, dass unser bombiger Freund<br/>hier mitgeht?
+53	NPC_Son	Y-Yeah! That'd be cool! Can you send Bomby ahead?	J-Ja! Das wäre super! Könnt ihr<br/>Bombi vorausschicken?
+#	Dialogue 3		
+54	NPC_Son	Are you one of the scary guys?	Bist du einer von diesen gruseligen Typen?
+55	Main_Sheep	No kid. We're here to help!	Nein, Kleiner. Wir sind hier, um zu helfen!
+56	NPC_Son	R-Really? So... can you help me get back to my dad?	E-Echt Könnt ihr mir helfen, zu meinem<br/>Papa zurückzukommen?
+57	Main_Sheep	Sure, he's actually looking for you... sort of.	Klar. Übrigens sucht er schon nach dir …<br/>… sozusagen.
+58	NPC_Son	O-OK, so I'll go back with you, I guess.	O-Okay, dann gehe ich wohl mit euch zurück.
+#	Dialogue 4		
+59	NPC_Son	This is fun!<br/>Hey, there's our house!	Das macht Spaß! Hey, da ist unser Haus!
+#	Dialogue 5		
+60	Main_Sheep	Phew, I'm glad that's over!<br/>Hey Green, what was that slow motion thing you did back there?	Puh, ich bin froh, dass das vorbei ist! He Grün, was war das für ein Zeitlupen-Ding, das du da eben veranstaltet hast?
+61	Spirit_Green	I-I don't know, OK? It happens sometimes when I'm totally freaked out.	W-weiß ich nicht. Das passiert manchmal, wenn ich Panik kriege.
+62	Main_Sheep	Anyway, I think we're at<br/>the back entrance of the dome.	Wie auch immer, es scheint, wir sind am Hintereingang des Tempels.
+63	Main_Sheep	Let's find our bearings and search for a way back to Doc Brown.	Wir sollten uns orientieren und einen Weg zurück zu Doc Brown finden.
+#	Dialogue 6		
+64	NPC_Normal_1	Koru! Wool sack! Are you two the reason why everyone's started packing all of a sudden?	Koru! Wollsack! Seid ihr beide der Grund, warum plötzlich alle angefangen haben zu packen?
+65	Main_Sheep	Sort of. What are you and the gang doing here?	So in etwa. Was machen du und die Bande hier?
+66	NPC_Normal_1	Well, we thought we'd help the little squirts get to safety. Turns out they're more scared of us than they are of all of the Bleakies put together.	Tja, wir dachten, wir helfen den Kleinen, sich in Sicherheit zu bringen. Leider haben sie vor uns mehr Angst als vor allen Bleichies zusammen.
+67	Main_Sheep	Wow, I honestly can't imagine why!	Ich frage mich warum …
+68	NPC_Normal_1	Yeah, yeah, I get it. Anyway,<br/>I have a message from the Doc.<br/>He's waiting for you over at Central Island.	Schon gut, ich kapiers. Aber egal, ich hab eine Nachricht vom Doc. Er wartet drüben auf der Mittelinsel auf euch.
+69	NPC_Normal_1	He's set up an emergency jump pad for you.<br/>It will take you directly to him.	Er hat ein Notfall-Sprungfeld für euch aufgebaut. Es bringt euch direkt zu ihm.
+70	NPC_Normal_1	Green folks won't use it, of course. We've got to get them over there by boat.	Die Grünen wollen es natürlich nicht benutzen. Wir müssen sie per Boot hinüberbringen.
+71	Main_Sheep	Well, good luck, I guess.<br/>Come on Koru, let's take the jump pad.	Na dann, viel Glück. Komm Koru, lass uns das Sprungfeld benutzen.
+#	Dialogue 7		
+72	NPC_Father	Hey neighbor, open the gate! We needn't be afraid, they're friends!	He Nachbar, mach das Tor auf! Wir müssen keine Angst haben. Sie sind Freunde!
+73	NPC_Small_1	Mhh... if you say so... I hope you know what you're doing!	Hmm … wenn du meinst … Ich hoffe, du weißt, was du tust!
+74	NPC_Father	You head through there<br/>then straight to the harbor.<br/>I've heard someone working with Doc Brown<br/>is asking for you there.	Geht da hindurch und dann geradewegs zum Hafen. Ich habe gehört, einer von Doc Browns Mitarbeitern hat nach euch gefragt.
+75	Main_Sheep	You shouldn't stay here either.<br/>You're awfully close to the Dome, and it's full of Bleakness.	Ihr solltet auch nicht hierbleiben. Ihr seid ganz schön nah am Tempel, und der ist voller Bleiche.
+76	NPC_Father	W-What? Oh dear! It's coming!	W-Was? Oh nein! Sie kommt schon!
+77	NPC_Son	Dad, we really should round up the others and head for Central Island!	Papa, wir sollten die anderen zusammenrufen und zur Mittelinsel fahren!
+78	NPC_Father	Y-You're right, son. N-No time to waste.	D-Du hast recht, mein Sohn. K-Keine Zeit zu verlieren.
+#	Dialogue 8		
+79	NPC_Son	Dad!	Papa!
+80	NPC_Father	Son!	Mein Sohn!
+81	Main_Sheep	Everybody!	Und wir sind auch noch da!
+82	NPC_Son	Dad, those guys rescued me. It was really cool!	Papa, diese Typen haben mich gerettet.<br/>Es war soo cool!
+83	NPC_Father	They really did, huh?<br/>Guys, I'm sorry I didn't trust you.	Das haben sie wirklich, was? Es tut mir leid, dass ich euch nicht vertraut habe.
+84	Main_Sheep	We're used to it.<br/>Now, how do we get to the Market District?	Wir sind es gewohnt. So, wie kommen wir jetzt zum Marktbezirk?
+85	NPC_Father	Wait a second!	Wartet mal!
+86	NPC_Father	Hey neighbor, open the gate!<br/>We don't need to be afraid! They're friends!	He Nachbar, mach das Tor auf! Wir müssen keine Angst haben! Sie sind Freunde!
+87	NPC_Small_1	Mhh... if you say so...<br/>I hope you know what you're doing!	Hmm … wenn du meinst … Ich hoffe, du weißt, was du tust!
+88	NPC_Father	You head through there,<br/>and then straight to the harbor.<br/>I've heard someone working with Doc Brown<br/>has been asking for you there.	Geht da hindurch und dann geradewegs zum Hafen. Ich habe gehört, einer von Doc Browns Mitarbeitern hat nach euch gefragt.
+89	Main_Sheep	You shouldn't stay here either.<br/>You're awfully close to the Dome,<br/>and it's full of Bleakness.	Ihr solltet auch nicht hierbleiben. Ihr seid ganz schön nah am Tempel, und der ist voller Bleiche.
+90	NPC_Father	W-What? Oh dear! It's coming!	W-Was? Oh nein! Sie kommt schon!
+91	NPC_Son	Dad, let's call the others and go to Central Island!	Papa, lass uns die anderen rufen und zur<br/>Mittelinsel flüchten.
+92	NPC_Father	Y-You're right son. N-No time to waste.	D-Du hast recht, mein Sohn. K-Keine Zeit<br/>zu verlieren.
+#	Dialogue 9		
+93	NPC_Son	Huh... that wasn't scary at all.<br/>It was dark, but I wasn't alone, so it was OK.	Nanu … das war ja gar nicht so schlimm. Es war dunkel, aber ich war nicht allein, also war es okay.
+94	Main_Sheep	Everything's easier with a friend, kid.	Mit einem Freund ist alles einfacher, Kleiner.

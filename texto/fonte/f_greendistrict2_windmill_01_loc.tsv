@@ -1,0 +1,42 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		Come on, we're almost at the top!	Komm schon, wir sind fast oben!
+1		Oh no... the Bleakness is coming after us.	Oh nein … die Bleiche verfolgt uns.
+2		Come on, we're almost at the top!	Komm schon, wir sind fast oben!
+3		O-ooooh dear. I-i-it's a long way down.	Ooh jeeeee. D-d-da gehts aber tief runter!
+4		Higher! Higher!	Höher! Höher!
+5		Look at the sky! It's endless!	Seht euch den Himmel an! Er ist endlos!
+6		WHOOOOOOOO!	WUHUUUUUUU!
+7		This is awesome!	Das ist der Wahnsinn!
+#	Announcers		
+8	Quest	High five the sun!	Gib der Sonne ein High Five!
+9	Quest	Talk to Doc Brown.	Sprich mit Doc Brown!
+10	Quest	Just a little bit higher!	Noch ein klein wenig höher!
+11	Quest	Board the Papercraft.	Geh an Bord des Papierkissenboots.
+#	Dialogue 0		
+12	Spirit_Green	Whoa... I...<br/>This...	Wow … Ich … Das …
+13	Spirit_Green	This is AMAZING!	Das ist FANTASTISCH!
+14	Main_Sheep	Yeah, it really is! Do you still want to go back?	Stimmt, das ist es. Willst du immer noch umkehren?
+15	Spirit_Green	I-I don't know. What do you say?<br/>Maybe just a little bit higher!	I-Ich weiß nicht. Was meint ihr? Vielleicht noch ein klein wenig höher!
+#	Dialogue 1		
+16	Spirit_Green	I never imagined this would be so much fun!	Ich hätte nie gedacht, dass es so viel Spaß machen würde.
+17	Main_Sheep	And I never thought we'd get you here without having a heart attack.	Und ich hätte nie gedacht, dass wir dich hier rauf kriegen, ohne dass du einen Herzinfarkt hast.
+18	Spirit_Red	It looks like he's come to his senses again.	Er scheint wieder ganz der Alte zu sein.
+19	Spirit_Green	We can still get higher!	Wir können noch höher hinaus!
+20	Spirit_Green	Come on guys, let's high five the sun!	Los Leute, lasst uns der Sonne ein High Five geben!
+21	Spirit_Red	... or maybe this is worse.	… oder vielleicht ist er jetzt schlimmer.
+#	Dialogue 2		
+22	Spirit_Green	We're really here... 	Wir sind wirklich hier … 
+23	Spirit_Green	This is madness!	Das ist doch verrückt!
+24	Main_Sheep	What's the problem anyway?<br/>You can fly, can't you?	Was ist eigentlich dein Problem? Du kannst doch<br/>fliegen, oder?
+25	Spirit_Green	Yes! So?	Ja! Und?
+26	Main_Sheep	Then WHY are you afraid of heights?!	WARUM hast du dann Höhenangst?!
+27	Spirit_Green	What if I forget how to fly?<br/>Then what, huh?	Was, wenn ich vergesse, wie man fliegt?<br/>Was dann, hm?
+28	Main_Sheep	Oh boy...	Oh Mann …
+#	Dialogue 3		
+29	Spirit_Green	My powers can save us! Press <greenbuff/> NOW!	Meine Macht kann uns retten! Drücke <greenbuff/> – JETZT!
+#	Dialogue 4		
+30	NPC_DocBrown	Well, how was your little trip?	Nun, wie war euer kleiner Ausflug?
+31	Spirit_Green	It was incredible!<br/>Can we do it again?<br/>Like, right now?	Es war unglaublich! Können wir das noch mal machen? Jetzt gleich?
+32	NPC_DocBrown	Well, it seems we have our old, adventurous Green Spirit back.<br/>Splendid! We should return to the Market District at once.	Es scheint, als hätten wir unseren alten, abenteuerlustigen Grünen Geist wieder. Sehr schön! Wir sollten sofort zum<br/>Marktbezirk zurückkehren.
+33	Bubble After Dialogue	Hop aboard when you're ready to leave for the Market District.	Spring an Bord, wenn du bereit bist, zum Marktbezirk aufzubrechen.

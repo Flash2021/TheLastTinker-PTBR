@@ -1,0 +1,159 @@
+id	falante	en	de
+#	Speech Bubbles		
+0		Will you listen to me?	Könnt ihr nicht zuhören?!
+1		No wonder. That place is a death trap.	Kein Wunder. Die ist die reinste Todesfalle.
+2		Sir, the ships are awaiting your orders.	Herr Admiral, die Schiffe erwarten Ihre Befehle.
+3		Yes, but nobody will listen to us.	Ja, aber niemand hört uns zu.
+4		There must be some sort of remedy.	Es muss doch eine Lösung geben.
+5		I don't understand!	Das verstehe ich nicht!
+6		I'm scared of the others!	Ich habe Angst vor den anderen!
+7		Hey, which color is best?	Hey, welche Farbe ist die beste?
+8		But you don't have to be!	Aber das musst du nicht!
+9		There has to be a number one, right?	Es muss eine Nummer eins geben, richtig?
+10		Why won't they work together any more?	Warum wollen sie nicht mehr zusammenarbeiten?
+11		YES SIR!	JAWOHL, HERR ADMIRAL!
+12		Our art is beyond compare, gentlemen.	Meine Herren, unsere Kunst ist unvergleichlich.
+13		Green and Blue are stupid!	Grün und Blau sind doof!
+14		W-what is happening?	W-was geschieht hier?
+15		I wonder what's next!	Ich frage mich, was als Nächstes kommt!
+16		Yes, son. Never go outside, OK?	Ja, mein Sohn. Geh nie nach draußen, okay?
+17		Hmm, a good question to be sure.	Hmm, das ist wirklich eine gute Frage.
+18		Come on, people! Let's do this!	Kommt, Leute! Packen wir's an!
+19		There's Purple!	Da ist Lila!
+20		Is this all I can do, watch?	Kann ich wirklich nur zusehen?
+21		No cure can mend a broken people.	Ein missratenes Volk kann man nicht reparieren.
+22		Hello weaklings. This is my district now.	Hallo Schwächlinge. Das hier ist jetzt mein Bezirk.
+23		That was truly depressing...	Das war wirklich deprimierend …
+24		Why would you say that?	Warum sagst du das?
+25		How could this happen...	Wie konnte das nur geschehen …
+26		Imagine a way to the Tower, and then press <use/>.	Denk dir einen Weg zum Turm aus, dann drücke <use/>.
+27		Uh, Koru is not as dangerous as he looks!	Ähm, Koru ist gar nicht so gefährlich, wie er aussieht!
+28		Wisdom and fortitude!	Weisheit und Tapferkeit!
+29		Protect the city! Our people need us!	Beschützt die Stadt! Unsere Leute brauchen uns!
+30		Fear!	Furcht!
+31		The Greens won't let anyone else into their district.	Die Grünen lassen keine Fremden in ihren Bezirk.
+32		Huh ...	Hm …
+33		Let's make the best color in the world.	Lasst uns die beste Farbe der Welt herstellen.
+34		Red and Green make us sad.	Rot und Grün machen uns traurig.
+35		I hate the others!	Ich hasse die anderen!
+36		Yeah, open the gate for him!	Ja, öffnet ihm das Tor!
+37		Anyone want to make some colors?	Mag jemand Farben herstellen?
+38		Are we safe here, Dad?	Sind wir hier sicher, Papa?
+39		Trade may only take place in the Market and Outer Districts.	Handel kann nur im Markt- und Außenbezirk getrieben werden.
+40		Nobody's using the windmill any more.	Niemand benutzt mehr die Windmühle.
+41		Mixing colors is now considered anti-social behavior.	Farben zu mischen gilt heutzutage als asoziales Verhalten.
+42		Colortown is hereby closed to all outsiders.	Farbstadt ist hiermit für alle Fremden geschlossen.
+43		Men, the time for sulking is past!	Männer, die Zeit des Schmollens ist vorbei!
+44		... Hello?	… Hallo?
+45		Working together is awesome!	Zusammen arbeiten macht Spaß!
+46		Did they... forget about me?	Haben sie … mich vergessen?
+47		Sadness...	Trauer …
+48		Now, go through that portal we created.	Trete durch das Portal, das wir erschaffen haben.
+49		YES SIR!	JAWOHL, HERR ADMIRAL!
+50		Swiftness and curiosity!	Flinkheit und Neugierde!
+51		What's the point? There's no color to deliver.	Was hat das für einen Sinn? Es gibt keine Farben auszuliefern.
+52		The others make me sad...	Die anderen machen mich traurig …
+53		Oh yeah?! Then we'll do the same!	Ach wirklich?! Dann kommt hier auch keiner mehr rein!
+54		YES SIR!	JAWOHL, HERR ADMIRAL!
+55		...?	…?
+56		We need these boats before the Bleakness comes.	Wir brauchen diese Schiffe, bevor die Bleiche uns erreicht.
+57		Strength and courage!	Stärke und Mut!
+58		Now let me show you our true power.	Lass mich dir nun unsere wahre Macht zeigen.
+59		Color production has almost ceased.	Die Herstellung von Farben ist fast zum Erliegen gekommen.
+60		Unity!	Einigkeit!
+61		Just to make you angry, Dad!	Nur um dich zu ärgern, Paps!
+62		Why won't anyone listen to me?	Warum hört mir niemand zu?
+63		I can't remember any of that!	Ich kann mich an nichts davon erinnern!
+64		I will never live up to your name. Never...	Ich werde deinem Namen niemals Würde erweisen. Niemals …
+65		Anger!	Wut!
+66		Is there nothing we can do?	Können wir gar nichts tun?
+67		Why are you throwing your life away!	Weshalb wirfst du dein Leben weg?!
+68		...	…
+69		Red and Blue are scary!	Rot und Blau machen mir Angst!
+70		YES SIR!	JAWOHL, HERR ADMIRAL!
+#	Announcers		
+71	Quest	Show Purple the truth.	Zeige Lila die Wahrheit.
+72	Quest	Explore Purple's memories.	Erkunde Lilas Erinnerungen.
+73	Quest	Explore.	Geh auf Erkundung.
+74	Quest	Use Purple's true power.	Setze Lilas wahre Macht ein.
+75	Normal	Marker updated	Markierung aktualisiert
+#	Dialogue 0		
+76	Spirit_Purple	Do you see now?<br/>The city is broken<br/>from the very basis of its idea.	Versteht ihr es jetzt? Die Stadt ist missraten, sie ist auf einer gescheiterten Idee aufgebaut.
+77	Spirit_Green	W-was it really like this?	I-Ist das wirklich so passiert?
+78	Spirit_Red	WHY CAN'T WE REMEMBER?!	WARUM ERINNERN WIR UNS NICHT?
+79	Spirit_Blue	... maybe because we don't want to...	… vielleicht wollen wir uns nicht erinnern …
+80	Main_Sheep	So you want to destroy the city<br/>because people don't get along together?	Du willst also die Stadt zerstören, weil die Bewohner sich nicht vertragen?
+81	Spirit_Purple	I did everything I could to fix the city.<br/>But if nobody listens,<br/>then all that's left is misery.	Ich habe mein Bestes getan, um die Stadt zu reparieren. Doch wenn niemand zuhört, bleibt nur noch Verzweiflung.
+82	Spirit_Purple	No color. No life worth living.<br/>The only way is to destroy the city.<br/>After the last memory of Colortown is gone,	Keine Farben. Kein Leben, das lebenswert wäre. Der einzige Weg ist, die Stadt zu zerstören. Wenn die letzte Erinnerung an Farbstadt ausgelöscht ist,
+83	Spirit_Purple	maybe someday<br/>someone will have a better idea<br/>for a city of colors.	wird vielleicht irgendjemand eines Tages eine bessere Idee für eine Stadt der Farben haben.
+84	Main_Sheep	You really don't get it, do you?	Du kapierst es wirklich nicht, was?
+85	Spirit_Purple	Huh?	Häh?
+86	Main_Sheep	I said: you don't get it!<br/>There's no need to destroy anything.<br/>You have already fixed the city.	Ich sagte: Du kapierst es nicht! Es muss gar nichts zerstört werden. Du hast die Stadt<br/>schon repariert.
+87	Spirit_Purple	I... don't understand...	Ich … verstehe nicht …
+88	Main_Sheep	OK, you showed us your memories.<br/>Now let me show you something.	In Ordnung. Du hast uns deine Erinnerungen gezeigt. Nun möchte ich dir etwas zeigen.
+89	Main_Sheep	Just hop into Koru's backpack<br/>and clear away this bleak mess, will you?	Hops einfach in Korus Rucksack und räum dieses bleiche Zeug aus dem Weg, okay?
+#	Dialogue 1		
+90	Spirit_Purple	W-what was that?	W-was war das?
+91	Main_Sheep	It's what has happened all over Colortown<br/>after the Bleakness attacked the city.	Das ist überall in Farbstadt geschehen, nachdem die Bleiche die Stadt angegriffen hat.
+92	Spirit_Purple	...	…
+93	Spirit_Purple	... how?	… aber wie?
+94	Main_Sheep	You put Colortown through some dark times.<br/>I guess it's what people needed to finally wake up.	Wegen dir hat Farbstadt schwere Zeiten durchgemacht. Und dadurch sind die Leute wohl<br/>endlich aufgewacht.
+95	Main_Sheep	Sure,<br/>some of them needed an extra push or two,	Klar, einigen mussten wir einen kleinen Schubs oder zwei versetzen.
+96	Main_Sheep	but in the end they all forgot their problems	Aber am Ende haben alle<br/>ihre Probleme vergessen …
+97	Main_Sheep	and remembered what was truly important.	…und sich daran erinnert, was<br/>wirklich wichtig ist.
+98	Main_Sheep	Do you get it now, Purple?	Verstehst du jetzt, Lila?
+99	Spirit_Purple	Are they together again?<br/>I ... Did I save them?	Sie sind wieder vereint? Ich …<br/>Habe ich sie gerettet?
+100	Spirit_Purple	I saved them!<br/>I SAVED THEM!	Ich habe sie gerettet! ICH HABE SIE GERETTET!
+101	Spirit_Red	WELL DONE, BROTHER!	GUT GEMACHT, BRUDER!
+102	Spirit_Blue	All you have to do now is to end your current campaign of destruction.	Nun musst du nur noch deine laufende Zerstörungskampagne beenden.
+103	Spirit_Green	Yeah, just call off the Bleakness, bro!	Ja, ruf die Bleiche einfach zurück, Bruder!
+104	Spirit_Purple	...	…
+105	Spirit_Green	What?	Was?
+106	Spirit_Purple	I can't call off the Bleakness just like that.	Ich kann die Bleiche<br/>nicht einfach zurückrufen.
+107	Main_Sheep	Why not? You're the Bleak Spirit!	Warum nicht? Du bist der Bleiche Geist!
+108	Spirit_Purple	The Bleak Spirit is only the part of me<br/>I gave to the Bleakness when I called it.	Der Bleiche Geist ist nur der Teil von mir, den ich der Bleiche überlassen habe, als ich sie rief.
+109	Spirit_Purple	He put me in this bleak dream.<br/>I knew, but I didn't care too much about it.	Er hat mich in diesem bleichen Traum eingeschlossen. Ich wusste es, doch es war mir egal.
+110	Main_Sheep	OK, but how do we stop him?	Schön und gut, aber wie halten wir ihn auf?
+111	Spirit_Purple	He is waiting in the eye of the bleak storm<br/>on top of the Tower of Colortown.	Er lauert im Auge des Bleichesturms an der Spitze des Turms von Farbstadt.
+112	Spirit_Purple	If we spirits combine our powers<br/>I can take us there so we can face him.	Wenn wir Farbgeister unsere Macht vereinen, kann ich uns dort hinbringen, sodass wir uns ihm entgegenstellen können.
+113	Main_Sheep	I guess that's as good a plan as we'll get.	Ich schätze, einen besseren Plan kriegen wir nicht.
+114	Spirit_Blue	Very well, siblings. Let us all combine our powers.	Nun denn, Brüder. Vereinen wir unsere Macht.
+115	Spirit_Green	Whooo, combine...	Wuuuu, vereinen …
+116	Spirit_Green	... how do we do that?	… wie funktioniert das eigentlich?
+117	Spirit_Red	Just follow Purple's lead. It's what he does, after all.	Folgen wir einfach Lilas Führung. Das ist schließlich<br/>sein Job.
+#	Dialogue 2		
+118	Spirit_Purple	Don't worry!<br/>It'll be alright.	Keine Sorge! Alles wird gut.
+119	Spirit_Purple	Come on, Koru.<br/>Help me fix this problem.	Komm, Koru. Hilf mir bei diesem Problem.
+120	Spirit_Bleak	There is only one solution.	Es gibt nur einen Ausweg.
+121	Spirit_Bleak	I will destroy Colortown!	Ich werde Farbstadt zerstören!
+#	Dialogue 3		
+122	Main_Sheep	... what happened?	… was ist passiert?
+123	Spirit_Green	I think Purple has eaten us!	Ich glaube, Lila hat uns gegessen!
+124	Spirit_Red	WHAT?!	WAS?!
+125	Spirit_Red	But then...	Aber dann …
+126	Spirit_Blue	That leaves the question:<br/>where are we right now?	Da stellt sich die Frage: Wo sind wir jetzt?
+127	Main_Sheep	Well, that can't be good...	Das kann nicht gut sein …
+128	Spirit_Blue	It appears that Purple has trapped us<br/>somewhere in the dreamscape.	Es scheint, Lila hat uns irgendwo in der Traumlandschaft eingesperrt.
+129	Spirit_Green	Which means...	Und das heißt …
+130	Spirit_Red	He wins, we lose.	Er gewinnt, wir verlieren.
+131	Main_Sheep	Oh no, we're not giving up that easily!<br/>I have a feeling this place<br/>is more than just a prison.<br/>Let's explore it.	Oh nein, so leicht geben wir nicht auf! Ich glaube, dieser Ort ist mehr als nur ein Gefängnis. Sehen wir uns mal um.
+132	Spirit_Blue	That sounds... quite reasonable.	Das erscheint … recht vernünftig.
+133	Spirit_Green	WHOOO! EXPLORE!	WUUH! ERKUNDEN!
+#	Dialogue 4		
+134	Main_Sheep	Uh... hello? Purple?	Um … hallo? Lila?
+135	Spirit_Purple	The City of Colors.<br/>Our beautiful Colortown.<br/> Who would have thought<br/>it would turn out like this.	Die Stadt der Farben. Unser wunderschönes Farbstadt. Wer hätte gedacht, dass es<br/>so enden würde.
+136	Main_Sheep	What's wrong with him?	Was hat er?
+137	Spirit_Blue	Could this be... regret?	Könnte das etwa … Reue sein?
+138	Spirit_Red	HEY PURPLE!	HE, LILA!
+139	Spirit_Purple	Huh?	Huch?
+140	Spirit_Purple	Oh, hello!<br/>Do I know you?<br/>I think I know you from somewhere.	Oh, hallo! Kenne ich euch? Ihr kommt mir irgendwie bekannt vor.
+141	Spirit_Green	It's us, Purple! Your siblings!	Wir sind's, Lila! Deine Brüder!
+142	Spirit_Purple	Really?<br/>Are you sure?<br/>You're nothing like them.	Wirklich? Bist du sicher? Ihr seht ihnen<br/>gar nicht ähnlich.
+143	Main_Sheep	This doesn't make any sense... Purple, can you remember what's happening to Colortown?	Das ergibt keinen Sinn … Lila, erinnerst du dich, was in Farbstadt geschieht?
+144	Spirit_Purple	Yes, I know.<br/>The Bleakness.	Ja, ich weiß. Die Bleiche.
+145	Spirit_Purple	I called it here.<br/>It's doing what it's supposed to do.	Ich habe sie herbeigerufen. Sie erfüllt<br/>nur ihre Aufgabe.
+146	Main_Sheep	Why did you do that, Purple?<br/>Isn't Colortown your home?	Warum hast du das getan, Lila? Ist Farbstadt nicht dein Zuhause?
+147	Spirit_Purple	Colortown stopped working<br/>a long time ago.<br/>It's broken, and there's no way to fix it.	Farbstadt funktioniert schon lange nicht mehr. Es ist missraten und kann nicht repariert werden.
+148	Main_Sheep	Why do you say that?<br/>Can you tell us?	Warum sagst du das?<br/>Bitte erkläre es uns.
+149	Spirit_Purple	I don't have to tell you.	Ich muss es nicht erklären.
+150	Spirit_Purple	I can SHOW you!	Ich kann es euch ZEIGEN!
